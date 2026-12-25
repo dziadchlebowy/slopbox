@@ -321,6 +321,7 @@ const jw=(folder,code,num,slug,title,d)=>({t:title,a:'Josh Woodward',u:`${JW}${f
 const PV=(()=>{try{return window!==parent&&/[?&]podglad/.test(location.search)&&!!parent.__tvData}catch(e){return false}})();
 const DATA=(()=>{if(PV)return JSON.parse(parent.__tvData());try{const x=new XMLHttpRequest();x.open('GET','data/tv.json?'+Date.now(),false);x.send();return JSON.parse(x.responseText)}catch(e){document.body.textContent='Nie można wczytać data/tv.json. Otwórz stronę przez serwer WWW (np. GitHub Pages).';throw e}})();
 const CV=DATA.voices,MUSIC=DATA.music;
+Object.assign(CLIPS,DATA.clips); /* filmy dodane w edytorze */
 
 
 
@@ -737,6 +738,7 @@ function updOv(s,st,ms){
   const it=s.item,T=ms/1000,seg=st.seg,isJ=!!(seg&&seg.jingle),isP=!!(seg&&seg.promo);
   logoEl.style.visibility=(it.ad||isJ||(seg&&seg.ident))?'hidden':'visible';
   scr.classList.toggle('adblk',!!it.ad);scr.classList.toggle('ad-on',!!it.ad&&!isJ);scr.classList.toggle('jing-on',isJ);
+  $('#adcard').style.display=seg&&seg.ad?'':'none'; /* spot z pliku wideo nie ma planszy */
   const ageOn=!it.ad&&!isP&&it.age&&s.off<12;scr.classList.toggle('age-on',!!ageOn);if(ageOn)$('#age').textContent=it.age;
   $('#spot').style.display='none';
   const card=$('#adcard');
@@ -924,13 +926,14 @@ if(PV){
   const setCh=n=>{const c=CH[n];cur=c;scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');logoEl.innerHTML=c.logo;$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     '};
   window.podglad={
     url:id=>CLIPS[id]?url(id):'',
+    clips:()=>CLIPS,
     /* otwiera audycję zatrzymaną na pozycji pos */
     load(id,pos){initAudio();applyVol();powered=true;bezel.classList.add('on');setCh(chOf(id));VOD={item:DATA.programs[id],paused:true,pos:0,t0:Date.now()/1000,run:++vodRun};this.seek(pos||0)},
     seek(p){if(VOD&&VOD.item)vodSeek(p)},
     play(){if(AC&&AC.state==='suspended')AC.resume();if(VOD&&VOD.item&&VOD.paused){if(VOD.pos>=VOD.item.dur-.2)VOD.pos=0;vodPause()}},
     pause(){if(VOD&&VOD.item&&!VOD.paused)vodPause()},
     /* podmienia edytowaną audycję bez przeładowania ramki */
-    update(id,json){DATA.programs[id]=revive(JSON.parse(json));if(VOD&&VOD.item){const p=vodPos();VOD.item=DATA.programs[id];vodSeek(p)}},
+    update(id,json){Object.assign(CLIPS,JSON.parse(parent.__tvData()).clips);DATA.programs[id]=revive(JSON.parse(json));if(VOD&&VOD.item){const p=vodPos();VOD.item=DATA.programs[id];vodSeek(p)}},
     state(){return VOD&&VOD.item?{pos:vodPos(),paused:VOD.paused}:null},
     /* klatka sceny rysowanej na canvasie (animacje, telegazeta, pogoda, radio) */
     thumb(id,seg,gen,t){
