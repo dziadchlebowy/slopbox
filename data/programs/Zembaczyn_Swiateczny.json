@@ -1,0 +1,53 @@
+{
+ "k": "show",
+ "title": "Zembaczyn Świąteczny",
+ "desc": "Przedświąteczny spacer po mieście: szopka pod Zamkiem Ruperta, jarmark na Hali targowej i zapach naleśników.",
+ "segs": [
+  {
+   "v": "lantern",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Zembaczyn przed świętami: na Hali targowej pachnie piernikiem, a w Karczmie Naleśnikarnia pachnie wszystkim naraz.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "bethlehem",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Pod Zamkiem Ruperta stanęła szopka, a Ratusz ozdobiono światełkami, które mrugają zgodnie z rozkładem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "xmasroom2",
+   "dur": 9,
+   "say": [
+    {
+     "t": "W domach pachnie barszczem, w metrze pachnie mandarynkami.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "cabin",
+   "dur": 50,
+   "say": [
+    {
+     "t": "Najlepsze święta to takie, w których nikt się nie spieszy, nawet ZKM.",
+     "at": 1
+    },
+    {
+     "t": "Wesołych świąt, Zembaczyn.",
+     "at": 25
+    }
+   ]
+  }
+ ],
+ "dur": 81,
+ "age": 0
+}

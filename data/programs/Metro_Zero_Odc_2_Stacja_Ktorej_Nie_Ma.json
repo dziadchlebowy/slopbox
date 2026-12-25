@@ -1,0 +1,69 @@
+{
+ "k": "show",
+ "title": "Metro Zero (odc. 2): Stacja, której nie ma",
+ "desc": "Na mapie jest stacja, której nie ma na peronie. Komisarz wraca na tory.",
+ "segs": [
+  {
+   "v": "fog",
+   "dur": 40,
+   "say": [
+    {
+     "t": "Na mapie jest stacja, której nie ma na peronie.",
+     "at": 1,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "A w rozkładzie jest odjazd, którego nie było nigdy.",
+     "at": 20,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Godzina trzecia. Miasto śpi, ale metro czuwa.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    }
+   ]
+  },
+  {
+   "v": "snowforest",
+   "dur": 35,
+   "say": [
+    {
+     "t": "Sprawdź etykiety i siatkę. Ktoś dopisał stację ręcznie, pod Piramidą.",
+     "at": 1,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "To nie sabotaż. To czyjś żart. Autor podpisał się: mapa.",
+     "at": 12,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Koniec odcinka. Ciąg dalszy nastąpi, o ile pozwoli rozkład.",
+     "at": 23,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "dur": 86,
+ "age": 12
+}

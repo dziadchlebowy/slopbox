@@ -1,0 +1,65 @@
+{
+ "k": "show",
+ "title": "Spacerownik: Stare Miasto",
+ "desc": "Spacer po zabytkach: Zamek Ruperta, Ratusz, Baszta, Bazylika i Pałac Przymierza.",
+ "segs": [
+  {
+   "v": "banff",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Rozpoczynamy spacer pod Zamkiem Ruperta.",
+     "at": 1
+    },
+    {
+     "t": "Stąd do Ratusza jest tylko trzydzieści dziewięć bloków, ale my idziemy powoli.",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "Przy Ratuszu rynek żyje: handel, plotki, bilety do metra.",
+     "at": 1
+    },
+    {
+     "t": "Do Hali targowej stąd pięćdziesiąt siedem bloków. Warto wziąć koszyk.",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "v": "oldforest",
+   "dur": 15,
+   "say": [
+    {
+     "t": "Za Basztą stoi Studnia Pod Basztą. Wrzuć monetę i życz sobie, żeby autobus przyjechał.",
+     "at": 1
+    },
+    {
+     "t": "Studnia jeszcze nie odpowiedziała, ale też nie zwróciła monety.",
+     "at": 7.5
+    }
+   ]
+  },
+  {
+   "v": "golden",
+   "dur": 40,
+   "say": [
+    {
+     "t": "Na koniec Bazylika Archikatedralna świętego Jacka Odrowąża, monumentalna i milcząca.",
+     "at": 1
+    },
+    {
+     "t": "A obok Pałac Przymierza, gdzie umowy podpisują się same, o ile nikt nie patrzy.",
+     "at": 20
+    }
+   ]
+  }
+ ],
+ "dur": 91,
+ "age": 0
+}

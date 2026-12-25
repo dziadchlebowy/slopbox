@@ -1,0 +1,57 @@
+{
+ "k": "show",
+ "title": "Linie na Żywo",
+ "desc": "Przegląd sytuacji na liniach metra i autobusów.",
+ "segs": [
+  {
+   "v": "drone",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Z lotu ptaka widać wszystkie linie: te narysowane i te, które kierowcy naciągają na skrótach.",
+     "at": 1
+    },
+    {
+     "t": "Obiekt ZKM Zembaczyn, ZEAiT R-1 Kobylin, melduje spokojny dzień.",
+     "at": 13.5
+    }
+   ]
+  },
+  {
+   "v": "dubai",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Centrum miasta. Przy Ratuszu ludzie wsiadają, wysiadają, a rozkład patrzy na nich z dumą.",
+     "at": 1
+    },
+    {
+     "t": "Okolice Hali targowej dziś bez zmian.",
+     "at": 12.5
+    }
+   ]
+  },
+  {
+   "v": "wind",
+   "dur": 19,
+   "say": [
+    {
+     "t": "Wiatr w tunelach metra to najtańsza klimatyzacja w mieście.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "sky",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Chmury płyną po niebie bez rozkładu. Zazdrościmy.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 91,
+ "age": 0
+}

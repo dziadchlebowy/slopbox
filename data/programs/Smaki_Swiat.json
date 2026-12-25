@@ -1,0 +1,49 @@
+{
+ "k": "show",
+ "title": "Smaki Świąt",
+ "desc": "Magazyn kulinarny: indyk, sałatka, chleb i herbata.",
+ "segs": [
+  {
+   "v": "turkey",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Pieczony indyk to klasyk, choć w polskich domach pierwsze miejsce i tak zajmuje karp.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "salad",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Sałatka na święta: lekka przeciwwaga dla trzech rodzajów ciasta.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "wheat",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Kłosy pszenicy to początek chleba, a chleb to początek prawie każdego obiadu.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Gdy nic nie pomaga, pomaga herbata.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 37,
+ "age": 0
+}

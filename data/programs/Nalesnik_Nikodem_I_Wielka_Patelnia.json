@@ -1,0 +1,279 @@
+{
+ "k": "show",
+ "title": "Naleśnik Nikodem i Wielka Patelnia (animacja 2D)",
+ "desc": "Animowana komedia o naleśniku, który uciekł z patelni, żeby zobaczyć Zembaczyn: Halę targową, Ratusz i Zamek Ruperta.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 41.28090909090909,
+   "say": [
+    {
+     "t": "Karczma Naleśnikarnia, Zembaczyn. Godzina dziesiąta rano. Na patelni leży naleśnik, który ma wielkie plany.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Jeszcze minutka i będziesz idealnie złocisty, mój mały.",
+     "at": 10.995000000000001,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Babciu, ja nie chcę być zjedzony! Ja chcę zobaczyć Zembaczyn!",
+     "at": 17.395000000000003,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Naleśniki nie chodzą na spacery. Naleśniki się je, z dżemem albo z serem.",
+     "at": 23.008636363636366,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "To ja jestem naleśnik wyjątkowy. Do widzenia!",
+     "at": 31.208636363636366,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "I Nikodem wyskoczył przez okno, prosto na bruk.",
+     "at": 35.58590909090909,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nikodem",
+      "x": 0.3
+     },
+     {
+      "ref": "Babcia",
+      "x": 0.72,
+      "f": 1
+     }
+    ],
+    "title": "Naleśnik Nikodem",
+    "sub": "animacja 2D · TV Zembaczyn",
+    "loc": "Karczma Naleśnikarnia",
+    "location": "kitchen"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 37.44863636363635,
+   "say": [
+    {
+     "t": "Ulica przy Hali targowej. Tu warzywa są świeże, a plotki jeszcze świeższe.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Mrau. Co my tu mamy? Ruchomy naleśnik. Zjem cię w trzy sekundy.",
+     "at": 8.19,
+     "who": "Filemon",
+     "p": 0.8,
+     "r": 1
+    },
+    {
+     "t": "Zaraz, zaraz! Jestem przewodnikiem. Za darmo pokażę ci najlepsze miejsca w mieście.",
+     "at": 14.445,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Przewodnik w postaci obiadu? Brzmi podejrzanie, ale zamieniam się w słuch.",
+     "at": 21.758636363636363,
+     "who": "Filemon",
+     "p": 0.8,
+     "r": 1
+    },
+    {
+     "t": "Zacznijmy od Ratusza. Stąd to tylko pięćdziesiąt siedem bloków, czyli jeden mały spacer.",
+     "at": 28.94863636363636,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nikodem",
+      "x": 0.35,
+      "move": [
+       0.2,
+       0.5
+      ]
+     },
+     {
+      "ref": "Filemon",
+      "x": 0.78,
+      "f": 1
+     }
+    ],
+    "loc": "Hala targowa",
+    "location": "street"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 45.08272727272727,
+   "say": [
+    {
+     "t": "Plac przed Ratuszem. W tle Zamek Ruperta, a nad głowami gołębie, które widziały już wszystko.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Ratusz to serce miasta. Od Zamku Ruperta dzieli go zaledwie trzydzieści dziewięć bloków.",
+     "at": 9.805000000000001,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "A co jest napisane na tej tablicy? Jakiś łaciński napis.",
+     "at": 17.505000000000003,
+     "who": "Filemon",
+     "p": 0.8,
+     "r": 1
+    },
+    {
+     "t": "Plus quam domum laganorum perdere possumus. To motto Zembaczyna.",
+     "at": 23.165000000000003,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Brzmi poważnie. Co znaczy?",
+     "at": 29.010454545454547,
+     "who": "Filemon",
+     "p": 0.8,
+     "r": 1
+    },
+    {
+     "t": "Nie tylko naleśniki potrafimy spartaczyć. Czyli: błądzić jest rzeczą ludzką, a smażyć rzeczą trudną.",
+     "at": 32.12045454545455,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Mądre. Ale dalej jestem głodny.",
+     "at": 40.747727272727275,
+     "who": "Filemon",
+     "p": 0.8,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nikodem",
+      "x": 0.4
+     },
+     {
+      "ref": "Filemon",
+      "x": 0.68,
+      "f": 1
+     }
+    ],
+    "loc": "Ratusz i Zamek Ruperta",
+    "location": "square"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 42.2740909090909,
+   "say": [
+    {
+     "t": "Nikodemie! Wszędzie cię szukałam. A co to za kot?",
+     "at": 1,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Przyprowadziłem go z powrotem, proszę pani. Za nagrodę poproszę trzy naleśniki.",
+     "at": 6.8,
+     "who": "Filemon",
+     "p": 0.8,
+     "r": 1
+    },
+    {
+     "t": "Babciu, widziałem Ratusz, Halę i Zamek. Wrócę do karczmy, ale pod jednym warunkiem.",
+     "at": 14.415,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Jakim?",
+     "at": 21.72863636363636,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Napiszesz na tablicy, że naleśnik też ma prawo głosu.",
+     "at": 23.22863636363636,
+     "who": "Nikodem",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Dobrze. Ale i tak cię posypię cukrem, bo nie wytrzymam.",
+     "at": 28.224090909090904,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "I tak Nikodem został maskotką karczmy, a Filemon dostał obiad. Koniec.",
+     "at": 34.6240909090909,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nikodem",
+      "x": 0.3
+     },
+     {
+      "ref": "Babcia",
+      "x": 0.7,
+      "f": 1
+     },
+     {
+      "ref": "Filemon",
+      "x": 0.88,
+      "f": 1
+     }
+    ],
+    "fx": "confetti",
+    "location": "kitchen"
+   }
+  }
+ ],
+ "dur": 166.08636363636361,
+ "age": 0,
+ "film": 1
+}

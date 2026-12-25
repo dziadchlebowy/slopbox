@@ -1,0 +1,69 @@
+{
+ "k": "show",
+ "title": "Dokument: Wielka Woda",
+ "desc": "Wodospady, rzeki i oceany – filmowa podróż śladem wody.",
+ "segs": [
+  {
+   "v": "waterfall1",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Woda spada z wysokości, jakby miała ważne spotkanie w dolinie.",
+     "at": 1
+    },
+    {
+     "t": "Skały milczą. Strumień opowiada za nich.",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "v": "waterfall2",
+   "dur": 59,
+   "say": [
+    {
+     "t": "Rzeka niesie wodę od początku świata i jeszcze jej nie zabrakło.",
+     "at": 1
+    },
+    {
+     "t": "Hałas wodospadu to rozmowa, w której każdy mówi naraz.",
+     "at": 20
+    },
+    {
+     "t": "Cierpliwość wody pokonuje nawet najtwardszy kamień.",
+     "at": 39
+    }
+   ]
+  },
+  {
+   "v": "ocean",
+   "dur": 23,
+   "say": [
+    {
+     "t": "Fala przychodzi, odchodzi, wraca. Żadna nie zdradza, ile ją to kosztuje.",
+     "at": 1
+    },
+    {
+     "t": "Ocean ma czas. My mamy kalendarz.",
+     "at": 11.5
+    }
+   ]
+  },
+  {
+   "v": "cliffwaves",
+   "dur": 42,
+   "say": [
+    {
+     "t": "Fale uderzają w skały, które nauczyły się nie reagować.",
+     "at": 1
+    },
+    {
+     "t": "Horyzont czeka, aż się nagadają.",
+     "at": 21
+    }
+   ]
+  }
+ ],
+ "dur": 144,
+ "age": 0
+}

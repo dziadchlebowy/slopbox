@@ -1,0 +1,61 @@
+{
+ "k": "show",
+ "title": "Święta w Domu",
+ "desc": "Spokojny program przed Wigilią: choinka, kominek i góry pod śniegiem.",
+ "segs": [
+  {
+   "v": "xmasroom",
+   "dur": 52,
+   "say": [
+    {
+     "t": "Salon przed Wigilią: choinka, kominek i herbata, która stygnie, bo ktoś zasnął.",
+     "at": 1
+    },
+    {
+     "t": "W świątecznym salonie czas płynie dwa razy wolniej, a ciasto znika dwa razy szybciej.",
+     "at": 17.666666666666668
+    },
+    {
+     "t": "Piernik, pierogi i barszcz: święta mają swoją kuchnię i swoje spory o to, czego w niej brakuje.",
+     "at": 34.333333333333336
+    }
+   ]
+  },
+  {
+   "v": "lantern",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Przesilenie zimowe jest tuż, tuż. Od jutra dni zaczynają się wydłużać, choć herbata dalej stygnie tak samo.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "steamxmas",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Ozdoby w stylu steampunk: trybiki, mosiądz i anielski spokój.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "cabin",
+   "dur": 50,
+   "say": [
+    {
+     "t": "Domek w górach, śnieg za oknem i trzask drewna w piecu.",
+     "at": 1
+    },
+    {
+     "t": "Nic nie dzieje się szybko, i o to właśnie chodzi.",
+     "at": 25
+    }
+   ]
+  }
+ ],
+ "dur": 121,
+ "age": 0
+}

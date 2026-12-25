@@ -1,0 +1,62 @@
+{
+ "k": "show",
+ "title": "Dom Naleśnika (odc. 2): Gość z metra",
+ "desc": "Do karczmy wchodzi pan z mapą. Rodzina podejrzewa kontrolę, a to tylko głód.",
+ "segs": [
+  {
+   "v": "dewfield",
+   "dur": 28,
+   "say": [
+    {
+     "t": "Do karczmy wszedł pan z mapą i zapytał, gdzie tu przystanek metra.",
+     "at": 1,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Przystanek jest za rogiem, tylko wejście jest od spodu.",
+     "at": 14,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    }
+   ]
+  },
+  {
+   "v": "riverleaves",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Metro, metro. W moich czasach jeździło się szybciej, bo nikt nie patrzył na zegarek.",
+     "at": 1,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Zostawiam napiwek. Siedem naleśników.",
+     "at": 15,
+     "who": "Pan z mapą",
+     "p": 0.95,
+     "r": 1.1
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "Naleśniki zniknęły z talerza szybciej niż skład z peronu.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "dur": 74,
+ "age": 7
+}

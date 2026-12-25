@@ -1,0 +1,35 @@
+{
+ "k": "show",
+ "title": "Z archiwum: Duck and Cover (1951)",
+ "desc": "Amerykański film instruktażowy dla dzieci z czasów zimnej wojny, w domenie publicznej (Prelinger Archives). Oryginalny dźwięk po angielsku, lektor stacji dodaje kontekst.",
+ "segs": [
+  {
+   "v": "pdduck",
+   "dur": 555,
+   "say": [
+    {
+     "t": "Rok tysiąc dziewięćset pięćdziesiąty pierwszy. Film instruktażowy dla dzieci o tym, jak zachować się w razie ataku atomowego. Gwiazdą jest żółw Bert.",
+     "at": 1.5
+    },
+    {
+     "t": "Oryginalna ścieżka dźwiękowa jest po angielsku. Lektor stacji tylko podpowiada, o co chodzi.",
+     "at": 55.5
+    },
+    {
+     "t": "Hasło brzmi: schowaj się i zakryj. Dzieci miały ćwiczyć to w szkole, tak jak dziś ćwiczy się alarm przeciwpożarowy.",
+     "at": 194.25
+    },
+    {
+     "t": "Dziś film ogląda się jako dokument epoki: pokazuje, jakimi środkami próbowano oswoić strach w czasach zimnej wojny.",
+     "at": 344.1
+    },
+    {
+     "t": "W dwa tysiące czwartym roku film trafił do National Film Registry, amerykańskiego rejestru ważnych filmów.",
+     "at": 499.5
+    }
+   ]
+  }
+ ],
+ "dur": 555,
+ "age": 7
+}

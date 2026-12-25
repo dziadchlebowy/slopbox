@@ -1,0 +1,47 @@
+{
+ "k": "show",
+ "title": "Kawa z ZKM",
+ "desc": "Komunikaty z linii i z całego miasta, podane na gorąco.",
+ "segs": [
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Komunikat ZKM: dziś kursujemy według rozkładu obowiązującego od ósmego września.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "riverleaves",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Jesienne liście na torach to nie wymówka, to tradycja.",
+     "at": 1
+    },
+    {
+     "t": "Kierowcy mają dziś nadzwyczaj dobry humor. Pasażerowie też, ale ostrożnie.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "byron",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Nad miastem pięknie, w metrze przewiewnie.",
+     "at": 1
+    },
+    {
+     "t": "Do usłyszenia za kwadrans, czyli za jeden rozkład.",
+     "at": 13.5
+    }
+   ]
+  }
+ ],
+ "dur": 67,
+ "age": 0
+}

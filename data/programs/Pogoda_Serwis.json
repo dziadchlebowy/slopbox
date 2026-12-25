@@ -1,0 +1,8 @@
+{
+ "k": "gen",
+ "gen": "weather",
+ "dur": 1800,
+ "title": "Pogoda – serwis",
+ "desc": "Temperatura, zachmurzenie i opady.",
+ "age": 0
+}

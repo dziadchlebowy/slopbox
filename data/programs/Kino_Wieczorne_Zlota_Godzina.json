@@ -1,0 +1,65 @@
+{
+ "k": "show",
+ "title": "Kino Wieczorne: Złota Godzina",
+ "desc": "Seans o ostatnich promieniach dnia.",
+ "segs": [
+  {
+   "v": "sunset",
+   "dur": 21,
+   "say": [
+    {
+     "t": "Zachód słońca to dzienne podsumowanie, które zawsze wypada pozytywnie.",
+     "at": 1
+    },
+    {
+     "t": "Niebo ma kolory, których nie ma w żadnej szufladzie.",
+     "at": 10.5
+    }
+   ]
+  },
+  {
+   "v": "golden",
+   "dur": 40,
+   "say": [
+    {
+     "t": "Złota godzina nadaje każdej fali ton jak z dobrego filmu.",
+     "at": 1
+    },
+    {
+     "t": "Morze i piasek podają sobie ostatnie promienie.",
+     "at": 20
+    }
+   ]
+  },
+  {
+   "v": "beach",
+   "dur": 18,
+   "say": [
+    {
+     "t": "Poranek na plaży to chwila, gdy morze i piasek jeszcze się nie pokłóciły.",
+     "at": 1
+    },
+    {
+     "t": "Pierwsze fale zbierają muszle jak drobne.",
+     "at": 9
+    }
+   ]
+  },
+  {
+   "v": "cliffwaves",
+   "dur": 42,
+   "say": [
+    {
+     "t": "Fale uderzają w skały, które nauczyły się nie reagować.",
+     "at": 1
+    },
+    {
+     "t": "Horyzont czeka, aż się nagadają.",
+     "at": 21
+    }
+   ]
+  }
+ ],
+ "dur": 121,
+ "age": 12
+}

@@ -1,0 +1,489 @@
+{
+ "k": "show",
+ "title": "NEWS.TV – Nauka i Technika",
+ "desc": "Ciekawostki ze świata nauki i techniki w studiu 3D: ośmiornice, Słońce, banany, Wenus i pierwszy SMS.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 14.204761904761908,
+   "say": [
+    {
+     "t": "Witamy w magazynie Nauka i Technika. Dziś mamy ciekawostki, które łatwo sprawdzić i trudno zapomnieć.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Zaczynamy od morskiej głębiny.",
+     "at": 10.076190476190478,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Nauka i technika: ciekawostki tygodnia",
+   "tag": "NAUKA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2.2,
+      -2
+     ],
+     "d": [
+      12,
+      10.5
+     ],
+     "yaw": [
+      -0.14,
+      0.14
+     ],
+     "pitch": 0.12
+    },
+    "head": "Nauka i technika: ciekawostki tygodnia",
+    "tag": "NAUKA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 17.92857142857143,
+   "say": [
+    {
+     "t": "Ośmiornica ma trzy serca. Dwa pompują krew przez skrzela, a trzecie rozprowadza ją po reszcie ciała.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "To tłumaczy, dlaczego ośmiornice są tak spokojne w kryzysie: mają zapas serc.",
+     "at": 9.995238095238095,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Ośmiornica ma trzy serca",
+   "tag": "NAUKA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      -1.2,
+      2.05,
+      -2.2
+     ],
+     "d": [
+      3.9,
+      3.2
+     ],
+     "yaw": [
+      0.28,
+      0.14
+     ],
+     "pitch": 0.05
+    },
+    "head": "Ośmiornica ma trzy serca",
+    "tag": "NAUKA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "jellydiver",
+   "dur": 18.226785714285718,
+   "say": [
+    {
+     "t": "Pod powierzchnią życie toczy się wolniej, a każda istota ma własny sposób na przetrwanie.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    },
+    {
+     "t": "Ośmiornice potrafią zmieniać kolor skóry, żeby wtopić się w tło, i robią to szybciej niż my zmieniamy zdanie.",
+     "at": 8.554464285714285,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Pod wodą z kamerą",
+   "tag": "NAUKA"
+  },
+  {
+   "v": "sky",
+   "dur": 25.052380952380954,
+   "say": [
+    {
+     "t": "Światło ze Słońca dociera do Ziemi w nieco ponad osiem minut. Gdyby Słońce zgasło, przez ten czas nikt by się nie zorientował.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Czyli patrzymy na Słońce takie, jakie było przed chwilą. Z gwiazdami jest jeszcze ciekawiej: często widzimy ich światło sprzed tysięcy lat.",
+     "at": 12.100000000000001,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Światło ze Słońca leci osiem minut",
+   "tag": "KOSMOS",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      6.6,
+      5.4
+     ],
+     "yaw": [
+      0.1,
+      -0.1
+     ],
+     "pitch": 0.1
+    },
+    "head": "Światło ze Słońca leci osiem minut",
+    "tag": "KOSMOS",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "nebula",
+   "dur": 38,
+   "say": [
+    {
+     "t": "Na ekranie mgławica, czyli chmura gazu i pyłu, w której rodzą się nowe gwiazdy.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    },
+    {
+     "t": "Kiedy patrzymy w niebo, cofamy się w czasie, bo światło potrzebuje lat, żeby do nas dotrzeć.",
+     "at": 7.795535714285714,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Kosmiczne tło tego wydania",
+   "tag": "KOSMOS"
+  },
+  {
+   "v": "sky",
+   "dur": 28.785714285714285,
+   "say": [
+    {
+     "t": "Botanicy klasyfikują banana jako jagodę, a truskawki nie. Natura nie zna naszych kategorii kuchennych.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Z kolei wombat wytwarza odchody w kształcie sześcianów. Dzięki temu nie toczą się z kamieni i dobrze znaczą terytorium.",
+     "at": 10.157142857142857,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Tak, to naprawdę prawda. Przyroda ma własne poczucie humoru i własną geometrię.",
+     "at": 20.69047619047619,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Banan to jagoda, truskawka nie",
+   "tag": "BOTANIKA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      1.2,
+      2.05,
+      -2.2
+     ],
+     "d": [
+      3.9,
+      3.2
+     ],
+     "yaw": [
+      -0.28,
+      -0.14
+     ],
+     "pitch": 0.05
+    },
+    "head": "Banan to jagoda, truskawka nie",
+    "tag": "BOTANIKA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 22.542857142857144,
+   "say": [
+    {
+     "t": "Na Wenus doba trwa dłużej niż rok. Planeta obraca się wokół własnej osi wolniej, niż okrąża Słońce.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "A rekiny pływają w oceanach dłużej, niż istnieją drzewa. Pierwsze rekiny pojawiły się około czterystu pięćdziesięciu milionów lat temu.",
+     "at": 9.914285714285715,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Na Wenus doba trwa dłużej niż rok",
+   "tag": "PLANETY",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      9.5,
+      8.2
+     ],
+     "yaw": [
+      0.55,
+      0.35
+     ],
+     "pitch": 0.12
+    },
+    "head": "Na Wenus doba trwa dłużej niż rok",
+    "tag": "PLANETY",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 36.719047619047615,
+   "say": [
+    {
+     "t": "W grudniu tysiąc dziewięćset dziewięćdziesiątego drugiego roku wysłano pierwszego SMS-a. Miał treść: wesołych świąt, po angielsku.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Kod QR wymyślono w tysiąc dziewięćset dziewięćdziesiątym czwartym roku w Japonii, żeby oznaczać części samochodowe.",
+     "at": 12.423809523809524,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "A pierwsza strona internetowa powstała w CERN na początku lat dziewięćdziesiątych. Dziś to nasze główne okno na świat, choć nadal bywa zatkane reklamami.",
+     "at": 22.633333333333333,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Pierwszy SMS wysłano w 1992 roku",
+   "tag": "TECHNIKA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      6.6,
+      5.4
+     ],
+     "yaw": [
+      0.1,
+      -0.1
+     ],
+     "pitch": 0.1
+    },
+    "head": "Pierwszy SMS wysłano w 1992 roku",
+    "tag": "TECHNIKA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "pcb",
+   "dur": 13.176785714285714,
+   "say": [
+    {
+     "t": "Płytka drukowana to mapa miedzianych ścieżek, którymi biegnie prąd. W każdym telefonie znajduje się taka mapa, tylko mniejsza niż linie metra.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Z laboratorium",
+   "tag": "TECHNIKA"
+  },
+  {
+   "v": "sky",
+   "dur": 11.209523809523809,
+   "say": [
+    {
+     "t": "To było wszystko na dziś. Pamiętajcie: ciekawość jest darmowa.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Dziękujemy za oglądanie NEWS.TV.",
+     "at": 6.9190476190476184,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Do zobaczenia",
+   "tag": "NEWS.TV",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.6,
+      -2
+     ],
+     "d": [
+      15,
+      11.5
+     ],
+     "yaw": [
+      -0.4,
+      0.2
+     ],
+     "pitch": 0.4
+    },
+    "head": "Do zobaczenia",
+    "tag": "NEWS.TV",
+    "location": "studio"
+   }
+  }
+ ],
+ "dur": 225.84642857142856,
+ "age": 0,
+ "overlay": "news"
+}

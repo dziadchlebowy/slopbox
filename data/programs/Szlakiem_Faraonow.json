@@ -1,0 +1,47 @@
+{
+ "k": "show",
+ "title": "Szlakiem Faraonów",
+ "desc": "Nil, pustynia i hieroglify w filmowej podróży.",
+ "segs": [
+  {
+   "v": "egypt",
+   "dur": 13,
+   "say": [
+    {
+     "t": "Nil płynie z południa na północ i od tysięcy lat daje Egiptowi życie.",
+     "at": 1
+    },
+    {
+     "t": "Łódź w świetle księżyca to obraz, który niewiele się zmienił od czasów faraonów.",
+     "at": 6.5
+    }
+   ]
+  },
+  {
+   "v": "hiero",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Hieroglify to pismo obrazkowe: ptaki, oczy i fale, które dla Egipcjan znaczyły słowa.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "dunes",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Wydmy przesuwają się powoli, a piasek zapamiętuje tylko ostatnie ślady.",
+     "at": 1
+    },
+    {
+     "t": "Pustynia ma ciszę, jakiej nie da się kupić w żadnym sklepie.",
+     "at": 13.5
+    }
+   ]
+  }
+ ],
+ "dur": 49,
+ "age": 0
+}

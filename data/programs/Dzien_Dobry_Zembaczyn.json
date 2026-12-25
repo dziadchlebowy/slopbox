@@ -1,0 +1,70 @@
+{
+ "k": "show",
+ "title": "Dzień Dobry, Zembaczyn",
+ "desc": "Poranny magazyn: pogoda, komunikaty i pierwszy naleśnik miasta.",
+ "segs": [
+  {
+   "v": "sunrise",
+   "dur": 34,
+   "say": [
+    {
+     "t": "Dzień dobry, Zembaczyn! Za oknem świt, a w metrze pierwszy skład już czeka.",
+     "at": 1
+    },
+    {
+     "t": "Zanim zaparzysz kawę, sprawdź, na którym przystanku wsiadasz.",
+     "at": 17
+    }
+   ]
+  },
+  {
+   "v": "dewfield",
+   "dur": 28,
+   "say": [
+    {
+     "t": "Pogoda dla miasta? Ładna, o ile nie spojrzysz w prognozę.",
+     "at": 1
+    },
+    {
+     "t": "Rosa na trawie, rosa na szynach. ZKM prosi o ostrożność.",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "v": "meadow",
+   "dur": 57,
+   "say": [
+    {
+     "t": "Wiadomość dnia: łąki wokół miasta rosną, choć nikt ich o to nie prosił.",
+     "at": 1
+    },
+    {
+     "t": "Mapa Zembaczyna ma sześć tysięcy bloków, więc łąka też ma swój adres.",
+     "at": 19.333333333333332
+    },
+    {
+     "t": "Trawa szumi, a my słuchamy komunikatów.",
+     "at": 37.666666666666664
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "A teraz Kawa z ZKM, czyli co dziś się spóźni.",
+     "at": 1
+    },
+    {
+     "t": "Spokojnie. Opóźnienie to też forma pewności.",
+     "at": 8
+    }
+   ]
+  }
+ ],
+ "dur": 135,
+ "age": 0,
+ "music": "music/The%20Forgotten%20One%20DB.mp3"
+}

@@ -1,0 +1,399 @@
+{
+ "k": "show",
+ "title": "NEWS.TV – Sport, Kultura i Pogoda",
+ "desc": "Wieczorny serwis: wyniki ligi okręgowej, kultura i prognoza pogody w studiu 3D.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 10.157142857142858,
+   "say": [
+    {
+     "t": "Dobry wieczór. W serwisie wieczornym: sport, kultura i pogoda.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Zaczynamy od boisk.",
+     "at": 6.9190476190476184,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Sport, kultura i pogoda",
+   "tag": "SERWIS",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2.2,
+      -2
+     ],
+     "d": [
+      12,
+      10.5
+     ],
+     "yaw": [
+      -0.14,
+      0.14
+     ],
+     "pitch": 0.12
+    },
+    "head": "Sport, kultura i pogoda",
+    "tag": "SERWIS",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 22.3,
+   "say": [
+    {
+     "t": {
+      "$fn": "liga"
+     },
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Kibice dopingowali, sędzia był, a piłka, według relacji, też.",
+     "at": 15.661904761904763,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Liga Okręgowa: wyniki",
+   "tag": "SPORT",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      -1.2,
+      2.05,
+      -2.2
+     ],
+     "d": [
+      3.9,
+      3.2
+     ],
+     "yaw": [
+      0.28,
+      0.14
+     ],
+     "pitch": 0.05
+    },
+    "head": "Liga Okręgowa: wyniki",
+    "tag": "SPORT",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "coaster",
+   "dur": 28,
+   "say": [
+    {
+     "t": "Ekstremalne sporty mają jedną zaletę: widz wszystko przeżywa wygodnie, z kanapy.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    },
+    {
+     "t": "Na ekranie kolejka górska, na którą wsiadłoby wielu zawodników, gdyby ktoś im wyjaśnił, że to sport.",
+     "at": 7.871428571428571,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Adrenalina bez wychodzenia z domu",
+   "tag": "SPORT"
+  },
+  {
+   "v": "sky",
+   "dur": 20.519047619047623,
+   "say": [
+    {
+     "t": "W konkurencji stawiania kroków złoto zdobył zawodnik, który zrobił pierwszy krok. Pozostali nadal się rozgrzewają.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Sędziowie przyznali dodatkowe punkty za styl, czyli za to, że ktoś nie nadepnął nikomu na nogę.",
+     "at": 11.12857142857143,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Mistrzostwa w stawianiu kroków",
+   "tag": "SPORT",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      6.6,
+      5.4
+     ],
+     "yaw": [
+      0.1,
+      -0.1
+     ],
+     "pitch": 0.1
+    },
+    "head": "Mistrzostwa w stawianiu kroków",
+    "tag": "SPORT",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 21.004761904761903,
+   "say": [
+    {
+     "t": "W kinach premiera filmu o autobusie, który spóźnił się na własną premierę. Krytycy piszą, że to komedia o punktualności, ale bez puenty na czas.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Reżyser zapowiada drugą część, o ile pierwsza zdąży dojechać do widzów.",
+     "at": 13.557142857142857,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Premiera: film o spóźnionym autobusie",
+   "tag": "KULTURA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      1.2,
+      2.05,
+      -2.2
+     ],
+     "d": [
+      3.9,
+      3.2
+     ],
+     "yaw": [
+      -0.28,
+      -0.14
+     ],
+     "pitch": 0.05
+    },
+    "head": "Premiera: film o spóźnionym autobusie",
+    "tag": "KULTURA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "climber",
+   "dur": 9.913392857142858,
+   "say": [
+    {
+     "t": "Kultura jest jak ściana wspinaczkowa: im wyżej, tym więcej widać, ale tym mniej wiadomo, jak zejść.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Wspinaczka po kulturze",
+   "tag": "KULTURA"
+  },
+  {
+   "v": "sky",
+   "dur": 23.676190476190477,
+   "say": [
+    {
+     "t": {
+      "$fn": "pogoda"
+     },
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Dla porządku: prognozy są generowane lokalnie, więc parasol warto mieć zawsze.",
+     "at": 15.661904761904763,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Prognoza pogody",
+   "tag": "POGODA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      6.6,
+      5.4
+     ],
+     "yaw": [
+      0.1,
+      -0.1
+     ],
+     "pitch": 0.1
+    },
+    "head": "Prognoza pogody",
+    "tag": "POGODA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 9.995238095238095,
+   "say": [
+    {
+     "t": "To był serwis wieczorny NEWS.TV. Dziękujemy za uwagę.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Dobranoc, i do zobaczenia.",
+     "at": 6.19047619047619,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "To był serwis wieczorny",
+   "tag": "NEWS.TV",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.6,
+      -2
+     ],
+     "d": [
+      15,
+      11.5
+     ],
+     "yaw": [
+      -0.4,
+      0.2
+     ],
+     "pitch": 0.4
+    },
+    "head": "To był serwis wieczorny",
+    "tag": "NEWS.TV",
+    "location": "studio"
+   }
+  }
+ ],
+ "dur": 145.56577380952382,
+ "age": 0,
+ "overlay": "news"
+}

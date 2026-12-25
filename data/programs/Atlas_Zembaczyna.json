@@ -1,0 +1,65 @@
+{
+ "k": "show",
+ "title": "Atlas Zembaczyna",
+ "desc": "Dokument o mapie miasta: z lotu ptaka, z bliska i z kostek.",
+ "segs": [
+  {
+   "v": "drone",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Atlas Zembaczyna. Mapa miasta zajmuje sześć tysięcy na sześć tysięcy bloków.",
+     "at": 1
+    },
+    {
+     "t": "Każdy z nich ma współrzędne, choć niektóre wolą o tym nie mówić.",
+     "at": 13.5
+    }
+   ]
+  },
+  {
+   "v": "alps",
+   "dur": 46,
+   "say": [
+    {
+     "t": "Mapę można przybliżać i przesuwać, jak w prawdziwym serwisie z mapami.",
+     "at": 1
+    },
+    {
+     "t": "Można włączyć etykiety, siatkę, linie metra i dodatkowe warstwy.",
+     "at": 23
+    }
+   ]
+  },
+  {
+   "v": "cliffwaves",
+   "dur": 42,
+   "say": [
+    {
+     "t": "Tryb satelity pokazuje teren z lotu ptaka, a tryb mapy podaje same kolory.",
+     "at": 1
+    },
+    {
+     "t": "Ocean z kostek też ma swój odcień.",
+     "at": 21
+    }
+   ]
+  },
+  {
+   "v": "forest2",
+   "dur": 23,
+   "say": [
+    {
+     "t": "Zembaczyn powstał z kostek, cierpliwości i odrobiny matematyki.",
+     "at": 1
+    },
+    {
+     "t": "Tak powstają miasta, których nie da się zgubić na mapie.",
+     "at": 11.5
+    }
+   ]
+  }
+ ],
+ "dur": 138,
+ "age": 0
+}

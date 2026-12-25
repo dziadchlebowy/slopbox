@@ -1,0 +1,19 @@
+{
+ "k": "show",
+ "title": "Ident stacji",
+ "desc": "Wizytówka stacji.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 10,
+   "ident": 1,
+   "anim": {
+    "style": "ident"
+   },
+   "say": []
+  }
+ ],
+ "dur": 10,
+ "age": 0,
+ "ident": true
+}

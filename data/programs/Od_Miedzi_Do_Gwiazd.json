@@ -1,0 +1,43 @@
+{
+ "k": "show",
+ "title": "Od Miedzi do Gwiazd",
+ "desc": "Płytka drukowana, robot i mgławica: technika w trzech krokach.",
+ "segs": [
+  {
+   "v": "pcb",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Płytka drukowana to mapa miedzianych dróg, którymi biegnie prąd, tak jak autobusy po mieście.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "robot",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Robot w stylu steampunk udaje człowieka, choć napędza go głównie wyobraźnia.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "nebula",
+   "dur": 38,
+   "say": [
+    {
+     "t": "Mgławica emisyjna to chmura gazu, najczęściej wodoru, którą rozświetlają pobliskie gwiazdy.",
+     "at": 1
+    },
+    {
+     "t": "Z takich mgławic rodzą się nowe gwiazdy, a z nich, po miliardach lat, nowe światy.",
+     "at": 19
+    }
+   ]
+  }
+ ],
+ "dur": 58,
+ "age": 0
+}

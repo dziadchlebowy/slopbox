@@ -1,0 +1,79 @@
+{
+ "k": "show",
+ "title": "Magazyn Podróżniczy: Świat z Okna",
+ "desc": "Reportaże z najpiękniejszych zakątków świata. Czyta lektor.",
+ "segs": [
+  {
+   "v": "dubai",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Szkło, stal i słońce. Człowiek postanowił dotknąć nieba i prawie mu się udało.",
+     "at": 1
+    },
+    {
+     "t": "Wieżowiec stoi dumnie, choć winda i tak jedzie dłużej, niż myślimy.",
+     "at": 12.5
+    }
+   ]
+  },
+  {
+   "v": "banff",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Jezioro w Parku Banff ma kolor, którego nie wymyślił żaden producent farb.",
+     "at": 1
+    },
+    {
+     "t": "Turyści robią zdjęcia. Jezioro robi wrażenie.",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "v": "alps",
+   "dur": 46,
+   "say": [
+    {
+     "t": "Alpy o poranku mają to coś, co sprawia, że człowiek chce wierzyć we wschody.",
+     "at": 1
+    },
+    {
+     "t": "Mgła zalewa doliny jak mleko w filiżance.",
+     "at": 23
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "Jezioro trzyma niebo w kieszeni i wypuszcza je dopiero wieczorem.",
+     "at": 1
+    },
+    {
+     "t": "Cisza ma tu głos, ale tylko dla tych, którzy słuchają.",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "v": "mtnsunset",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Słońce schodzi za szczyty, a góry udają, że wcale się nie wzruszyły.",
+     "at": 1
+    },
+    {
+     "t": "Chmury płyną dalej. Zawsze mają dokąd.",
+     "at": 10
+    }
+   ]
+  }
+ ],
+ "dur": 127,
+ "age": 0
+}

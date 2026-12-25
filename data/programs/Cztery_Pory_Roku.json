@@ -1,0 +1,69 @@
+{
+ "k": "show",
+ "title": "Cztery Pory Roku",
+ "desc": "Wiosna, lato, jesień i zima w kilku minutach.",
+ "segs": [
+  {
+   "v": "cherry",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Kwiaty wiśni otwierają się na kilka dni, bo wiedzą, że krótko znaczy cenniej.",
+     "at": 1
+    },
+    {
+     "t": "Wiosna nie przeprasza za spóźnienie.",
+     "at": 12.5
+    }
+   ]
+  },
+  {
+   "v": "meadow",
+   "dur": 57,
+   "say": [
+    {
+     "t": "Łąka falująca na wietrze to najstarszy ekran telewizyjny na świecie.",
+     "at": 1
+    },
+    {
+     "t": "Bez reklam. No, prawie.",
+     "at": 19.333333333333332
+    },
+    {
+     "t": "Trawa szumi, a my słuchamy.",
+     "at": 37.666666666666664
+    }
+   ]
+  },
+  {
+   "v": "leaves",
+   "dur": 13,
+   "say": [
+    {
+     "t": "Jesień maluje liście na złoto, a rachunek wystawia dopiero zimą.",
+     "at": 1
+    },
+    {
+     "t": "Każdy liść spada z godnością.",
+     "at": 6.5
+    }
+   ]
+  },
+  {
+   "v": "snowforest",
+   "dur": 35,
+   "say": [
+    {
+     "t": "Śnieg okrył las pierzyną, a drzewa pozwoliły sobie na chwilę snu.",
+     "at": 1
+    },
+    {
+     "t": "Gdzieś pod spodem czeka wiosna. Cierpliwie.",
+     "at": 17.5
+    }
+   ]
+  }
+ ],
+ "dur": 130,
+ "age": 0
+}

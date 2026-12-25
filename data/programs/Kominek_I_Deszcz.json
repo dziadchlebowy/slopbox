@@ -1,0 +1,61 @@
+{
+ "k": "show",
+ "title": "Kominek i Deszcz",
+ "desc": "Dla tych, którzy potrzebują pięciu minut ciszy.",
+ "segs": [
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Za oknem pada deszcz, w kominku trzaska ogień. Nic więcej nie trzeba.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "ink",
+   "dur": 59,
+   "say": [
+    {
+     "t": "Atrament w wodzie tworzy chmury, których nikt nie zamawiał.",
+     "at": 1
+    },
+    {
+     "t": "Chaos, który tańczy, nazywamy sztuką.",
+     "at": 29.5
+    }
+   ]
+  },
+  {
+   "v": "riverleaves",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Liście płyną rzeką jak małe łódki bez kapitana.",
+     "at": 1
+    },
+    {
+     "t": "Woda niesie je do jesiennego końca.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Gwiazdy świecą od milionów lat, a nikt nie mówi im dziękuję.",
+     "at": 1
+    },
+    {
+     "t": "Dziękujemy.",
+     "at": 5.5
+    }
+   ]
+  }
+ ],
+ "dur": 110,
+ "age": 0
+}

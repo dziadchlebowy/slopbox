@@ -1,0 +1,238 @@
+{
+ "k": "show",
+ "title": "Zembaczyn Info",
+ "desc": "Wiadomości z miasta i z linii ZKM.",
+ "segs": [
+  {
+   "v": "dubai",
+   "dur": 25,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "ZEMBACZYN",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "ZKM",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "pedestrians",
+   "dur": 9,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "NALEŚNIKI",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "storm",
+   "dur": 9,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "MIASTO",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "sunset",
+   "dur": 21,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "ZEMBACZYN",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "coaster",
+   "dur": 28,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "ZKM",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "wind",
+   "dur": 19,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "NALEŚNIKI",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "horses",
+   "dur": 15,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "MIASTO",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "seagull2",
+   "dur": 10,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "ZEMBACZYN",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "sky",
+   "dur": 20,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "ZKM",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "drone",
+   "dur": 27,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "NALEŚNIKI",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "rafting",
+   "dur": 18,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "MIASTO",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "golden",
+   "dur": 40,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "ZEMBACZYN",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "banff",
+   "dur": 20,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "ZKM",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "dunes",
+   "dur": 27,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "NALEŚNIKI",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "byron",
+   "dur": 27,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "MIASTO",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "pcb",
+   "dur": 11,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "ZEMBACZYN",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "fog",
+   "dur": 40,
+   "head": "Nad Plażą Zagaje ustawiono ławki z podgrzewaniem",
+   "tag": "ZKM",
+   "say": [
+    {
+     "t": "Zembaczyn Info. Nad Plażą Zagaje ustawiono ławki z podgrzewaniem.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "robot",
+   "dur": 9,
+   "head": "ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię",
+   "tag": "NALEŚNIKI",
+   "say": [
+    {
+     "t": "Zembaczyn Info. ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 391,
+ "age": 0,
+ "overlay": "news"
+}

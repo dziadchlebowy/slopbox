@@ -1,0 +1,75 @@
+{
+ "k": "show",
+ "title": "Dom Naleśnika (odc. 1): Przepis na szczęście",
+ "desc": "Saga rodzinna o karczmie, w której naleśniki wychodzą różnie, a spory zawsze.",
+ "segs": [
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Kasiu, naleśnik to nie obiad. To tradycja i dobra patelnia.",
+     "at": 1,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    }
+   ]
+  },
+  {
+   "v": "leaves",
+   "dur": 13,
+   "say": [
+    {
+     "t": "Babciu, my je sprzedajemy w Karczmie od dwudziestu lat, a patelnia dalej ta sama.",
+     "at": 1,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Bo ona zna wszystkie tajemnice.",
+     "at": 6.5,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    }
+   ]
+  },
+  {
+   "v": "oldforest",
+   "dur": 15,
+   "say": [
+    {
+     "t": "Plus quam domum laganorum perdere possumus. Nie tylko naleśniki potrafimy spartaczyć.",
+     "at": 1,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Roman, zjedz coś i przestań filozofować.",
+     "at": 7.5,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Tej nocy w Karczmie Naleśnikarnia nikt nie spał. Ciasto rosło, a spory też.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "dur": 49,
+ "age": 7
+}

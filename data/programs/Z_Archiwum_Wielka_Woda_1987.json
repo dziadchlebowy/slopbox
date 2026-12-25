@@ -1,0 +1,59 @@
+{
+ "k": "show",
+ "title": "Z archiwum: Wielka Woda (1987)",
+ "desc": "Nostalgiczna powtórka. Kaseta lekko zjedzona.",
+ "segs": [
+  {
+   "v": "waterfall2",
+   "dur": 59,
+   "say": [
+    {
+     "t": "Rzeka niesie wodę od początku świata i jeszcze jej nie zabrakło.",
+     "at": 1
+    },
+    {
+     "t": "Hałas wodospadu to rozmowa, w której każdy mówi naraz.",
+     "at": 20
+    },
+    {
+     "t": "Cierpliwość wody pokonuje nawet najtwardszy kamień.",
+     "at": 39
+    }
+   ]
+  },
+  {
+   "v": "gull",
+   "dur": 49,
+   "say": [
+    {
+     "t": "Mewa siedzi na łodzi jak kapitan, który zapomniał o rejsie.",
+     "at": 1
+    },
+    {
+     "t": "Morze mruga światłem, a łódź kołysze się grzecznie.",
+     "at": 16.666666666666664
+    },
+    {
+     "t": "Dzień powoli się rozkręca.",
+     "at": 32.33333333333333
+    }
+   ]
+  },
+  {
+   "v": "turtle",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Żółw płynie wolno, bo wie, że ocean i tak jest wystarczająco duży.",
+     "at": 1
+    },
+    {
+     "t": "Spieszą się tylko ci, którzy nie znają dna.",
+     "at": 15
+    }
+   ]
+  }
+ ],
+ "dur": 138,
+ "age": 0
+}

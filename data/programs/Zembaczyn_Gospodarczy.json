@@ -1,0 +1,51 @@
+{
+ "k": "show",
+ "title": "Zembaczyn Gospodarczy",
+ "desc": "Magazyn o zakładach miasta: Huta, Konstal, Fabryka Dywanów i ZembAI.",
+ "segs": [
+  {
+   "v": "wind",
+   "dur": 19,
+   "say": [
+    {
+     "t": "Huta Zembaczyn pracuje na trzy zmiany, a komin ma własne poczucie humoru.",
+     "at": 1
+    },
+    {
+     "t": "Niedaleko Fabryka Dywanów, gdzie każdy wzór ma własny numer rozkładu.",
+     "at": 9.5
+    }
+   ]
+  },
+  {
+   "v": "drone",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Konstal i ZembAI: jedno robi, drugie myśli, że robi.",
+     "at": 1
+    },
+    {
+     "t": "Oba zatrudniają ludzi, którzy lubią kawę i terminy.",
+     "at": 13.5
+    }
+   ]
+  },
+  {
+   "v": "cliffwaves",
+   "dur": 42,
+   "say": [
+    {
+     "t": "Asfaltownia WZA leży daleko od centrum, więc asfalt dowozi się długo.",
+     "at": 1
+    },
+    {
+     "t": "Dlatego zembaczyńskie drogi mają taką historię.",
+     "at": 21
+    }
+   ]
+  }
+ ],
+ "dur": 88,
+ "age": 0
+}

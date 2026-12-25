@@ -1,0 +1,221 @@
+{
+ "k": "show",
+ "title": "Kosmiczny Autobus ZKM (animacja 3D)",
+ "desc": "Komedia science fiction: kierowca Heniek prowadzi autobus ZKM na Księżyc i opowiada o odległościach, ciszy w próżni i rozkładzie jazdy w kosmosie.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 34.05557416267943,
+   "say": [
+    {
+     "t": "Linia kosmiczna jeden: Zembaczyn, Księżyc. Kierowca Heniek prowadzi autobus ZKM po orbicie.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Szanowni pasażerowie, następny przystanek: Księżyc. Odległość to około trzystu osiemdziesięciu czterech tysięcy kilometrów.",
+     "at": 9.635000000000002,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "A ile to potrwa?",
+     "at": 21.54026315789474,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Według rozkładu pół dnia, według kosmosu około trzech dni. Droga jest dłuższa, niż pokazuje mapa.",
+     "at": 23.676626794258375,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Heniek",
+      "x": -1.6,
+      "z": -1.6,
+      "yaw": 0.5,
+      "float": 1
+     },
+     {
+      "ref": "Ola",
+      "x": 1.6,
+      "z": -1.6,
+      "yaw": -0.5,
+      "float": 1
+     }
+    ],
+    "title": "Kosmiczny Autobus ZKM",
+    "sub": "animacja 3D · linia kosmiczna jeden",
+    "loc": "Orbita okołoziemska",
+    "cam": {
+     "c": [
+      0,
+      0.8,
+      -2
+     ],
+     "d": [
+      10,
+      8
+     ],
+     "yaw": [
+      0.35,
+      -0.15
+     ],
+     "pitch": 0.12
+    },
+    "location": "space"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 24.65311004784689,
+   "say": [
+    {
+     "t": "Dlaczego nie słychać silnika?",
+     "at": 1,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "W próżni nie ma powietrza, więc nie ma dźwięku. W kosmosie nikt nie usłyszy, że się spóźniasz.",
+     "at": 4.1409090909090915,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "A światło z Księżyca?",
+     "at": 13.451435406698565,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Dociera do Ziemi w nieco ponad sekundę. Autobusowi zajmuje to znacznie dłużej.",
+     "at": 15.974162679425838,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Heniek",
+      "x": -1.6,
+      "z": -1.6,
+      "yaw": 0.4,
+      "float": 1
+     },
+     {
+      "ref": "Ola",
+      "x": 1.6,
+      "z": -1.6,
+      "yaw": -0.4,
+      "float": 1
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      0.6,
+      -2
+     ],
+     "d": [
+      8,
+      6
+     ],
+     "yaw": [
+      -0.3,
+      0.2
+     ],
+     "pitch": 0.1
+    },
+    "location": "space"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 32.7638995215311,
+   "say": [
+    {
+     "t": "A gdybyśmy jechali na Marsa?",
+     "at": 1,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "To podróż na miesiące, więc rozkład byłby tylko orientacyjny. Za to można by sprawdzić go w E-Sterowniku bez odświeżania danych.",
+     "at": 4.0636363636363635,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Autobus minął pas asteroid i zbliżył się do przystanku na Księżycu.",
+     "at": 16.416267942583733,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Dziękujemy za wspólną podróż. Pamiętajcie o skasowaniu biletu, nawet w stanie nieważkości.",
+     "at": 23.011267942583732,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Heniek",
+      "x": -1.6,
+      "z": -1.6,
+      "yaw": 0.4,
+      "float": 1
+     },
+     {
+      "ref": "Ola",
+      "x": 1.6,
+      "z": -1.6,
+      "yaw": -0.4,
+      "float": 1
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      0.8,
+      -3
+     ],
+     "d": [
+      7,
+      11
+     ],
+     "yaw": [
+      0.5,
+      -0.4
+     ],
+     "pitch": 0.14
+    },
+    "location": "space"
+   }
+  }
+ ],
+ "dur": 91.47258373205742,
+ "age": 0,
+ "film": 1
+}

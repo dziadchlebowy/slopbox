@@ -1,0 +1,55 @@
+{
+ "k": "show",
+ "title": "Porty i Przestworza",
+ "desc": "Reportaż o portach Bryza i Fermata, lotnisku w budowie i opuszczonym statku.",
+ "segs": [
+  {
+   "v": "gull",
+   "dur": 49,
+   "say": [
+    {
+     "t": "Port Bryza i Port Fermata dzielą prawie trzysta sześćdziesiąt bloków wody i niezgodę co do rozkładu rejsów.",
+     "at": 1
+    },
+    {
+     "t": "Mewy są neutralne i jedzą frytki z obu portów.",
+     "at": 16.666666666666664
+    },
+    {
+     "t": "Port Bryza przyjmuje statki, Port Fermata przyjmuje uwagi.",
+     "at": 32.33333333333333
+    }
+   ]
+  },
+  {
+   "v": "seabirds",
+   "dur": 36,
+   "say": [
+    {
+     "t": "Lotnisko Bryza jest w budowie. Pas startowy już jest, brakuje samolotów i pozwoleń.",
+     "at": 1
+    },
+    {
+     "t": "Do Portu Bryza stąd dwieście dwadzieścia dziewięć bloków, więc przesiadka będzie dość spacerowa.",
+     "at": 18
+    }
+   ]
+  },
+  {
+   "v": "mystic",
+   "dur": 41,
+   "say": [
+    {
+     "t": "Daleko od centrum stoi opuszczony statek. Nikt nie wie, kto go tu zaparkował.",
+     "at": 1
+    },
+    {
+     "t": "Legenda głosi, że kapitan wyszedł po naleśniki i nie wrócił.",
+     "at": 20.5
+    }
+   ]
+  }
+ ],
+ "dur": 126,
+ "age": 0
+}

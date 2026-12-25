@@ -1,0 +1,69 @@
+{
+ "k": "show",
+ "title": "Na Linii (odc. 2): Kontrola biletów",
+ "desc": "Jadzia wychodzi na trasę. Pasażerowie chowają bilety w nietypowych miejscach.",
+ "segs": [
+  {
+   "v": "byron",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Dzień dobry, kontrola biletów. Proszę o bilet, a w razie czego o dobre wytłumaczenie.",
+     "at": 1,
+     "who": "Jadzia",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Mam bilet! Tylko go nie widzę.",
+     "at": 13.5,
+     "who": "Pasażer",
+     "p": 1.05,
+     "r": 1.1
+    }
+   ]
+  },
+  {
+   "v": "wind",
+   "dur": 19,
+   "say": [
+    {
+     "t": "Jadziu, ten pan naprawdę ma bilet. Jest w kapeluszu.",
+     "at": 1,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "No proszę. To pierwszy taki przypadek od czasu mapy.",
+     "at": 9.5,
+     "who": "Jadzia",
+     "p": 1.35,
+     "r": 1.05
+    }
+   ]
+  },
+  {
+   "v": "golden",
+   "dur": 40,
+   "say": [
+    {
+     "t": "Zembaczyn zasypia. Linia kursuje dalej, bo ktoś musi.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Nie ma złego opóźnienia, które nie skończyłoby się pętlą.",
+     "at": 20,
+     "who": "Staszek",
+     "p": 0.65,
+     "r": 0.9
+    }
+   ]
+  }
+ ],
+ "dur": 86,
+ "age": 7
+}

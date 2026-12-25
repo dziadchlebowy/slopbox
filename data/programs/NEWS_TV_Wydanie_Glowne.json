@@ -1,0 +1,562 @@
+{
+ "k": "show",
+ "title": "NEWS.TV – wydanie główne",
+ "desc": "Studio 3D, prowadzący i relacje reporterów: najważniejsze wydarzenia dnia i ciekawostki z kraju.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 21.661904761904765,
+   "say": [
+    {
+     "t": "Dobry wieczór, witamy w NEWS.TV, w wydaniu głównym naszego serwisu.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "W programie: autobus, który przyjechał przed czasem, związek zawodowy gołębi i rondo, na które miasto czekało całe lata.",
+     "at": 7.3238095238095235,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Zaczynamy od komunikacji.",
+     "at": 17.93809523809524,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "W wydaniu: autobus, gołębie i rondo",
+   "tag": "W SKRÓCIE",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2.2,
+      -2
+     ],
+     "d": [
+      12,
+      10.5
+     ],
+     "yaw": [
+      -0.14,
+      0.14
+     ],
+     "pitch": 0.12
+    },
+    "head": "W wydaniu: autobus, gołębie i rondo",
+    "tag": "W SKRÓCIE",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 28.380952380952383,
+   "say": [
+    {
+     "t": "Sensacja na przystanku: autobus linii siódmej przyjechał siedem minut przed rozkładem.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Rzecznik przewoźnika tłumaczy, że kierowca po prostu źle odczytał zegarek, na szczęście na własną korzyść.",
+     "at": 8.86190476190476,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Pasażerowie zdążyli już odejść, a kierowca dostał medal za punktualność. Nie wiadomo jeszcze, za którą.",
+     "at": 18.34285714285714,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Autobus linii 7 przyjechał przed czasem",
+   "tag": "PILNE",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      -1.2,
+      2.05,
+      -2.2
+     ],
+     "d": [
+      3.9,
+      3.2
+     ],
+     "yaw": [
+      0.28,
+      0.14
+     ],
+     "pitch": 0.05
+    },
+    "head": "Autobus linii 7 przyjechał przed czasem",
+    "tag": "PILNE",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "pedestrians",
+   "dur": 20.351785714285718,
+   "say": [
+    {
+     "t": "Jesteśmy na przystanku, gdzie jeszcze przed chwilą stał autobus. Pasażerowie mówią, że takie rzeczy się nie zdarzają, więc pewnie to sen.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    },
+    {
+     "t": "Kierowca zapowiada, że jutro znów zjawi się punktualnie, czyli według rozkładu spóźniony.",
+     "at": 12.19732142857143,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Na żywo: przystanek, który stracił autobus",
+   "tag": "NA ŻYWO"
+  },
+  {
+   "v": "sky",
+   "dur": 28.704761904761906,
+   "say": [
+    {
+     "t": "W Pcimiu gołębie założyły związek zawodowy. Domagają się ochrony przed kruszonym chlebem i ławek bez kolców.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Rzecznik ptaków zapowiada, że w razie braku porozumienia zorganizują strajk włoski, czyli stanie w miejscu przez cały dzień.",
+     "at": 10.642857142857144,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Burmistrz obiecuje rozmowy, o ile gołębie przyniosą własne krzesła.",
+     "at": 21.580952380952382,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Gołębie w Pcimiu zakładają związek zawodowy",
+   "tag": "Z KRAJU",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      6.6,
+      5.4
+     ],
+     "yaw": [
+      0.1,
+      -0.1
+     ],
+     "pitch": 0.1
+    },
+    "head": "Gołębie w Pcimiu zakładają związek zawodowy",
+    "tag": "Z KRAJU",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "seagull2",
+   "dur": 13.976785714285715,
+   "say": [
+    {
+     "t": "Stoję na pcimskim rynku. Ptaki ustawiły się w równym szeregu i patrzą na ratusz z wyrzutem.",
+     "at": 1,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    },
+    {
+     "t": "Na transparencie czytamy: chleb tak, kruszenie nie.",
+     "at": 8.70625,
+     "who": "Reporter",
+     "p": 0.95,
+     "r": 1.12
+    }
+   ],
+   "head": "Relacja z pcimskiego rynku",
+   "tag": "NA ŻYWO"
+  },
+  {
+   "v": "sky",
+   "dur": 28.78571428571429,
+   "say": [
+    {
+     "t": "W Wąchocku otwarto rondo, na które mieszkańcy czekali od lat. Rondo ma środek, cztery wyjazdy i pierwszeństwo zgodne z przepisami.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Pierwszy kierowca, który przejechał nowym rondem, objechał je trzy razy, bo tak mu się spodobało.",
+     "at": 12.423809523809524,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Urząd przypomina, że kółka dla przyjemności nie wliczają się do rozkładu.",
+     "at": 21.176190476190477,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Rondo w Wąchocku nareszcie ma rondo",
+   "tag": "REGIONY",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      1.2,
+      2.05,
+      -2.2
+     ],
+     "d": [
+      3.9,
+      3.2
+     ],
+     "yaw": [
+      -0.28,
+      -0.14
+     ],
+     "pitch": 0.05
+    },
+    "head": "Rondo w Wąchocku nareszcie ma rondo",
+    "tag": "REGIONY",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 28.05714285714286,
+   "say": [
+    {
+     "t": "Ceny warzyw ciągle idą w górę. Pomidor, który botanicznie jest jagodą, dalej nie komentuje sprawy.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Ekonomiści przypominają, że jagoda to owoc, więc być może pomidor po prostu nie lubi pytań o pieniądze.",
+     "at": 9.833333333333334,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Na Hali targowej sprzedawcy twierdzą, że klienci wciąż kupują, choć dłużej patrzą na wagę.",
+     "at": 19.071428571428573,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    }
+   ],
+   "head": "Cena pomidora w górę. Pomidor nie komentuje",
+   "tag": "GOSPODARKA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      9.5,
+      8.2
+     ],
+     "yaw": [
+      0.55,
+      0.35
+     ],
+     "pitch": 0.12
+    },
+    "head": "Cena pomidora w górę. Pomidor nie komentuje",
+    "tag": "GOSPODARKA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 30.40476190476191,
+   "say": [
+    {
+     "t": "Urząd ogłosił konkurs na najkrótszą kolejkę do okienka. Wyniki zostaną ogłoszone jutro, jeśli kolejka po ich odbiór się skończy.",
+     "at": 1,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    },
+    {
+     "t": "Faworytem jest okienko numer cztery, do którego od godziny nikt nie stoi, bo nikt go nie widzi.",
+     "at": 12.261904761904763,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Organizatorzy zapewniają, że wygrywa najkrótsza kolejka, a nie ta, w której ktoś najkrócej czeka.",
+     "at": 20.852380952380955,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Konkurs na najkrótszą kolejkę do okienka",
+   "tag": "CIEKAWOSTKI",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      1.3,
+      2,
+      -2.4
+     ],
+     "d": [
+      5,
+      4.2
+     ],
+     "yaw": [
+      -0.75,
+      -0.5
+     ],
+     "pitch": 0.06
+    },
+    "head": "Konkurs na najkrótszą kolejkę do okienka",
+    "tag": "CIEKAWOSTKI",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 19.790476190476195,
+   "say": [
+    {
+     "t": {
+      "$fn": "pogoda"
+     },
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Dziękujemy. Wracamy za chwilę.",
+     "at": 15.661904761904763,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Pogoda na najbliższe godziny",
+   "tag": "POGODA",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      2,
+      -2
+     ],
+     "d": [
+      6.6,
+      5.4
+     ],
+     "yaw": [
+      0.1,
+      -0.1
+     ],
+     "pitch": 0.1
+    },
+    "head": "Pogoda na najbliższe godziny",
+    "tag": "POGODA",
+    "location": "studio"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 11.857142857142858,
+   "say": [
+    {
+     "t": "To było wydanie główne NEWS.TV. Dziękujemy za uwagę.",
+     "at": 1,
+     "who": "Prowadząca",
+     "p": 1.3,
+     "r": 1.05
+    },
+    {
+     "t": "Zapraszamy do kolejnych programów i do zobaczenia.",
+     "at": 6.109523809523809,
+     "who": "Prowadzący",
+     "p": 0.8,
+     "r": 1.05
+    }
+   ],
+   "head": "Dziękujemy za oglądanie",
+   "tag": "NEWS.TV",
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Prowadzacy",
+      "x": -1.3,
+      "z": -2.3,
+      "yaw": 0.18
+     },
+     {
+      "ref": "Prowadzaca",
+      "x": 1.3,
+      "z": -2.3,
+      "yaw": -0.18
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.6,
+      -2
+     ],
+     "d": [
+      15,
+      11.5
+     ],
+     "yaw": [
+      -0.4,
+      0.2
+     ],
+     "pitch": 0.4
+    },
+    "head": "Dziękujemy za oglądanie",
+    "tag": "NEWS.TV",
+    "location": "studio"
+   }
+  }
+ ],
+ "dur": 231.97142857142856,
+ "age": 0,
+ "overlay": "news"
+}

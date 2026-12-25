@@ -1,0 +1,69 @@
+{
+ "k": "show",
+ "title": "Metro Zero (odc. 1): Zaginiony skład",
+ "desc": "Serial kryminalny. Z rozkładu znika skład numer dwanaście.",
+ "segs": [
+  {
+   "v": "fogmtn",
+   "dur": 19,
+   "say": [
+    {
+     "t": "Noc. Metro Zembaczyn. Z rozkładu zniknął jeden skład.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Komisarzu, skład dwanaście wyjechał z zajezdni i nigdy nie dojechał.",
+     "at": 9.5,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    }
+   ]
+  },
+  {
+   "v": "mystic",
+   "dur": 41,
+   "say": [
+    {
+     "t": "W tunelu panuje cisza. Zbyt cicho, jak na miasto z metrem.",
+     "at": 1,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "Czujniki pokazują pasażera. Jednego. I mapę w ręku.",
+     "at": 14,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Mapę? Zaraz. To nasza mapa. Warstwa linii metra jest włączona.",
+     "at": 27,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    }
+   ]
+  },
+  {
+   "v": "aurora",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Zagadka rozwiązana? Nie. Skład wrócił, ale z dodatkową stacją pod Zamkiem Ruperta.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    }
+   ]
+  }
+ ],
+ "dur": 90,
+ "age": 12
+}

@@ -1,0 +1,1653 @@
+{
+ "k": "show",
+ "title": "Radni spod Biedry (odc. 4): Radni na Zamku – Nafaso spotyka księcia Ruperta",
+ "desc": "Linią 102 z Suwalskiej na Zamek Ruperta. Nafaso zabiera koronę z folii.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 128.84097022447426,
+   "say": [
+    {
+     "t": "Przed Biedronką na Żyrmunach. Nafaso siedzi na ławce i miesza coś w plastikowym kubku. Szlug stoi obok i próbuje zapalić papierosa nosem. Teleki przegląda telefon.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Ja wam powiem, że człowiek powinien czasem odwiedzić historię.",
+     "at": 15.755,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "A co, znowu ci się przeterminował jogurt?",
+     "at": 21.925,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Nie. Wczoraj jadłem taki jogurt, że on już chyba pamiętał czasy Piastów. I dlatego pomyślałem, że pojedziemy na zamek.",
+     "at": 26.61304347826087,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Na jaki zamek?",
+     "at": 37.54304347826087,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Na Zamek Ruperta. W Zembaczynie. Tam, gdzie mieszkali królowie, książęta i inni ludzie, którzy nie musieli kupować parówek na promocji.",
+     "at": 39.50554347826087,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Mój ojciec zna ludzi, którzy mogliby kupić ten zamek.",
+     "at": 51.88054347826087,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Twój ojciec zna ludzi, którzy mogliby kupić nawet tę ławkę, a dalej siedzisz nam na głowie.",
+     "at": 56.8028649068323,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "To nie jest ławka. To element małej architektury.",
+     "at": 66.11047360248448,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Ja bym pojechał. Dawno nie byłem w centrum.",
+     "at": 70.72922360248448,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "A czym pojedziemy? Taksówką Telekiego?",
+     "at": 75.11017598343686,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Mogę zamówić.",
+     "at": 79.08636645962734,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Nie ma mowy. Jedziemy komunikacją miejską. Chcę poczuć lud.",
+     "at": 80.97297360248449,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Linia 102 jedzie z Suwalskiej do Centrum.",
+     "at": 86.8879736024845,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "To rozsądny pomysł. Tylko proszę, zachowujcie się normalnie. Jedziemy zwiedzać zabytek, a nie urządzać tam targowisko.",
+     "at": 91.45639465511607,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Księże, ja na zamku będę zachowywał się jak szlachcic.",
+     "at": 104.15639465511607,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ty najpierw przestań jeść z kubka coś, co wygląda jak zaprawa murarska.",
+     "at": 109.64639465511607,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "To jest pasta królewska. Receptura tajna.",
+     "at": 116.29401370273511,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Tajna, bo sanepid jej szuka.",
+     "at": 120.67901370273512,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Grupa rusza na przystanek SUWALSKA.",
+     "at": 124.16597022447425,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso",
+      "look": {
+       "prop": "kubek"
+      }
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug",
+      "look": {
+       "prop": "nose"
+      }
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki",
+      "look": {
+       "prop": "phone"
+      }
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "title": "RADNI SPOD BIEDRY",
+    "sub": "Odcinek 4: „Radni na Zamku”",
+    "loc": "Żyrmuny · Biedronka, ul. Suwalska",
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 56.02167102538955,
+   "say": [
+    {
+     "t": "Radni stoją na przystanku SUWALSKA. Nadjeżdża autobus linii 102.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "To nasz autobus. Wsiadamy tutaj, na Suwalskiej.",
+     "at": 7.34,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Mam nadzieję, że jest klimatyzacja.",
+     "at": 12.445263157894736,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "A ja mam nadzieję, że nie ma zakazu palenia.",
+     "at": 16.001513157894735,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Jest zakaz. I bardzo dobrze.",
+     "at": 20.96673054919908,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Ja chcę siedzieć przy oknie. Muszę obserwować, jak zmienia się krajobraz. Może zobaczę jakąś dziką kapustę.",
+     "at": 24.66673054919908,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Wszyscy wsiadają. Szlug siada z tyłu, Teleki zajmuje dwa miejsca, kładąc na drugim swoją torbę.",
+     "at": 34.66173054919908,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Zdejmij torbę, ludzie chcą usiąść.",
+     "at": 43.63673054919908,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "To torba premium.",
+     "at": 47.28911150158003,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "To niech sobie kupi bilet premium.",
+     "at": 49.4792900730086,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Autobus rusza.",
+     "at": 53.13167102538955,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug",
+      "look": {
+       "prop": "cig"
+      }
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "loc": "Przystanek Suwalska",
+    "location": "przystanek"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 161.8973798627002,
+   "say": [
+    {
+     "t": "Autobus jedzie zgodnie z trasą linii 102. Na tablicy wyświetla się kierunek CENTRUM.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Z Tłoczyna autobus rusza z przystanku TŁOCZYN. Potem jest OLECKA, POLSODA i FABRYKA POMP.",
+     "at": 9.040000000000001,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Fabryka pomp? To tam robią pompy do bigosu?",
+     "at": 17.903157894736843,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie. Do twojego żołądka powinni zrobić osobną.",
+     "at": 22.458157894736843,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Autobus zatrzymuje się na przystanku MALBORSKA.",
+     "at": 27.60815789473684,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "O, Malborska. Nasza okolica.",
+     "at": 32.503157894736844,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Żegnaj, Biedro. Wrócę jako człowiek zamkowy.",
+     "at": 35.66982456140351,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ja wrócę jako właściciel zamku.",
+     "at": 40.30982456140351,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Najpierw wróć jako człowiek, który nie zostawia śmieci w autobusie.",
+     "at": 43.56250313283208,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Autobus dojeżdża do przystanku SUWALSKA. Grupa już jest w środku.",
+     "at": 51.16250313283208,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Tu wsiedliśmy. Następny ważny dla nas przystanek to PL. GDAŃSKI.",
+     "at": 57.587503132832076,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Autobus jedzie dalej. Mija PL. GDAŃSKI, a następnie przejeżdża przez rejon Mostu Tylżyckiego.",
+     "at": 64.21381892230576,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Most Tylżycki. Czyli jak ktoś ma Tylżę, to może przejść?",
+     "at": 73.01881892230577,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie zaczynaj.",
+     "at": 78.67881892230577,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Autobus zatrzymuje się na BULWARACH OLSZEWSKIEGO.",
+     "at": 80.63119987468671,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Ładna nazwa. Olszewski to ten, co wynalazł coś do palenia?",
+     "at": 85.69619987468671,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Nie. I nie będziemy teraz szukać patronów papierosów.",
+     "at": 91.95489552686062,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Autobus jedzie dalej i zatrzymuje się przy CH ELYTRA.",
+     "at": 98.15489552686063,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "O, Elytra. Tam przynajmniej są sklepy z prawdziwymi rzeczami.",
+     "at": 103.55989552686063,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "A mają kiszoną kiełbasę?",
+     "at": 109.08935981257491,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie.",
+     "at": 112.02935981257491,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "To nie są prawdziwe rzeczy.",
+     "at": 113.23293124114633,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Autobus zatrzymuje się na EKSPRESOWEJ, a następnie przy RONDZIE ELBLĄSKIM.",
+     "at": 116.42793124114633,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Jeszcze chwila i będziemy na miejscu.",
+     "at": 123.61793124114632,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Następny przystanek to KATEDRA, a potem CENTRUM.",
+     "at": 127.51316933638442,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Katedrę zostawimy sobie na osobną wizytę. Dzisiaj jedziemy na zamek.",
+     "at": 132.70790617848968,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Autobus zatrzymuje się na KATEDRZE. Po chwili rusza dalej.",
+     "at": 140.40790617848967,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Następny przystanek: CENTRUM.",
+     "at": 146.23790617848968,
+     "who": "Głośnik",
+     "p": 1.3,
+     "r": 0.95
+    },
+    {
+     "t": "Wysiadamy!",
+     "at": 149.73264302059494,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Grupa wysiada na przystanku CENTRUM. Zgodnie z rozkładem podróż od SUWALSKIEJ do CENTRUM trwa 7 minut.",
+     "at": 151.5273798627002,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "loc": "Linia 102 → Centrum",
+    "location": "autobus"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 58.86758799171842,
+   "say": [
+    {
+     "t": "Grupa znajduje się w centrum Starego Miasta. W oddali widać Zamek Ruperta.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Oto on! Zamek! Czuję historię!",
+     "at": 8.19,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ja czuję, że ktoś w autobusie rozlał kefir.",
+     "at": 11.64,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Zamek jest imponujący. Chociaż przy mojej przyszłej rezydencji będzie wyglądał skromnie.",
+     "at": 16.512826086956522,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Ty nawet mieszkania nie umiesz sobie sam posprzątać.",
+     "at": 24.09139751552795,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Od tego są ludzie.",
+     "at": 29.20092132505176,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "A od myślenia?",
+     "at": 31.466992753623188,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Też mam ludzi.",
+     "at": 33.50032608695652,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Może zamiast się przechwalać, po prostu obejrzymy zabytek?",
+     "at": 35.46282608695652,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Ja chcę zobaczyć salę tronową. Może mają tam tron z podgrzewaniem.",
+     "at": 42.16282608695652,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Po co ci podgrzewany tron?",
+     "at": 48.67282608695652,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Żeby bigos nie wystygł.",
+     "at": 51.677587991718426,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Wszyscy ruszają w stronę zamku.",
+     "at": 54.53258799171843,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "loc": "Stare Miasto",
+    "location": "starowka"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 67.26456262939959,
+   "say": [
+    {
+     "t": "Przed Zamkiem Ruperta. Grupa ogląda mury i dziedziniec. Nafaso podchodzi do tablicy informacyjnej.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Słuchajcie! Zembaczyn, dawniej Rupertogród, lokował książę Rupert w 1321 roku!",
+     "at": 10.23,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "No i?",
+     "at": 17.76,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Czyli miasto ma ponad siedemset lat. To znaczy, że już wtedy mogli tu robić parówki.",
+     "at": 19.064761904761905,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie mogli. Nie wymyślaj historii spożywczej.",
+     "at": 27.104761904761908,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Rupert musiał być bardzo bogaty. Ciekawe, czy miał aptekę.",
+     "at": 31.56666666666667,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "To był książę, nie właściciel sieci aptek.",
+     "at": 36.868452380952384,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Każdy ma jakieś ograniczenia.",
+     "at": 41.968452380952385,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Szlug próbuje zapalić papierosa nosem. Wiatr zawiewa mu dym w twarz.",
+     "at": 45.069345238095245,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Nawet na zamku nie da się spokojnie zapalić.",
+     "at": 51.749345238095245,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Może to znak, żeby wreszcie przestać.",
+     "at": 56.714562629399595,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Księże, ja już próbowałem. Papieros sam wraca.",
+     "at": 61.314562629399596,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug",
+      "look": {
+       "prop": "nose"
+      }
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "loc": "Zamek Ruperta",
+    "location": "zamek"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 64.0304761904762,
+   "say": [
+    {
+     "t": "Na dziedzińcu Nafaso staje na środku i rozkłada ręce.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Ja, Jan Nafaso, obejmuję ten zamek we władanie!",
+     "at": 6.404999999999999,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie obejmujesz. Ja go kupię.",
+     "at": 11.299999999999999,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Za późno. Ja już jestem księciem.",
+     "at": 14.325,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Księciem czego?",
+     "at": 18.03,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Księciem Żurku i Królem Kiełbasy.",
+     "at": 20.144285714285715,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Brakuje ci tylko korony.",
+     "at": 23.849285714285713,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Mam ją w plecaku. Z folii aluminiowej.",
+     "at": 26.692142857142855,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nafaso wyciąga z plecaka krzywo złożoną koronę z folii aluminiowej i wkłada ją na głowę.",
+     "at": 30.822142857142858,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Wyglądasz jak pieczony ziemniak.",
+     "at": 39.20214285714286,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "To obraza majestatu.",
+     "at": 42.69261904761905,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Za obrazę majestatu grozi kara: trzy dni jedzenia bigosu z lodów!",
+     "at": 45.11047619047619,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nikt nie będzie jadł bigosu z lodów. I nikt nie jest tu prawdziwym księciem.",
+     "at": 51.53547619047619,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Wszyscy wybuchają śmiechem.",
+     "at": 60.03547619047619,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso",
+      "look": {
+       "crown": 1
+      }
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "location": "zamek"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 84.6736076604555,
+   "say": [
+    {
+     "t": "Grupa siada w miejscu do odpoczynku. Nafaso wyciąga z plecaka plastikowy pojemnik.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Tylko nie mów, że znowu przyniosłeś to swoje jedzenie.",
+     "at": 8.870000000000001,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "To jest uczta w stylu średniowiecznym. Chleb, kiełbasa, musztarda i jogurt.",
+     "at": 14.141428571428573,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Jogurt?",
+     "at": 21.416428571428575,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Dla szlachetności.",
+     "at": 22.883095238095244,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "W średniowieczu nie było takich jogurtów.",
+     "at": 25.313095238095244,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Skąd wiesz? Byłeś tam?",
+     "at": 29.324702380952388,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "On był w średniowieczu. Tylko wtedy nie było jeszcze jego karty kredytowej.",
+     "at": 32.09470238095239,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Teleki robi zdjęcie pojemnikowi.",
+     "at": 39.92405020703935,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "To zdjęcie trafi na moje media społecznościowe. Podpiszę: „Prywatna degustacja na Zamku Ruperta”.",
+     "at": 43.54405020703935,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Napisz prawdę: „Nafaso przyniósł podejrzany prowiant”.",
+     "at": 51.80565734989649,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Jedzenie zostawcie w pojemniku, a śmieci zabierzcie ze sobą. Zamek nie jest wysypiskiem.",
+     "at": 57.077085921325065,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Księże, ja mam kulturę. Jestem teraz szlachtą.",
+     "at": 66.77708592132507,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Szlachta nie trzymała chyba kiełbasy w kieszeni kurtki.",
+     "at": 71.58708592132507,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "To była szlachta oszczędna.",
+     "at": 77.5686076604555,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Wszyscy kończą odpoczynek.",
+     "at": 80.7636076604555,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso",
+      "look": {
+       "prop": "kanapka",
+       "crown": 1
+      }
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki",
+      "look": {
+       "prop": "phone"
+      }
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "loc": "Książęca uczta",
+    "location": "zamek"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 71.97242753623189,
+   "say": [
+    {
+     "t": "Grupa jeszcze raz spogląda na zamek.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Przyznaję, zamek ma klimat. Mógłbym tu zrobić hotel.",
+     "at": 4.96,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "A kto by w nim spał?",
+     "at": 9.80642857142857,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Ludzie z pieniędzmi.",
+     "at": 12.32547619047619,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Ja bym spał w kuchni.",
+     "at": 14.743333333333332,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ty byś spał w spiżarni.",
+     "at": 17.428333333333335,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "To nawet lepiej. Blisko jedzenia.",
+     "at": 20.190238095238097,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Dobrze, że tu przyjechaliśmy. Historia przypomina nam, że miasto jest czymś więcej niż parkingiem przed sklepem.",
+     "at": 23.8952380952381,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "A papierosy?",
+     "at": 35.9952380952381,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Papierosy nadal są złym pomysłem.",
+     "at": 38.00393374741201,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Czyli nic się nie zmieniło.",
+     "at": 42.203933747412016,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Grupa odchodzi od zamku. Nafaso odwraca się jeszcze raz i salutuje folią aluminiową.",
+     "at": 45.59849896480332,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Żegnaj, Rupertogródzie! Kiedyś wrócę po koronę!",
+     "at": 53.63849896480332,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie wrócisz. Ja kupię zamek i zmienię nazwę na Telekigród.",
+     "at": 58.533498964803314,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Brzmi jak choroba.",
+     "at": 63.83528467908903,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Wszyscy odchodzą, kłócąc się o to, kto ma rację.",
+     "at": 66.19242753623189,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.07,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Nafaso",
+      "look": {
+       "crown": 1
+      }
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.17750000000000002,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.28500000000000003,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.3925,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.5,
+      "s": 0.78,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.6075000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.7150000000000001,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8225,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.9300000000000002,
+      "s": 0.78,
+      "f": 1,
+      "tag": "Chrupka"
+     }
+    ],
+    "location": "zamek"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 44.9440605590062,
+   "say": [
+    {
+     "t": "Ostatnie ujęcie: Nafaso idzie z pustym pojemnikiem. Zatrzymuje się i zagląda do środka.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Wiecie co? Na zamku było fajnie, ale człowiek i tak najlepiej czuje się pod Biedrą.",
+     "at": 9.295,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Bo tam jest ławka.",
+     "at": 17.25,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "I parówki.",
+     "at": 19.81304347826087,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "I potencjał inwestycyjny.",
+     "at": 21.56304347826087,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "I nadzieja, że jutro będziecie rozsądniejsi.",
+     "at": 24.3603649068323,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Jutro zrobię królewski rosół z oranżadą.",
+     "at": 29.6603649068323,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ja wysiadam.",
+     "at": 33.9603649068323,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Koniec odcinka.",
+     "at": 35.96906055900621,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.2,
+      "s": 0.95,
+      "f": 0,
+      "tag": "Nafaso",
+      "look": {
+       "prop": "kubek",
+       "crown": 1
+      }
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.4,
+      "s": 0.95,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.6000000000000001,
+      "s": 0.95,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.8,
+      "s": 0.95,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir"
+     }
+    ],
+    "end": [
+     "RADNI SPOD BIEDRY",
+     "KONIEC ODCINKA 4",
+     "Żegnaj, Rupertogródzie!"
+    ],
+    "location": "biedra"
+   }
+  }
+ ],
+ "dur": 738.5127436798518,
+ "age": 12,
+ "film": 1
+}

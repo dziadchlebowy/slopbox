@@ -1,0 +1,49 @@
+{
+ "k": "show",
+ "title": "Dobranocka Świąteczna",
+ "desc": "Bajka na dobranoc: latarnia, miś polarny i świecące gwiazdy.",
+ "segs": [
+  {
+   "v": "lantern",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Dobranoc, kochani. Latarnia świeci, żeby święty Mikołaj znalazł Wasz dom.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "polarbear",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Miś polarny śpi pod gwiazdami. Jemu też śni się coś ciepłego.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "xmasroom2",
+   "dur": 9,
+   "say": [
+    {
+     "t": "W domu cicho. Tylko choinka mruga do zegara.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "steamxmas",
+   "dur": 8,
+   "say": [
+    {
+     "t": "Dobranoc. Do jutra, i do Wigilii.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 36,
+ "age": 7
+}

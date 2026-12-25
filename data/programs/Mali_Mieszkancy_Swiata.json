@@ -1,0 +1,59 @@
+{
+ "k": "show",
+ "title": "Mali Mieszkańcy Świata",
+ "desc": "Zwierzęta w krótkich portretach: kot, pies, lis arktyczny, owca i krowa morska.",
+ "segs": [
+  {
+   "v": "cat1",
+   "dur": 8,
+   "say": [
+    {
+     "t": "Kot pręgowany: najlepszy drapieżnik w domu, o ile nie liczyć lodówki.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "puppy",
+   "dur": 8,
+   "say": [
+    {
+     "t": "Szczeniak uczy się świata nosem. Nos się nie myli, tylko czasem prowadzi do kapci.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "arcticfox",
+   "dur": 8,
+   "say": [
+    {
+     "t": "Lis arktyczny zmienia futro razem z porami roku: latem brązowe, zimą białe.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "sheep",
+   "dur": 8,
+   "say": [
+    {
+     "t": "Owca pasie się na łące i udaje, że nie słyszy owczarka.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "manatee",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Krowa morska to roślinożerca, który większość dnia spędza na jedzeniu roślin. Marzenie każdego lenia.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 42,
+ "age": 0
+}

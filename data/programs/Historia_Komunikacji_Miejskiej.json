@@ -1,0 +1,51 @@
+{
+ "k": "show",
+ "title": "Historia Komunikacji Miejskiej",
+ "desc": "Jak jeździło się dawniej i dlaczego trasy zmieniały zdanie.",
+ "segs": [
+  {
+   "v": "oldforest",
+   "dur": 15,
+   "say": [
+    {
+     "t": "Każda linia ma swoją historię. Niektóre mają nawet kilka wersji, bo trasa zmieniała zdanie.",
+     "at": 1
+    },
+    {
+     "t": "Dawne rozkłady żyją w tabeli, którą można przeglądać do woli.",
+     "at": 7.5
+    }
+   ]
+  },
+  {
+   "v": "golden",
+   "dur": 40,
+   "say": [
+    {
+     "t": "Dawniej autobus jechał wolniej, ale za to z większym przekonaniem.",
+     "at": 1
+    },
+    {
+     "t": "Przystanki wyrastały tam, gdzie ktoś kiedyś stanął i czekał wystarczająco długo.",
+     "at": 20
+    }
+   ]
+  },
+  {
+   "v": "gull",
+   "dur": 49,
+   "say": [
+    {
+     "t": "Zarząd Komunikacji Miejskiej od początku miał jedną zasadę: kurs ma być, a pasażer ma wsiąść.",
+     "at": 1
+    },
+    {
+     "t": "Reszta to szczegóły, o których opowiemy po przerwie.",
+     "at": 24.5
+    }
+   ]
+  }
+ ],
+ "dur": 104,
+ "age": 0
+}

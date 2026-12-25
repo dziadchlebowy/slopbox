@@ -1,0 +1,65 @@
+{
+ "k": "show",
+ "title": "Dobranocka: Cichy Las",
+ "desc": "Opowieść na dobranoc dla małych i dużych.",
+ "segs": [
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Dobranoc, kochani. Gwiazdy już wyszły, żeby pilnować Waszych snów.",
+     "at": 1
+    },
+    {
+     "t": "Zamknijcie oczy. Policzę do trzech, bez pośpiechu.",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "v": "horses",
+   "dur": 15,
+   "say": [
+    {
+     "t": "Konie biegną do swojej stajni, bo i one idą spać.",
+     "at": 1
+    },
+    {
+     "t": "Kopyta cichną jak cykady.",
+     "at": 7.5
+    }
+   ]
+  },
+  {
+   "v": "mystic",
+   "dur": 41,
+   "say": [
+    {
+     "t": "W lesie zasypiają wszystkie zwierzęta.",
+     "at": 1
+    },
+    {
+     "t": "Nawet sowa mówi: ciii.",
+     "at": 20.5
+    }
+   ]
+  },
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "A w domu ciepło i dobrze, bo za oknem pada deszcz.",
+     "at": 1
+    },
+    {
+     "t": "Dobranoc.",
+     "at": 5
+    }
+   ]
+  }
+ ],
+ "dur": 77,
+ "age": 7
+}

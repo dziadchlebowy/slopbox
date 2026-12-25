@@ -1,0 +1,178 @@
+{
+ "k": "show",
+ "title": "Cuda do Domu",
+ "desc": "Okazje dnia, których nikt nie planował kupować.",
+ "segs": [
+  {
+   "v": "sandhand",
+   "dur": 14,
+   "prod": "Cud-Mop Turbo 3000",
+   "p": 54,
+   "o": 166,
+   "dc": 67,
+   "say": [
+    {
+     "t": "Cud-Mop Turbo 3000! Dziś tylko 54 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "cozy",
+   "dur": 11,
+   "prod": "Patelnia, która pamięta PRL",
+   "p": 48,
+   "o": 155,
+   "dc": 68,
+   "say": [
+    {
+     "t": "Patelnia, która pamięta PRL! Dziś tylko 48 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "xmas",
+   "dur": 11,
+   "prod": "Skarpety Antyzgubne, dwanaście par",
+   "p": 162,
+   "o": 548,
+   "dc": 70,
+   "say": [
+    {
+     "t": "Skarpety Antyzgubne, dwanaście par! Dziś tylko 162 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "leaves",
+   "dur": 13,
+   "prod": "Zestaw Noży Katana Kuchenna",
+   "p": 133,
+   "o": 313,
+   "dc": 57,
+   "say": [
+    {
+     "t": "Zestaw Noży Katana Kuchenna! Dziś tylko 133 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "books",
+   "dur": 13,
+   "prod": "Poduszka Chmurka Max",
+   "p": 127,
+   "o": 370,
+   "dc": 65,
+   "say": [
+    {
+     "t": "Poduszka Chmurka Max! Dziś tylko 127 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "prod": "Obieraczka do Wszystkiego",
+   "p": 142,
+   "o": 443,
+   "dc": 68,
+   "say": [
+    {
+     "t": "Obieraczka do Wszystkiego! Dziś tylko 142 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "salad",
+   "dur": 11,
+   "prod": "Latarka Słoneczna dziewięć w jednym",
+   "p": 164,
+   "o": 340,
+   "dc": 51,
+   "say": [
+    {
+     "t": "Latarka Słoneczna dziewięć w jednym! Dziś tylko 164 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "oldforest",
+   "dur": 15,
+   "prod": "Kołdra Samopoprawiająca",
+   "p": 55,
+   "o": 150,
+   "dc": 63,
+   "say": [
+    {
+     "t": "Kołdra Samopoprawiająca! Dziś tylko 55 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "turkey",
+   "dur": 11,
+   "prod": "Garnek Parowy Ekspres",
+   "p": 113,
+   "o": 255,
+   "dc": 55,
+   "say": [
+    {
+     "t": "Garnek Parowy Ekspres! Dziś tylko 113 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "horses",
+   "dur": 15,
+   "prod": "Szczotka do Grzbietu Premium",
+   "p": 135,
+   "o": 422,
+   "dc": 68,
+   "say": [
+    {
+     "t": "Szczotka do Grzbietu Premium! Dziś tylko 135 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "spa",
+   "dur": 11,
+   "prod": "Cud-Mop Turbo 3000",
+   "p": 25,
+   "o": 89,
+   "dc": 71,
+   "say": [
+    {
+     "t": "Cud-Mop Turbo 3000! Dziś tylko 25 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "glassheart",
+   "dur": 11,
+   "prod": "Patelnia, która pamięta PRL",
+   "p": 91,
+   "o": 221,
+   "dc": 58,
+   "say": [
+    {
+     "t": "Patelnia, która pamięta PRL! Dziś tylko 91 złotych! Zadzwoń teraz!",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 147,
+ "age": 0,
+ "overlay": "shop"
+}

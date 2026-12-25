@@ -1,0 +1,51 @@
+{
+ "k": "show",
+ "title": "Wiewiórcze Życie",
+ "desc": "Trzy odcinki o wiewiórkach: zapasy, ogon i kobel.",
+ "segs": [
+  {
+   "v": "sq1",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Wiewiórka pospolita to mistrzyni logistyki: zbiera orzechy i ukrywa je w setkach miejsc.",
+     "at": 1
+    },
+    {
+     "t": "Część zapasów zapomina, a z zapomnianych orzechów wyrastają nowe drzewa.",
+     "at": 12.5
+    }
+   ]
+  },
+  {
+   "v": "sq2",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Ogon służy jej za ster, parasol i kołdrę, wszystko w jednym.",
+     "at": 1
+    },
+    {
+     "t": "Przy skoku z gałęzi pomaga utrzymać równowagę.",
+     "at": 13.5
+    }
+   ]
+  },
+  {
+   "v": "sq3",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Wiewiórki zasypiają w gniazdach zwanych koblami, zbudowanych z gałązek i mchu.",
+     "at": 1
+    },
+    {
+     "t": "Jeśli zobaczysz kobel wysoko na drzewie, ktoś tam właśnie ma urlop.",
+     "at": 12.5
+    }
+   ]
+  }
+ ],
+ "dur": 77,
+ "age": 0
+}

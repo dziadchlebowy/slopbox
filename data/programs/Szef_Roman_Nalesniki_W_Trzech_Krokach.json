@@ -1,0 +1,236 @@
+{
+ "k": "show",
+ "title": "Szef Roman: Naleśniki w Trzech Krokach (animacja 3D)",
+ "desc": "Lekcja gotowania w 3D: ciasto, patelnia i nadzienie, czyli jak zrobić naleśniki, które wychodzą.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 48.394090909090906,
+   "say": [
+    {
+     "t": "Karczma Naleśnikarnia. Dziś szef kuchni Roman pokaże, jak zrobić naleśniki w trzech krokach.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Krok pierwszy: ciasto. Na szklankę mąki bierzemy szklankę mleka, jedno jajko, szczyptę soli i łyżkę oleju.",
+     "at": 9.72,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Wiele osób robi z tego gęstą kluchę. Jak tego uniknąć?",
+     "at": 19.630000000000003,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Mieszamy najpierw mąkę z jajkiem, potem powoli dolewamy mleko, żeby nie było grudek. Gotowe ciasto ma być jak gęsta śmietanka.",
+     "at": 24.702727272727273,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "A czy ciasto musi odpocząć?",
+     "at": 36.31272727272727,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Tak. Kwadrans do pół godziny, żeby mąka napęczniała. Naleśniki są wtedy delikatniejsze.",
+     "at": 39.29909090909091,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Roman",
+      "x": -1.5,
+      "z": -5.2,
+      "yaw": 0.15
+     },
+     {
+      "ref": "Kasia",
+      "x": 1.5,
+      "z": -5.2,
+      "yaw": -0.15
+     }
+    ],
+    "title": "Szef Roman",
+    "sub": "Naleśniki w trzech krokach · animacja 3D",
+    "loc": "Karczma Naleśnikarnia",
+    "cam": {
+     "c": [
+      0,
+      1.8,
+      -4
+     ],
+     "d": [
+      8.5,
+      6.5
+     ],
+     "yaw": [
+      -0.3,
+      0.2
+     ],
+     "pitch": 0.16
+    },
+    "location": "interior"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 34.08727272727272,
+   "say": [
+    {
+     "t": "Krok drugi: patelnia. Musi być dobrze rozgrzana, ale nie dymiąca. Wlewamy cienką warstwę ciasta i obracamy patelnię, żeby rozlało się równo.",
+     "at": 1,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "A kiedy przewracać?",
+     "at": 13.8,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Gdy brzegi się zetną, a środek przestanie błyszczeć. Zwykle po minucie. Pierwszy naleśnik wychodzi najgorzej, to tradycja.",
+     "at": 16.168181818181818,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Dlatego pierwszy dostaje kot Filemon.",
+     "at": 27.438181818181818,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Dokładnie tak.",
+     "at": 31.197272727272725,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Roman",
+      "x": 2,
+      "z": -6.3,
+      "yaw": 0
+     },
+     {
+      "ref": "Kasia",
+      "x": 4.4,
+      "z": -6.3,
+      "yaw": -0.2
+     }
+    ],
+    "cam": {
+     "c": [
+      3.2,
+      1.9,
+      -6.4
+     ],
+     "d": [
+      7.5,
+      5.5
+     ],
+     "yaw": [
+      0.2,
+      -0.15
+     ],
+     "pitch": 0.1
+    },
+    "location": "interior"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 31.610909090909093,
+   "say": [
+    {
+     "t": "Krok trzeci: nadzienie. Ser z cukrem, dżem, jabłka z cynamonem albo, dla odważnych, wszystko naraz.",
+     "at": 1,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Na tablicy w karczmie jest motto miasta po łacinie.",
+     "at": 10.315000000000001,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Plus quam domum laganorum perdere possumus. Nie tylko naleśniki potrafimy spartaczyć. Ale tym razem się udało.",
+     "at": 15.155909090909091,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "I tak powstał naleśnik idealny. Smacznego, Zembaczyn!",
+     "at": 25.40590909090909,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Roman",
+      "x": -1.5,
+      "z": -5.2,
+      "yaw": 0.15
+     },
+     {
+      "ref": "Kasia",
+      "x": 1.5,
+      "z": -5.2,
+      "yaw": -0.15
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.8,
+      -4
+     ],
+     "d": [
+      6,
+      8
+     ],
+     "yaw": [
+      0.3,
+      -0.2
+     ],
+     "pitch": 0.15
+    },
+    "location": "interior"
+   }
+  }
+ ],
+ "dur": 114.09227272727271,
+ "age": 0,
+ "film": 1
+}

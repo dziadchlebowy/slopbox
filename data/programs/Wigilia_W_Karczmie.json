@@ -1,0 +1,258 @@
+{
+ "k": "show",
+ "title": "Wigilia w Karczmie (animacja 3D)",
+ "desc": "Świąteczna animacja 3D: pierwsza gwiazdka, opłatek, dwanaście potraw i puste miejsce przy stole.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 28.362727272727273,
+   "say": [
+    {
+     "t": "Wigilia w Karczmie Naleśnikarnia. Za oknem śnieg, na stole biały obrus, a pod nim, według tradycji, odrobina siana.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Zanim siądziemy do stołu, wypatrujemy pierwszej gwiazdki.",
+     "at": 11.675,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Babciu, widzę! To chyba samolot.",
+     "at": 18.275000000000002,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "To na pewno gwiazdka. Samoloty nie mają takiego charakteru.",
+     "at": 21.647727272727273,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Babcia",
+      "x": -2.4,
+      "z": -5.2,
+      "yaw": 0.25
+     },
+     {
+      "ref": "Kasia",
+      "x": 0,
+      "z": -5.2,
+      "yaw": 0
+     },
+     {
+      "ref": "Roman",
+      "x": 2.4,
+      "z": -5.2,
+      "yaw": -0.25,
+      "look": {
+       "shirt": "#7c2d12",
+       "pants": "#1f2937",
+       "hair": "#2b1b0e",
+       "hat": null
+      }
+     }
+    ],
+    "title": "Wigilia w Karczmie",
+    "sub": "animacja 3D · świąteczna",
+    "loc": "Karczma Naleśnikarnia",
+    "cam": {
+     "c": [
+      0,
+      1.8,
+      -4
+     ],
+     "d": [
+      9,
+      7
+     ],
+     "yaw": [
+      -0.25,
+      0.25
+     ],
+     "pitch": 0.16
+    },
+    "location": "interior"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 27.319545454545455,
+   "say": [
+    {
+     "t": "Teraz opłatek. Łamiemy się nim i składamy sobie życzenia.",
+     "at": 1,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Życzę ci, babciu, żeby w nowym roku autobus przyjeżdżał punktualnie.",
+     "at": 7.6000000000000005,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "A ja życzę tobie, żeby naleśniki zawsze wychodziły.",
+     "at": 13.754545454545454,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "A ja życzę wszystkim, żeby motto miasta nigdy nie okazało się prawdą.",
+     "at": 19.754545454545454,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Babcia",
+      "x": -2.4,
+      "z": -5.2,
+      "yaw": 0.25
+     },
+     {
+      "ref": "Kasia",
+      "x": 0,
+      "z": -5.2,
+      "yaw": 0
+     },
+     {
+      "ref": "Roman",
+      "x": 2.4,
+      "z": -5.2,
+      "yaw": -0.25,
+      "look": {
+       "shirt": "#7c2d12",
+       "pants": "#1f2937",
+       "hair": "#2b1b0e",
+       "hat": null
+      }
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.9,
+      -5
+     ],
+     "d": [
+      5.5,
+      4
+     ],
+     "yaw": [
+      0.3,
+      -0.3
+     ],
+     "pitch": 0.1
+    },
+    "location": "interior"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 33.35818181818181,
+   "say": [
+    {
+     "t": "Na stole dwanaście potraw: barszcz z uszkami, pierogi, ryba, kapusta z grzybami i makowiec.",
+     "at": 1,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "A to puste miejsce przy stole?",
+     "at": 11.000000000000002,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Dla niespodziewanego gościa. Tak nakazuje tradycja.",
+     "at": 14.21818181818182,
+     "who": "Babcia",
+     "p": 1.3,
+     "r": 0.85
+    },
+    {
+     "t": "Tradycja nie mówi, że gość nie może być kotem.",
+     "at": 20.21818181818182,
+     "who": "Roman",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Zaśpiewano kolędy, a w oknie zaświeciła się pierwsza gwiazdka. Wesołych Świąt!",
+     "at": 25.028181818181817,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Babcia",
+      "x": -2.4,
+      "z": -5.2,
+      "yaw": 0.25
+     },
+     {
+      "ref": "Kasia",
+      "x": 0,
+      "z": -5.2,
+      "yaw": 0
+     },
+     {
+      "ref": "Roman",
+      "x": 2.4,
+      "z": -5.2,
+      "yaw": -0.25,
+      "look": {
+       "shirt": "#7c2d12",
+       "pants": "#1f2937",
+       "hair": "#2b1b0e",
+       "hat": null
+      }
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.8,
+      -4
+     ],
+     "d": [
+      8,
+      10
+     ],
+     "yaw": [
+      0.2,
+      -0.35
+     ],
+     "pitch": 0.2
+    },
+    "location": "interior"
+   }
+  }
+ ],
+ "dur": 89.04045454545454,
+ "age": 0,
+ "film": 1
+}

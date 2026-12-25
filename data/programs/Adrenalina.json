@@ -1,0 +1,53 @@
+{
+ "k": "show",
+ "title": "Adrenalina",
+ "desc": "Kolejka górska, rafting, wspinaczka i lodowiec.",
+ "segs": [
+  {
+   "v": "coaster",
+   "dur": 28,
+   "say": [
+    {
+     "t": "Widok z pierwszej osoby na kolejce górskiej: żołądek zostaje na pierwszej pętli.",
+     "at": 1
+    },
+    {
+     "t": "Fizyka mówi, że to tylko zamiana energii potencjalnej w kinetyczną, ale krzyk mówi coś innego.",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "v": "rafting",
+   "dur": 18,
+   "say": [
+    {
+     "t": "Rafting to spływ pontonem po górskiej rzece. Sternik wydaje komendy, a załoga robi wszystko odwrotnie.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "climber",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Alpinista wspina się metr po metrze, a każdy metr to osobna decyzja.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "glacier",
+   "dur": 12,
+   "say": [
+    {
+     "t": "Lodowiec to rzeka lodu, która płynie tak wolno, że nikt nie zdąży tego zauważyć.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 67,
+ "age": 0
+}

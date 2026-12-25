@@ -1,0 +1,65 @@
+{
+ "k": "show",
+ "title": "Woda i Spokój",
+ "desc": "Szum wody w trybie slow.",
+ "segs": [
+  {
+   "v": "waterfall1",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Woda spada z wysokości, jakby miała ważne spotkanie w dolinie.",
+     "at": 1
+    },
+    {
+     "t": "Skały milczą. Strumień opowiada za nich.",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "v": "waterfall3",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Szum wody ma w sobie więcej muzyki niż niejedna playlista.",
+     "at": 1
+    },
+    {
+     "t": "Tu nawet cisza płynie.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "Jezioro trzyma niebo w kieszeni i wypuszcza je dopiero wieczorem.",
+     "at": 1
+    },
+    {
+     "t": "Cisza ma tu głos, ale tylko dla tych, którzy słuchają.",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "v": "byron",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Fale, deski i ludzie, którzy mają czas.",
+     "at": 1
+    },
+    {
+     "t": "Piana wraca do morza jak dobry żart.",
+     "at": 13.5
+    }
+   ]
+  }
+ ],
+ "dur": 93,
+ "age": 0
+}

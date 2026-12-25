@@ -1,0 +1,1331 @@
+{
+ "k": "show",
+ "title": "Radni spod Biedry (odc. 3): Bigos z lodów i kryzys na Malborskiej",
+ "desc": "Nafaso otwiera na chodniku kuchnię autorską. Żyrmuny wstrzymują oddech.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 58.23217391304348,
+   "say": [
+    {
+     "t": "Jan Nafaso przychodzi pod Biedronkę z reklamówką. Wyciąga z niej kapustę kiszoną, dwa opakowania lodów waniliowych, słoik musztardy i podejrzanie wyglądający kawałek kiełbasy.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Co ty tam znowu taszczysz?",
+     "at": 16.775000000000002,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Składniki.",
+     "at": 20.07717391304348,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Do czego?",
+     "at": 21.82717391304348,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Do bigosu.",
+     "at": 23.558695652173917,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Przecież mówiłeś, że robisz bigos z lodów.",
+     "at": 25.308695652173917,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "No i robię. Trzeba tylko zachować proporcje.",
+     "at": 30.08913043478261,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Jakie proporcje?",
+     "at": 34.72913043478261,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Dwie gałki lodów na pół kilo kapusty. Musztarda według uznania.",
+     "at": 37.10739130434783,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "To nie jest bigos. To jest zrzygos.",
+     "at": 43.36239130434783,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "A tu mam zakwas. Stał od listopada.",
+     "at": 47.496086956521744,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Którego roku?",
+     "at": 51.371086956521744,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Nie pamiętam. Ale nabrał charakteru.",
+     "at": 53.472173913043484,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.38,
+      "s": 1,
+      "f": 0,
+      "tag": "Nafaso",
+      "look": {
+       "prop": "parowka"
+      }
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.62,
+      "s": 1,
+      "f": 1,
+      "tag": "Szlug",
+      "look": {
+       "prop": "cig"
+      }
+     },
+     {
+      "ref": "Pot",
+      "x": 0.5
+     }
+    ],
+    "title": "RADNI SPOD BIEDRY",
+    "sub": "Odcinek 3: „Bigos z lodów i kryzys na Malborskiej”",
+    "loc": "Żyrmuny · Biedronka, ul. Suwalska przy Malborskiej",
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 56.73949629508554,
+   "say": [
+    {
+     "t": "Do ławki dołączają Bartosz Korek, Danuta Szczotka, Piotr Sardyński, Rafał Ewko i Grażyna Chrupka.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Co to za zapach?",
+     "at": 10.145000000000001,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Ja czuję coś między śmietnikiem a mleczarnią.",
+     "at": 12.340238095238096,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Janek, co ty znowu wymyśliłeś?",
+     "at": 16.883095238095237,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "BIGOS LODOWY. Nowa kuchnia żyrmuńska.",
+     "at": 20.211666666666666,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "A można spróbować?",
+     "at": 24.256666666666668,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Piotr, nie rób tego. Masz jeszcze rodzinę.",
+     "at": 26.76719298245614,
+     "who": "Ewko",
+     "p": 1.05,
+     "r": 1.12
+    },
+    {
+     "t": "Nafaso miesza składniki plastikową łyżką.",
+     "at": 30.854692982456143,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Najpierw lody, potem kapusta, potem kiełbasa. Na koniec musztarda. I trzeba to odstawić, żeby się przegryzło.",
+     "at": 35.23969298245614,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ile?",
+     "at": 45.40469298245614,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Minimum trzy dni.",
+     "at": 46.67425819984744,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "To będzie stało pod sklepem trzy dni?",
+     "at": 49.01925819984744,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Jak trzeba, to i tydzień.",
+     "at": 52.91449629508554,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.08,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.2,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.32,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.44000000000000006,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.56,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.6799999999999999,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.92,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Chrupka"
+     },
+     {
+      "ref": "Pot",
+      "x": 0.16
+     }
+    ],
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 56.29521221532091,
+   "say": [
+    {
+     "t": "Podjeżdża Krzysztof Teleki. Wysiada z samochodu, trzymając papierową torbę z drogimi zakupami.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Co tu tak śmierdzi? Ktoś otworzył kontener?",
+     "at": 9.89,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "To kuchnia autorska, paniczu.",
+     "at": 14.053392857142857,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Wygląda jak coś, co powinno być zutylizowane.",
+     "at": 17.418392857142855,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Ty się nie znasz. To jest fusion.",
+     "at": 21.733571428571427,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Fusion czego? Śmietnika z lodówką?",
+     "at": 25.43857142857143,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Krzysiu, nie obrażaj. Może nawet dobre.",
+     "at": 28.918928571428573,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "To spróbuj.",
+     "at": 32.97607142857143,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Nie, ja tylko mówię, że może.",
+     "at": 34.71089285714286,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Teleki robi zdjęcie garnka.",
+     "at": 37.958511904761906,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Wrzucę to do internetu. Niech ludzie zobaczą, co się dzieje na Żyrmunach.",
+     "at": 41.153511904761906,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Oznacz mnie. Jan Nafaso, szef kuchni.",
+     "at": 47.593690476190474,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Szef kuchni polowej. Bez kuchni.",
+     "at": 51.638690476190476,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Auto",
+      "x": 0.82,
+      "move": [
+       1.3,
+       0.82
+      ]
+     },
+     {
+      "ref": "Pot",
+      "x": 0.12
+     },
+     {
+      "ref": "Nafaso",
+      "x": 0.25,
+      "s": 1,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.38,
+      "s": 1,
+      "f": 0,
+      "tag": "Szlug",
+      "look": {
+       "prop": "cig"
+      }
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.5,
+      "s": 1,
+      "f": 0,
+      "tag": "Chrupka"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.66,
+      "s": 1,
+      "f": 1,
+      "tag": "Teleki",
+      "move": [
+       0.82,
+       0.66
+      ],
+      "look": {
+       "prop": "phone"
+      }
+     }
+    ],
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 79.21146739130435,
+   "say": [
+    {
+     "t": "Przychodzi ksiądz Gniewomir Boguciewicz.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Szczęść Boże. Co państwo przygotowują?",
+     "at": 5.300000000000001,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Bigos, księże. Tylko nowoczesny.",
+     "at": 10,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Z czego?",
+     "at": 13.620000000000001,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Z lodów, kapusty, kiełbasy i musztardy.",
+     "at": 15.32,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Rozumiem. A czy ktoś państwa prosił o przygotowanie tego dania?",
+     "at": 19.535,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Nie, ale lud potrzebuje nowych smaków.",
+     "at": 26.735,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Lud potrzebuje chyba przede wszystkim świeżych produktów i zdrowego rozsądku.",
+     "at": 30.865000000000002,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Ksiądz zawsze musi wszystko komplikować.",
+     "at": 39.465,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Wojciechu, ostatnio widziałem, jak próbowałeś palić papierosa przez nos.",
+     "at": 44.06065217391305,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "To była sytuacja wyjątkowa.",
+     "at": 52.16065217391305,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "U ciebie każda sytuacja jest wyjątkowa.",
+     "at": 55.55521739130435,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Księże, a jak się poświęci bigos, to będzie bezpieczniejszy?",
+     "at": 60.35521739130435,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie. Poświęcenie nie zastępuje lodówki ani terminu przydatności do spożycia.",
+     "at": 66.35521739130435,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Wreszcie ktoś powiedział mu prawdę.",
+     "at": 74.85521739130435,
+     "who": "Ewko",
+     "p": 1.05,
+     "r": 1.12
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.1,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.30000000000000004,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.5,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.9,
+      "s": 0.9,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir",
+      "move": [
+       1.1,
+       0.9
+      ],
+      "look": {
+       "prop": "book"
+      }
+     },
+     {
+      "ref": "Pot",
+      "x": 0.65
+     }
+    ],
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 65.67146589299335,
+   "say": [
+    {
+     "t": "Danuta Szczotka zauważa, że reklamówka z resztą składników przewróciła się na chodnik.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Jan! Twoja kapusta leży na ziemi!",
+     "at": 9.21,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "TO NIE KAPUSTA, TO BAZA SMAKOWA!",
+     "at": 12.781428571428572,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Zaraz ktoś w to wejdzie.",
+     "at": 16.40142857142857,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Trzeba zabezpieczyć teren.",
+     "at": 19.244285714285713,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Mam w samochodzie pachołek.",
+     "at": 22.470601503759397,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Po co ci pachołek?",
+     "at": 25.41970864661654,
+     "who": "Ewko",
+     "p": 1.05,
+     "r": 1.12
+    },
+    {
+     "t": "Bo mam samochód, w przeciwieństwie do niektórych.",
+     "at": 27.68578007518797,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Teleki przynosi pachołek i ustawia go obok rozlanej zalewy.",
+     "at": 32.30453007518797,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "No, teraz wygląda jak poważna inwestycja drogowa.",
+     "at": 38.21953007518797,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "To jest strefa gastronomiczna. Nie dotykać!",
+     "at": 43.646703988231444,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Janek, te lody już się całkiem roztopiły.",
+     "at": 48.20170398823144,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "I BARDZO DOBRZE! Będą miały konsystencję sosu.",
+     "at": 52.420751607279065,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ja zaraz zadzwonię po kogoś, żeby to posprzątał.",
+     "at": 57.23075160727907,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Nie wolno! To dojrzewa!",
+     "at": 62.01646589299335,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.08,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.2,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.32,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Teleki"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.44000000000000006,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.56,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.6799999999999999,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.92,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Chrupka"
+     },
+     {
+      "ref": "Cone",
+      "x": 0.16
+     },
+     {
+      "ref": "Pot",
+      "x": 0.3
+     }
+    ],
+    "loc": "Kryzys na Malborskiej",
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 87.18358187134503,
+   "say": [
+    {
+     "t": "Nafaso nakłada wszystkim po odrobinie bigosu do plastikowych kubeczków.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Proszę państwa, degustacja. Pierwsza edycja Żyrmuńskiego Festiwalu Bigosu Lodowego.",
+     "at": 7.935,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ja podziękuję.",
+     "at": 15.89,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Ja też.",
+     "at": 17.923333333333332,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Może symbolicznie?",
+     "at": 19.39,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Piotr, nie musisz udowadniać odwagi.",
+     "at": 21.900526315789474,
+     "who": "Ewko",
+     "p": 1.05,
+     "r": 1.12
+    },
+    {
+     "t": "Dajcie mi powąchać.",
+     "at": 25.53266917293233,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Chrupka pochyla się nad kubeczkiem, po czym natychmiast się odsuwa.",
+     "at": 27.970764411027567,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Janek, to pachnie jak skarpeta po maratonie.",
+     "at": 34.565764411027565,
+     "who": "Chrupka",
+     "p": 1.55,
+     "r": 1.05
+    },
+    {
+     "t": "Czyli aromat intensywny. Bardzo dobrze.",
+     "at": 39.02766917293233,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Teleki dostaje telefon od ojca.",
+     "at": 43.24266917293233,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Halo, tato?",
+     "at": 46.777669172932335,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Krzysiu, dlaczego dostałem zdjęcie jakiegoś garnka z twoim komentarzem „lokalna gastronomia”?",
+     "at": 48.512490601503764,
+     "who": "Tomasz Teleki",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Bo tu się dzieją rzeczy nie do opisania.",
+     "at": 58.195823934837094,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "To wracaj do apteki i przestań się wygłupiać.",
+     "at": 62.13153822055138,
+     "who": "Tomasz Teleki",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Ale ja chciałem zrobić promocję!",
+     "at": 67.28153822055138,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "To zrób promocję na elektrolity. Przydadzą się po tym, co tam jedzą.",
+     "at": 70.6101096491228,
+     "who": "Tomasz Teleki",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Widzisz? Nawet twój ojciec docenia mój projekt.",
+     "at": 77.93233187134503,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "On właśnie kazał mi wracać do domu.",
+     "at": 82.82733187134502,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.08,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.2,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.32,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Teleki",
+      "look": {
+       "prop": "phone"
+      }
+     },
+     {
+      "ref": "Korek",
+      "x": 0.44000000000000006,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.56,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.6799999999999999,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Chrupka",
+      "x": 0.92,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Chrupka"
+     },
+     {
+      "ref": "Pot",
+      "x": 0.16
+     }
+    ],
+    "loc": "Wielka degustacja",
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 46.34336956521739,
+   "say": [
+    {
+     "t": "Szlug przeszukuje kieszenie.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Ma ktoś ognia?",
+     "at": 4.28,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Przed chwilą paliłeś.",
+     "at": 6.473478260869566,
+     "who": "Korek",
+     "p": 0.9,
+     "r": 1.05
+    },
+    {
+     "t": "Tamten był ostatni.",
+     "at": 9.073478260869566,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Wojtek, ty powinieneś rzucić.",
+     "at": 11.728913043478261,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "A ty powinieneś przestać gotować.",
+     "at": 15.093913043478262,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Ja przynajmniej coś tworzę.",
+     "at": 19.042826086956524,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Ty tworzysz zagrożenie sanitarne.",
+     "at": 22.237826086956524,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Szlug wyciąga z kieszeni zgniecioną paczkę. Jest pusta.",
+     "at": 26.186739130434784,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "No nie...",
+     "at": 31.761739130434783,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Koniec świata?",
+     "at": 33.49326086956522,
+     "who": "Ewko",
+     "p": 1.05,
+     "r": 1.12
+    },
+    {
+     "t": "Gorzej. Nie mam papierosów.",
+     "at": 35.45576086956522,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "To może zjedz bigos. Podobno uspokaja.",
+     "at": 38.85032608695652,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Wolę już oddychać.",
+     "at": 42.980326086956524,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.2,
+      "s": 0.95,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.4,
+      "s": 0.95,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Korek",
+      "x": 0.6000000000000001,
+      "s": 0.95,
+      "f": 0,
+      "tag": "Korek"
+     },
+     {
+      "ref": "Ewko",
+      "x": 0.8,
+      "s": 0.95,
+      "f": 1,
+      "tag": "Ewko"
+     },
+     {
+      "ref": "Pot",
+      "x": 0.08
+     }
+    ],
+    "location": "biedra"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 86.80161749482401,
+   "say": [
+    {
+     "t": "Ksiądz Gniewomir spogląda na zegarek.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Drodzy państwo, ja muszę już iść. Proszę tylko, żebyście posprzątali po sobie i nie częstowali tym nikogo bez jego wiedzy.",
+     "at": 5.045,
+     "who": "Ksiądz Gniewomir",
+     "p": 0.65,
+     "r": 0.85
+    },
+    {
+     "t": "Ja dopilnuję.",
+     "at": 18.145000000000003,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "Ale garnek zostaje?",
+     "at": 20.097380952380956,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Nie.",
+     "at": 22.612380952380956,
+     "who": "Szczotka",
+     "p": 1.35,
+     "r": 1.05
+    },
+    {
+     "t": "To zamach na lokalną kulturę!",
+     "at": 23.83619047619048,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Sardyński bierze garnek i ostrożnie odstawia go przy koszu.",
+     "at": 27.201190476190483,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Może ktoś to odbierze jako odpady bio.",
+     "at": 33.11619047619048,
+     "who": "Sardyński",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "To już nie jest bio. To jest osobna kategoria.",
+     "at": 37.41619047619048,
+     "who": "Ewko",
+     "p": 1.05,
+     "r": 1.12
+    },
+    {
+     "t": "Teleki wsiada do samochodu.",
+     "at": 41.80726190476191,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Ja jadę. Nie chcę mieć z tym nic wspólnego.",
+     "at": 45.00226190476191,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Krzysiu! Weź słoik na wynos!",
+     "at": 49.16565476190477,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "NIE!",
+     "at": 52.44565476190477,
+     "who": "Teleki",
+     "p": 1.2,
+     "r": 1.12
+    },
+    {
+     "t": "Nafaso patrzy na garnek, wzdycha i nabiera jeszcze jedną łyżkę.",
+     "at": 53.6492261904762,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Samemu też można. Nawet lepiej. Więcej dla mnie.",
+     "at": 59.9042261904762,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Janek, ty kiedyś naprawdę skończysz w szpitalu.",
+     "at": 64.8842261904762,
+     "who": "Szlug",
+     "p": 0.55,
+     "r": 0.92
+    },
+    {
+     "t": "Ale przynajmniej z pełnym brzuchem.",
+     "at": 70.12661749482402,
+     "who": "Nafaso",
+     "p": 0.7,
+     "r": 1
+    },
+    {
+     "t": "Kamera oddala się. Na ławce zostaje samotny słoik musztardy.",
+     "at": 74.00161749482402,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Auto",
+      "x": 0.82,
+      "move": [
+       1.3,
+       0.82
+      ]
+     },
+     {
+      "ref": "Pot",
+      "x": 0.3
+     },
+     {
+      "ref": "Jar",
+      "x": 0.5
+     },
+     {
+      "ref": "Nafaso",
+      "x": 0.2,
+      "s": 1,
+      "f": 0,
+      "tag": "Nafaso"
+     },
+     {
+      "ref": "Szlug",
+      "x": 0.4,
+      "s": 1,
+      "f": 0,
+      "tag": "Szlug"
+     },
+     {
+      "ref": "Sardynski",
+      "x": 0.12,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Sardyński"
+     },
+     {
+      "ref": "Szczotka",
+      "x": 0.62,
+      "s": 0.8,
+      "f": 0,
+      "tag": "Szczotka"
+     },
+     {
+      "ref": "Ksiadz_Gniewomir",
+      "x": 0.7,
+      "s": 0.85,
+      "f": 1,
+      "tag": "Ksiądz Gniewomir",
+      "look": {
+       "prop": "book"
+      }
+     },
+     {
+      "ref": "Teleki",
+      "x": 0.85,
+      "s": 0.8,
+      "f": 1,
+      "tag": "Teleki"
+     }
+    ],
+    "end": [
+     "RADNI SPOD BIEDRY",
+     "CIĄG DALSZY NASTĄPI...",
+     "W następnym odcinku: Sardyński zakłada komitet, a Nafaso odkrywa jogurt po terminie"
+    ],
+    "location": "biedra"
+   }
+  }
+ ],
+ "dur": 536.478384639134,
+ "age": 16,
+ "film": 1
+}

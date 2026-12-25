@@ -1,0 +1,256 @@
+{
+ "k": "show",
+ "title": "Wielki Dzień w Porcie Bryza (animacja 3D)",
+ "desc": "Komedia portowa w świecie z kostek: statek z Fermaty, lotnisko w budowie i legenda o kapitanie, który wyszedł po naleśniki.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 44.40417597022859,
+   "say": [
+    {
+     "t": "Port Bryza, poranek. Dziś wielki dzień: do portu ma zawinąć statek z Portu Fermata.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Panie kapitanie, od Fermaty dzieli nas prawie trzysta sześćdziesiąt bloków wody. Jak długo to potrwa?",
+     "at": 8.955,
+     "who": "Burmistrz",
+     "p": 0.85,
+     "r": 0.95
+    },
+    {
+     "t": "Przy dobrej pogodzie jeden dzień, a przy złej jeden dzień i jedna kłótnia.",
+     "at": 18.89184210526316,
+     "who": "Kapitan",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Proszę pana, a co z lotniskiem? Pas już jest, a samolotów dalej nie widać.",
+     "at": 26.780730994152048,
+     "who": "Zdzisiek",
+     "p": 1.25,
+     "r": 1.1
+    },
+    {
+     "t": "Lotnisko Bryza jest w budowie. Jak skończymy, będzie można wyjechać na wakacje bez wychodzenia z miasta.",
+     "at": 33.39891281233386,
+     "who": "Burmistrz",
+     "p": 0.85,
+     "r": 0.95
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Burmistrz",
+      "x": -2.6,
+      "z": 0.8,
+      "yaw": 1.2
+     },
+     {
+      "ref": "Kapitan",
+      "x": -1,
+      "z": -0.4,
+      "yaw": -0.7
+     },
+     {
+      "ref": "Zdzisiek",
+      "x": -3.8,
+      "z": -1.2,
+      "yaw": 0.6
+     }
+    ],
+    "title": "Wielki Dzień w Porcie Bryza",
+    "sub": "animacja 3D · komedia portowa",
+    "loc": "Port Bryza",
+    "cam": {
+     "c": [
+      -1.5,
+      1.4,
+      0
+     ],
+     "d": [
+      9,
+      7.5
+     ],
+     "yaw": [
+      0.7,
+      0.4
+     ]
+    },
+    "location": "port"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 37.37757575757575,
+   "say": [
+    {
+     "t": "Zdziśku, stań przy cumie i trzymaj linę. Linę, nie moją czapkę.",
+     "at": 1,
+     "who": "Kapitan",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Panie kapitanie, ale czapka też się przydaje.",
+     "at": 7.85,
+     "who": "Zdzisiek",
+     "p": 1.25,
+     "r": 1.1
+    },
+    {
+     "t": "W oddali na horyzoncie pojawił się statek.",
+     "at": 12.227272727272727,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "To nie ten. To stary opuszczony statek, który ludzie nazywają widmem.",
+     "at": 16.697272727272725,
+     "who": "Kapitan",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Opowiadają, że kapitan wyszedł po naleśniki i nie wrócił.",
+     "at": 24.11393939393939,
+     "who": "Burmistrz",
+     "p": 0.85,
+     "r": 0.95
+    },
+    {
+     "t": "Na naleśniki w Karczmie Naleśnikarnia warto czekać, ale nie aż tyle lat.",
+     "at": 30.11393939393939,
+     "who": "Zdzisiek",
+     "p": 1.25,
+     "r": 1.1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Kapitan",
+      "x": -1.2,
+      "z": 0.2,
+      "yaw": -1.3
+     },
+     {
+      "ref": "Zdzisiek",
+      "x": -3.2,
+      "z": 0.4,
+      "yaw": 1.3
+     },
+     {
+      "ref": "Burmistrz",
+      "x": -2.2,
+      "z": -1.8,
+      "yaw": 0.2
+     }
+    ],
+    "cam": {
+     "c": [
+      -2,
+      1.4,
+      0
+     ],
+     "d": [
+      8,
+      7
+     ],
+     "yaw": [
+      0.9,
+      0.5
+     ]
+    },
+    "location": "port"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 38.066908559276975,
+   "say": [
+    {
+     "t": "Wreszcie statek z Fermaty zacumował. Burmistrz przeciął wstęgę, a mewy zaprotestowały.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Witamy w Porcie Bryza! Rozkład rejsów jest dostępny w ZKM, o ile ktoś go znajdzie.",
+     "at": 9.21,
+     "who": "Kapitan",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Rozkłady obowiązują od ósmego września. Szukajcie według linii albo według przystanku.",
+     "at": 17.854444444444447,
+     "who": "Burmistrz",
+     "p": 0.85,
+     "r": 0.95
+    },
+    {
+     "t": "A lina do cumowania jest dwa razy dłuższa niż rozkład.",
+     "at": 26.44918128654971,
+     "who": "Zdzisiek",
+     "p": 1.25,
+     "r": 1.1
+    },
+    {
+     "t": "Koniec. A statek-widmo? Podobno dalej czeka na naleśniki.",
+     "at": 31.52190855927698,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Burmistrz",
+      "x": -2.4,
+      "z": 1,
+      "yaw": 1.1
+     },
+     {
+      "ref": "Kapitan",
+      "x": -1.2,
+      "z": -0.6,
+      "yaw": -0.9
+     },
+     {
+      "ref": "Zdzisiek",
+      "x": -3.6,
+      "z": -1,
+      "yaw": 0.5
+     }
+    ],
+    "cam": {
+     "c": [
+      -2,
+      1.6,
+      0
+     ],
+     "d": [
+      10,
+      7
+     ],
+     "yaw": [
+      0.5,
+      0.9
+     ]
+    },
+    "location": "port"
+   }
+  }
+ ],
+ "dur": 119.84866028708132,
+ "age": 0,
+ "film": 1
+}

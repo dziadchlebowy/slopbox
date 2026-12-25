@@ -1,0 +1,61 @@
+{
+ "k": "show",
+ "title": "E-Sterownik: Szkoła Kierowcy",
+ "desc": "Poradnik dla kierowców ZKM: jak pobrać program i aktualne dane rozkładowe.",
+ "segs": [
+  {
+   "v": "forestmoss",
+   "dur": 16,
+   "say": [
+    {
+     "t": "E-Sterownik to narzędzie dla kierowców Zarządu Komunikacji Miejskiej.",
+     "at": 1
+    },
+    {
+     "t": "Zaczynamy od pobrania programu. Prosto, bez pośpiechu.",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "v": "waterfall1",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Potem pobierasz aktualne dane rozkładowe. Najświeższe czekają w wydaniu oznaczonym latest.",
+     "at": 1
+    },
+    {
+     "t": "Bez danych sterownik jedzie według własnej wyobraźni.",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "Wybierz linię, wybierz kurs i jedź zgodnie z planem.",
+     "at": 1
+    },
+    {
+     "t": "A jeśli plan się zmienia, odśwież dane.",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Pamiętaj: dobry kierowca nie spóźnia się, tylko przybywa z opóźnieniem.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 63,
+ "age": 0
+}

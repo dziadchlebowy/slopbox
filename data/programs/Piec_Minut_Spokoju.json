@@ -1,0 +1,49 @@
+{
+ "k": "show",
+ "title": "Pięć Minut Spokoju",
+ "desc": "Masaż, róża, hortensja i szklane serce: pięć minut dla siebie.",
+ "segs": [
+  {
+   "v": "spa",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Masaż i cisza: pięć minut, które naprawdę potrafią zmienić dzień.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "rose",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Biała róża: symbol prostoty i cierpliwości. Płatki otwierają się wolniej, niż ktoś chce.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "hydrangea",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Hortensja zmienia kolor w zależności od kwasowości gleby. Roślina, która ma nastrój.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "glassheart",
+   "dur": 9,
+   "say": [
+    {
+     "t": "Szklane serce w świetle lampek: kruche, ale dziwnie trwałe.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 36,
+ "age": 0
+}

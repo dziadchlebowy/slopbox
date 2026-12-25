@@ -1,0 +1,51 @@
+{
+ "k": "show",
+ "title": "Dobranocka: Wielki Księżyc",
+ "desc": "Kolejna opowieść, jeszcze spokojniejsza.",
+ "segs": [
+  {
+   "v": "aurora",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Dziś niebo ma zieloną piżamę.",
+     "at": 1
+    },
+    {
+     "t": "Śpij, a ono będzie tańczyć dla Ciebie.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "lake",
+   "dur": 16,
+   "say": [
+    {
+     "t": "Jezioro już poszło spać.",
+     "at": 1
+    },
+    {
+     "t": "Cicho, tylko cicho.",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Dobranoc, gwiazdki.",
+     "at": 1
+    },
+    {
+     "t": "Do jutra.",
+     "at": 5.5
+    }
+   ]
+  }
+ ],
+ "dur": 57,
+ "age": 7
+}

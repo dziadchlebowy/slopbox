@@ -1,0 +1,57 @@
+{
+ "k": "show",
+ "title": "Kuchnia Naleśnikowa",
+ "desc": "Program kulinarny o specjale Zembaczyna i łacińskim motcie miasta.",
+ "segs": [
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Witamy w Kuchni Naleśnikowej, gdzie patelnia jest naszą sceną.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "leaves",
+   "dur": 13,
+   "say": [
+    {
+     "t": "Pierwszy naleśnik zawsze wychodzi źle. U nas wychodzi tak do ostatniego.",
+     "at": 1
+    },
+    {
+     "t": "Sekret to cierpliwość i rozgrzana patelnia.",
+     "at": 6.5
+    }
+   ]
+  },
+  {
+   "v": "books",
+   "dur": 13,
+   "say": [
+    {
+     "t": "Na starej księdze kucharskiej widnieje motto naszego miasta, po łacinie.",
+     "at": 1
+    },
+    {
+     "t": "Plus quam domum laganorum perdere possumus. Po naszemu: nie tylko naleśniki potrafimy spartaczyć.",
+     "at": 6.5
+    }
+   ]
+  },
+  {
+   "v": "xmas",
+   "dur": 10,
+   "say": [
+    {
+     "t": "A najlepsze naleśniki jemy w Karczmie Naleśnikarnia. Smacznego, Zembaczyn.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 46,
+ "age": 0
+}

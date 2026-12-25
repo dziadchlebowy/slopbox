@@ -1,0 +1,215 @@
+{
+ "k": "show",
+ "title": "Detektyw Ratusz: Sprawa Skradzionego Rozkładu (animacja 3D)",
+ "desc": "Komedia kryminalna 3D: z gabloty przy Ratuszu znika rozkład jazdy, a trop prowadzi na Halę targową.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 28.3640579710145,
+   "say": [
+    {
+     "t": "Zembaczyn, poranek. Z gabloty przy Ratuszu zniknął rozkład jazdy. Sprawę prowadzi detektyw Ratusz.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Detektywie, ktoś zdarł rozkład razem z ramką. Zostały tylko cztery gwoździe.",
+     "at": 10.23,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Cztery gwoździe, jeden ślad i zero rozkładu. To robota kogoś, kto lubi punktualność, ale nie lubi czekać.",
+     "at": 16.74739130434783,
+     "who": "Detektyw",
+     "p": 0.6,
+     "r": 0.9
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Detektyw",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 1.1
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": 1.4,
+      "z": 0,
+      "yaw": -1.1
+     }
+    ],
+    "title": "Detektyw Ratusz",
+    "sub": "Sprawa Skradzionego Rozkładu · animacja 3D",
+    "loc": "Przy Ratuszu",
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "d": [
+      8,
+      6.5
+     ],
+     "yaw": [
+      -0.35,
+      0.3
+     ],
+     "pitch": 0.2
+    },
+    "location": "town"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 24.794334650856392,
+   "say": [
+    {
+     "t": "Ślady prowadzą do Hali targowej. Pięćdziesiąt siedem bloków od Ratusza, zgodnie z mapą.",
+     "at": 1,
+     "who": "Detektyw",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Ja nic nie zrobiłem. Chciałem tylko sprawdzić, o której mam autobus.",
+     "at": 10.116666666666667,
+     "who": "Pan z mapą",
+     "p": 0.95,
+     "r": 1.1
+    },
+    {
+     "t": "Zabrał pan cały rozkład, żeby sprawdzić jedną godzinę?",
+     "at": 16.27121212121212,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Na gablocie była kolejka.",
+     "at": 21.16251646903821,
+     "who": "Pan z mapą",
+     "p": 0.95,
+     "r": 1.1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Detektyw",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 1
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": 1.4,
+      "z": 0.4,
+      "yaw": -1
+     },
+     {
+      "ref": "Pan_Z_Mapa",
+      "x": 0,
+      "z": -2.6,
+      "yaw": 0
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      -1
+     ],
+     "d": [
+      8,
+      6
+     ],
+     "yaw": [
+      0.5,
+      -0.2
+     ],
+     "pitch": 0.18
+    },
+    "location": "townNight"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 28.49659420289855,
+   "say": [
+    {
+     "t": "Sprawa zamknięta. Rozkład wraca na miejsce, a nowe rozkłady obowiązują od ósmego września.",
+     "at": 1,
+     "who": "Detektyw",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Można je też sprawdzić w internecie, według linii albo przystanku.",
+     "at": 10.4,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Szkoda, że nie wpadłem na to wcześniej.",
+     "at": 16.178260869565218,
+     "who": "Detektyw",
+     "p": 0.6,
+     "r": 0.9
+    },
+    {
+     "t": "Koniec. Detektyw Ratusz wraca do domu autobusem, oczywiście spóźnionym.",
+     "at": 20.76159420289855,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Detektyw",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 1
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": 1.4,
+      "z": 0,
+      "yaw": -1
+     }
+    ],
+    "fx": "confetti",
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "d": [
+      6.5,
+      9
+     ],
+     "yaw": [
+      0.35,
+      -0.35
+     ],
+     "pitch": 0.2
+    },
+    "location": "town"
+   }
+  }
+ ],
+ "dur": 81.65498682476944,
+ "age": 12,
+ "film": 1
+}

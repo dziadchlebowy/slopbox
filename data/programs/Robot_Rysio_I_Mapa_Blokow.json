@@ -1,0 +1,261 @@
+{
+ "k": "show",
+ "title": "Robot Rysio i Mapa Bloków (animacja 2D)",
+ "desc": "Lekcja matematyki na mapie Zembaczyna: współrzędne, twierdzenie Pitagorasa i prawdziwe odległości między miejscami.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 48.5287081339713,
+   "say": [
+    {
+     "t": "Rysiu, ile bloków jest od Zamku Ruperta do Ratusza?",
+     "at": 1,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Obliczam. Potrzebuję współrzędnych obu punktów na mapie.",
+     "at": 5.84090909090909,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Zamek Ruperta: iks minus dwieście trzydzieści trzy, igrek osiemdziesiąt. Ratusz: iks minus sto dziewięćdziesiąt cztery, igrek osiemdziesiąt trzy.",
+     "at": 11.751435406698565,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Różnica w poziomie to trzydzieści dziewięć bloków, a w pionie tylko trzy.",
+     "at": 25.625119617224883,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Z twierdzenia Pitagorasa odległość to pierwiastek z sumy kwadratów obu różnic. Wychodzi około trzydziestu dziewięciu bloków.",
+     "at": 33.056698564593304,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "To prawie linia prosta!",
+     "at": 45.05143540669857,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Rysio",
+      "x": 0.07
+     },
+     {
+      "ref": "Kasia",
+      "x": 0.93,
+      "f": 1
+     }
+    ],
+    "title": "Robot Rysio i Mapa Bloków",
+    "sub": "animacja 2D · matematyka na mapie",
+    "plot": {
+     "pts": [
+      [
+       -233,
+       80,
+       "Zamek Ruperta"
+      ],
+      [
+       -194,
+       83,
+       "Ratusz"
+      ]
+     ],
+     "eq": [
+      "odległość = pierwiastek z (poziomo² + pionowo²)",
+      "poziomo 39, pionowo 3  →  około 39 bloków"
+     ],
+     "dt": 14,
+     "step": 10
+    },
+    "location": "board"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 53.49856459330143,
+   "say": [
+    {
+     "t": "A teraz trudniej: od Ratusza do Hali targowej.",
+     "at": 1,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Ratusz ma współrzędne minus sto dziewięćdziesiąt cztery i osiemdziesiąt trzy, Hala targowa minus sto sześćdziesiąt trzy i sto trzydzieści jeden.",
+     "at": 5.454545454545454,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Różnica w poziomie to trzydzieści jeden, w pionie czterdzieści osiem.",
+     "at": 19.238755980861246,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Trzydzieści jeden do kwadratu to dziewięćset sześćdziesiąt jeden. Czterdzieści osiem do kwadratu to dwa tysiące trzysta cztery.",
+     "at": 26.312440191387562,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Razem trzy tysiące dwieście sześćdziesiąt pięć, a pierwiastek z tego to około pięćdziesiąt siedem.",
+     "at": 38.5755980861244,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Pięćdziesiąt siedem bloków! Zgadza się z mapą.",
+     "at": 48.24401913875598,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Rysio",
+      "x": 0.07
+     },
+     {
+      "ref": "Kasia",
+      "x": 0.93,
+      "f": 1
+     }
+    ],
+    "plot": {
+     "pts": [
+      [
+       -194,
+       83,
+       "Ratusz"
+      ],
+      [
+       -163,
+       131,
+       "Hala targowa"
+      ]
+     ],
+     "eq": [
+      "31² + 48² = 961 + 2304 = 3265",
+      "pierwiastek z 3265 ≈ 57 bloków"
+     ],
+     "dt": 18,
+     "step": 10
+    },
+    "location": "board"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 49.186746411483256,
+   "say": [
+    {
+     "t": "Zróbmy rekord: od Portu Bryza do Portu Fermata.",
+     "at": 1,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Port Bryza to piętnaście i siedemdziesiąt jeden, Port Fermata trzysta pięćdziesiąt dziewięć i sto siedemdziesiąt cztery.",
+     "at": 5.531818181818182,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Różnica w poziomie to trzysta czterdzieści cztery, w pionie sto trzy. Wynik: prawie trzysta sześćdziesiąt bloków wody.",
+     "at": 17.16866028708134,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Statek będzie potrzebował kawy.",
+     "at": 28.626555023923448,
+     "who": "Kasia",
+     "p": 1.45,
+     "r": 1.1
+    },
+    {
+     "t": "Wniosek: najkrótsza droga między dwoma punktami to prosta, chyba że po drodze jest Hala targowa i pokusy.",
+     "at": 31.922009569377995,
+     "who": "Rysio",
+     "p": 0.45,
+     "r": 0.95
+    },
+    {
+     "t": "Koniec lekcji. Rysio dostał piątkę, a Kasia zaległe naleśniki.",
+     "at": 42.21674641148326,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Rysio",
+      "x": 0.07
+     },
+     {
+      "ref": "Kasia",
+      "x": 0.93,
+      "f": 1
+     }
+    ],
+    "plot": {
+     "pts": [
+      [
+       15,
+       71,
+       "Port Bryza"
+      ],
+      [
+       359,
+       174,
+       "Port Fermata"
+      ]
+     ],
+     "eq": [
+      "344² + 103² = 118336 + 10609 = 128945",
+      "pierwiastek z 128945 ≈ 359 bloków"
+     ],
+     "dt": 15,
+     "step": 50
+    },
+    "fx": "confetti",
+    "location": "board"
+   }
+  }
+ ],
+ "dur": 151.214019138756,
+ "age": 0,
+ "film": 1
+}

@@ -1,0 +1,69 @@
+{
+ "k": "show",
+ "title": "Z archiwum: Kronika Przyrody",
+ "desc": "Archiwalny zapis z magnetowidu. Jakość jak ze snu.",
+ "segs": [
+  {
+   "v": "meadow",
+   "dur": 57,
+   "say": [
+    {
+     "t": "Łąka falująca na wietrze to najstarszy ekran telewizyjny na świecie.",
+     "at": 1
+    },
+    {
+     "t": "Bez reklam. No, prawie.",
+     "at": 19.333333333333332
+    },
+    {
+     "t": "Trawa szumi, a my słuchamy.",
+     "at": 37.666666666666664
+    }
+   ]
+  },
+  {
+   "v": "cherry",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Kwiaty wiśni otwierają się na kilka dni, bo wiedzą, że krótko znaczy cenniej.",
+     "at": 1
+    },
+    {
+     "t": "Wiosna nie przeprasza za spóźnienie.",
+     "at": 12.5
+    }
+   ]
+  },
+  {
+   "v": "mystic",
+   "dur": 41,
+   "say": [
+    {
+     "t": "W tym lesie mgła chodzi swoimi ścieżkami.",
+     "at": 1
+    },
+    {
+     "t": "Gdyby drzewa umiały mówić, i tak by milczały. To dobra strategia.",
+     "at": 20.5
+    }
+   ]
+  },
+  {
+   "v": "seabirds",
+   "dur": 36,
+   "say": [
+    {
+     "t": "Ptaki morskie kłócą się o ryby od zawsze, a ryby milczą z godnością.",
+     "at": 1
+    },
+    {
+     "t": "Nad plażą unosi się głośny mewi parlament.",
+     "at": 18
+    }
+   ]
+  }
+ ],
+ "dur": 159,
+ "age": 0
+}

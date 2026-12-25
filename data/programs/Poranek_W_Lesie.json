@@ -1,0 +1,79 @@
+{
+ "k": "show",
+ "title": "Poranek w Lesie",
+ "desc": "Od świtu do pełni dnia w lesie.",
+ "segs": [
+  {
+   "v": "sunrise",
+   "dur": 34,
+   "say": [
+    {
+     "t": "Świt wchodzi do lasu na palcach, żeby nie obudzić drzew.",
+     "at": 1
+    },
+    {
+     "t": "Promienie układają się między pniami jak światło w katedrze.",
+     "at": 17
+    }
+   ]
+  },
+  {
+   "v": "forest2",
+   "dur": 23,
+   "say": [
+    {
+     "t": "Las rośnie bez planu, a mimo to wszystko do siebie pasuje.",
+     "at": 1
+    },
+    {
+     "t": "Dowód, że bałagan też bywa piękny.",
+     "at": 11.5
+    }
+   ]
+  },
+  {
+   "v": "mystic",
+   "dur": 41,
+   "say": [
+    {
+     "t": "W tym lesie mgła chodzi swoimi ścieżkami.",
+     "at": 1
+    },
+    {
+     "t": "Gdyby drzewa umiały mówić, i tak by milczały. To dobra strategia.",
+     "at": 20.5
+    }
+   ]
+  },
+  {
+   "v": "dewfield",
+   "dur": 28,
+   "say": [
+    {
+     "t": "Rosa na trawie to pierwsza robota poranka.",
+     "at": 1
+    },
+    {
+     "t": "Mgła unosi się znad pola jak para znad zupy.",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "v": "oldforest",
+   "dur": 15,
+   "say": [
+    {
+     "t": "Stary las pamięta rzeczy, o których my nie mamy pojęcia.",
+     "at": 1
+    },
+    {
+     "t": "Pnie stoją jak starszyzna w kolejce po spokój.",
+     "at": 7.5
+    }
+   ]
+  }
+ ],
+ "dur": 141,
+ "age": 0
+}

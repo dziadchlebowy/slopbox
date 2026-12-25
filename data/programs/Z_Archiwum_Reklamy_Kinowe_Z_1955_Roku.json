@@ -1,0 +1,35 @@
+{
+ "k": "show",
+ "title": "Z archiwum: Reklamy kinowe z 1955 roku",
+ "desc": "Zbiór krótkich reklam kinowych z roku 1955, w domenie publicznej (Prelinger Archives). Komentuje lektor stacji.",
+ "segs": [
+  {
+   "v": "pdchev",
+   "dur": 527,
+   "say": [
+    {
+     "t": "Retro TV prezentuje reklamy kinowe z tysiąc dziewięćset pięćdziesiątego piątego roku. Reklamy też mają swoją historię.",
+     "at": 1.5
+    },
+    {
+     "t": "Zwróć uwagę na kolory i hasła: dawniej sprzedawano uśmiech, a samochód był dodatkiem.",
+     "at": 105.4
+    },
+    {
+     "t": "Reklamy puszczano w kinach przed seansem, dlatego są krótkie, głośne i bardzo pewne siebie.",
+     "at": 263.5
+    },
+    {
+     "t": "Gdyby dziś pojawiła się taka reklama, w komentarzach wybuchłaby wojna o felgi.",
+     "at": 421.6
+    },
+    {
+     "t": "To był blok reklam z archiwum. Wracamy do teraźniejszości.",
+     "at": 500.65
+    }
+   ]
+  }
+ ],
+ "dur": 527,
+ "age": 0
+}

@@ -1,0 +1,267 @@
+{
+ "k": "show",
+ "title": "Profesor Kostka: Jak Znaleźć Linię (animacja 3D)",
+ "desc": "Edukacyjna animacja 3D: jak szukać rozkładu w ZKM, do czego służy E-Sterownik i jak daleko są od siebie miejsca w Zembaczynie.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 38.76914141414141,
+   "say": [
+    {
+     "t": "Zembaczyn, plac przy Ratuszu. Profesor Kostka prowadzi lekcję w plenerze.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Panie profesorze, jak sprawdzić, o której mam autobus?",
+     "at": 8.105,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Wejdź na stronę ZKM Zembaczyn i znajdź rozkłady jazdy. Od ósmego września obowiązuje nowy układ.",
+     "at": 13.177727272727273,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    },
+    {
+     "t": "A jak wybrać właściwą linię?",
+     "at": 23.14439393939394,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Można szukać według linii albo według przystanku. Jeśli znasz przystanek, wybierz go i zobaczysz wszystkie odjazdy.",
+     "at": 26.208030303030302,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Profesor",
+      "x": -1.5,
+      "z": 0,
+      "yaw": 1.1
+     },
+     {
+      "ref": "Ola",
+      "x": 1.2,
+      "z": 0.6,
+      "yaw": -1.1
+     }
+    ],
+    "title": "Profesor Kostka",
+    "sub": "Jak Znaleźć Linię · animacja 3D",
+    "loc": "Plac przy Ratuszu",
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "d": [
+      7,
+      6
+     ],
+     "yaw": [
+      -0.3,
+      0.3
+     ]
+    },
+    "location": "town"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 41.99848484848485,
+   "say": [
+    {
+     "t": "A kto prowadzi autobusy i skąd wie, co robić?",
+     "at": 1,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Kierowcy mają program E-Sterownik. Pobierają go razem z aktualnymi danymi rozkładowymi.",
+     "at": 5.377272727272727,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    },
+    {
+     "t": "Czyli dane trzeba odświeżać?",
+     "at": 14.493939393939394,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Dokładnie. Stare dane to jak stara mapa: ciekawa, ale prowadzi do dawnych czasów.",
+     "at": 17.55757575757576,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    },
+    {
+     "t": "A jest gdzieś historia linii?",
+     "at": 26.10757575757576,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Tak. Historia komunikacji miejskiej zawiera tabelę dawnych tras. Niektóre linie zmieniały zdanie częściej niż pogoda.",
+     "at": 29.24848484848485,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Profesor",
+      "x": -1.5,
+      "z": 0,
+      "yaw": 1.1
+     },
+     {
+      "ref": "Ola",
+      "x": 1.2,
+      "z": 0.6,
+      "yaw": -1.1
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "d": [
+      6,
+      6.5
+     ],
+     "yaw": [
+      0.35,
+      -0.3
+     ]
+    },
+    "location": "town"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 55.88439393939394,
+   "say": [
+    {
+     "t": "Miasto jest wielkie: mapa ma sześć tysięcy bloków na sześć tysięcy. Od Zamku Ruperta do Ratusza to trzydzieści dziewięć bloków, a od Ratusza do Hali targowej pięćdziesiąt siedem.",
+     "at": 1,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    },
+    {
+     "t": "To znaczy, że wszystko jest blisko?",
+     "at": 18.711111111111112,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Blisko, jeśli nie liczyć sklepu DiX, który leży tak daleko od centrum, że ma własną pogodę.",
+     "at": 22.315656565656568,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    },
+    {
+     "t": "A hotel Mojeqnto Residence? Podobno jest przy plaży.",
+     "at": 31.810101010101015,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Tak, około osiemdziesięciu bloków od Plaży Zagaje. Zamelduj się i zapomnij o rozkładzie.",
+     "at": 36.72828282828283,
+     "who": "Profesor",
+     "p": 0.7,
+     "r": 0.9
+    },
+    {
+     "t": "Lekcja się skończyła, a autobus przyjechał z dziesięciominutowym opóźnieniem. Ale z przekonaniem.",
+     "at": 45.93939393939394,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Profesor",
+      "x": -1.5,
+      "z": 0,
+      "yaw": 1,
+      "move": [
+       [
+        -1.5,
+        0
+       ],
+       [
+        -1.5,
+        -2.5
+       ]
+      ]
+     },
+     {
+      "ref": "Ola",
+      "x": 1.2,
+      "z": 0.6,
+      "yaw": -1,
+      "move": [
+       [
+        1.2,
+        0.6
+       ],
+       [
+        1.2,
+        -1.9
+       ]
+      ]
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      -1
+     ],
+     "d": [
+      8,
+      6
+     ],
+     "yaw": [
+      0,
+      0.35
+     ]
+    },
+    "location": "town"
+   }
+  }
+ ],
+ "dur": 136.6520202020202,
+ "age": 0,
+ "film": 1
+}

@@ -1,0 +1,65 @@
+{
+ "k": "show",
+ "title": "Kino Nocne: Zorza",
+ "desc": "Poetycka opowieść o niebie nocą.",
+ "segs": [
+  {
+   "v": "aurora",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Zorza polarna to niebo, które potrafi uśmiechnąć się na zielono.",
+     "at": 1
+    },
+    {
+     "t": "Ludzie ustawiają się w kolejce po zachwyt, ale kolejka i tak się nie kończy.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Gwiazdy świecą od milionów lat, a nikt nie mówi im dziękuję.",
+     "at": 1
+    },
+    {
+     "t": "Dziękujemy.",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "v": "fogmtn",
+   "dur": 19,
+   "say": [
+    {
+     "t": "Mgła zakrywa góry, żeby poczuły się trochę mniejsze.",
+     "at": 1
+    },
+    {
+     "t": "Po chwili odsłania je z powrotem. Wielkość lubi wracać.",
+     "at": 9.5
+    }
+   ]
+  },
+  {
+   "v": "mtnsunset",
+   "dur": 20,
+   "say": [
+    {
+     "t": "Słońce schodzi za szczyty, a góry udają, że wcale się nie wzruszyły.",
+     "at": 1
+    },
+    {
+     "t": "Chmury płyną dalej. Zawsze mają dokąd.",
+     "at": 10
+    }
+   ]
+  }
+ ],
+ "dur": 80,
+ "age": 12
+}

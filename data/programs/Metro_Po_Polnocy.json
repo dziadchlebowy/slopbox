@@ -1,0 +1,53 @@
+{
+ "k": "show",
+ "title": "Metro po Północy",
+ "desc": "Nocne pasmo spokoju: ostatnie składy i pierwsze myśli.",
+ "segs": [
+  {
+   "v": "stars",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Dobry wieczór, a właściwie dobranoc. Tu Metro po Północy.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "aurora",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Ostatnie pociągi odjeżdżają, pierwsze jeszcze śpią.",
+     "at": 1
+    },
+    {
+     "t": "W tym czasie rozkład jest tylko wspomnieniem.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "fogmtn",
+   "dur": 19,
+   "say": [
+    {
+     "t": "Nocne linie jeżdżą rzadziej, ale z większą klasą.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "cozy",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Zostań z nami. Do rana jeszcze kawał rozkładu.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 70,
+ "age": 0
+}

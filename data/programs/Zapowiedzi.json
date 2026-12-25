@@ -1,0 +1,32 @@
+{
+ "k": "show",
+ "title": "Zapowiedzi",
+ "desc": "Zapowiedzi programów stacji na dalsze godziny.",
+ "segs": [
+  {
+   "v": "stars",
+   "dur": 5,
+   "jingle": "in",
+   "jk": "og"
+  },
+  {
+   "v": "sky",
+   "dur": 13,
+   "promo": true
+  },
+  {
+   "v": "sky",
+   "dur": 13,
+   "promo": true
+  },
+  {
+   "v": "sky",
+   "dur": 4,
+   "jingle": "out",
+   "jk": "og"
+  }
+ ],
+ "dur": 35,
+ "age": 0,
+ "promo": true
+}

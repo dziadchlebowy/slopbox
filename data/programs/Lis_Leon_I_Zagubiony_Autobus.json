@@ -1,0 +1,241 @@
+{
+ "k": "show",
+ "title": "Lis Leon i Zagubiony Autobus (animacja 2D)",
+ "desc": "Bajka edukacyjna: jak czytać rozkład jazdy i po co autobusowi cyfrowy pomocnik.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 36.982424242424244,
+   "say": [
+    {
+     "t": "Przystanek przy Hali targowej. Lis Leon czeka na autobus od rana i powoli zmienia się w posąg.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Pani Sowo, minęła już godzina, a autobusu nie ma. Chyba się zepsuł.",
+     "at": 9.89,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "A sprawdziłeś rozkład jazdy, Leonie? Wisi tuż obok ciebie.",
+     "at": 15.967272727272727,
+     "who": "Hela",
+     "p": 1.1,
+     "r": 0.9
+    },
+    {
+     "t": "To ta tablica z cyferkami? Myślałem, że to wyniki loterii.",
+     "at": 22.345050505050505,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "Nie, to rozkład. W pierwszej kolumnie jest numer linii, a obok godziny odjazdów.",
+     "at": 27.726868686868688,
+     "who": "Hela",
+     "p": 1.1,
+     "r": 0.9
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Leon",
+      "x": 0.3
+     },
+     {
+      "ref": "Hela",
+      "x": 0.72,
+      "f": 1
+     }
+    ],
+    "title": "Lis Leon i Zagubiony Autobus",
+    "sub": "animacja 2D · bajka edukacyjna",
+    "loc": "Przystanek przy Hali targowej",
+    "location": "busstop"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 40.918181818181814,
+   "say": [
+    {
+     "t": "Godzina odjazdu to chwila, w której autobus rusza z przystanku, a nie chwila, w której o nim pomyślisz.",
+     "at": 1,
+     "who": "Hela",
+     "p": 1.1,
+     "r": 0.9
+    },
+    {
+     "t": "Czyli jeśli jest dwunasta pięć, to nie czekam na dwunastą trzydzieści?",
+     "at": 11.627777777777778,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "Dokładnie. Od ósmego września obowiązują nowe rozkłady, więc stare kartki wyrzuć do kosza.",
+     "at": 17.936868686868685,
+     "who": "Hela",
+     "p": 1.1,
+     "r": 0.9
+    },
+    {
+     "t": "A jak znajdę swoją linię, jeśli nie znam numeru?",
+     "at": 27.336868686868684,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "Możesz szukać według przystanku. Wpisujesz nazwę i widzisz wszystkie odjazdy.",
+     "at": 31.945959595959593,
+     "who": "Hela",
+     "p": 1.1,
+     "r": 0.9
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Leon",
+      "x": 0.3
+     },
+     {
+      "ref": "Hela",
+      "x": 0.72,
+      "f": 1
+     }
+    ],
+    "location": "busstop"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 32.307198298777244,
+   "say": [
+    {
+     "t": "Wtem zza rogu wyjechał autobus. Kierowca Heniek zahamował z gracją słonia na lodzie.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Dzień dobry! Kto tu na linię do Hali targowej?",
+     "at": 9.040000000000001,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Ja! Przepraszam, myślałem, że pan nie istnieje.",
+     "at": 14.05578947368421,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "Istnieję, tylko mam małe opóźnienie. Ale za to z przekonaniem.",
+     "at": 18.587607655502392,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Pamiętaj, Leonie: spóźnienie to nie wymówka, to informacja.",
+     "at": 25.034976076555026,
+     "who": "Hela",
+     "p": 1.1,
+     "r": 0.9
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Leon",
+      "x": 0.3
+     },
+     {
+      "ref": "Heniek",
+      "x": 0.6
+     },
+     {
+      "ref": "Hela",
+      "x": 0.8,
+      "f": 1
+     }
+    ],
+    "bus": 1,
+    "location": "busstop"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 38.80863636363637,
+   "say": [
+    {
+     "t": "Panie Heniek, co to za program, który zapowiada przystanki?",
+     "at": 1,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "To E-Sterownik, mój cyfrowy pomocnik. Instaluję go i pobieram do niego aktualne dane rozkładowe.",
+     "at": 6.459090909090909,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "A po co dane?",
+     "at": 15.948564593301436,
+     "who": "Leon",
+     "p": 1.35,
+     "r": 1.1
+    },
+    {
+     "t": "Bo rozkład się zmienia. Jak dane są stare, autobus jedzie według wspomnień.",
+     "at": 17.85311004784689,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "I tak lis Leon nauczył się czytać rozkład, a sowa Hela po raz kolejny udowodniła, że mądrość zaczyna się od przeczytania tablicy. Koniec.",
+     "at": 25.463636363636365,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "chars": [
+     {
+      "ref": "Leon",
+      "x": 0.3
+     },
+     {
+      "ref": "Heniek",
+      "x": 0.68,
+      "f": 1
+     }
+    ],
+    "fx": "confetti",
+    "loc": "Linia do Hali targowej",
+    "location": "street"
+   }
+  }
+ ],
+ "dur": 149.01644072301968,
+ "age": 0,
+ "film": 1
+}

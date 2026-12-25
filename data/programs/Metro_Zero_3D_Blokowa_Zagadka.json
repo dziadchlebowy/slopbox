@@ -1,0 +1,312 @@
+{
+ "k": "show",
+ "title": "Metro Zero 3D: Blokowa Zagadka (animacja 3D)",
+ "desc": "Kryminał w świecie z kostek: komisarz i dyspozytor szukają składu, który zniknął z rozkładu.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 30.352391304347826,
+   "say": [
+    {
+     "t": "Noc w Zembaczynie. Pod Piramidą ktoś zostawił otwarte wejście do metra.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Dyspozytorze, to ten skład, który zniknął z rozkładu?",
+     "at": 7.935,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "Skład dwanaście. Wyjechał o północy i ślad po nim zaginął. Czujniki pokazują tylko pasażera z mapą.",
+     "at": 14.134999999999998,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Mapa? W mieście z sześciotysięczną mapą każdy ma mapę. Idziemy.",
+     "at": 22.352391304347826,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Komisarz",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 1.1
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": 1.4,
+      "z": 0,
+      "yaw": -1.1
+     }
+    ],
+    "title": "Metro Zero 3D",
+    "sub": "Blokowa Zagadka · animacja 3D",
+    "loc": "Pod Piramidą",
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "d": [
+      8,
+      6.5
+     ],
+     "yaw": [
+      -0.35,
+      0.3
+     ]
+    },
+    "location": "townNight"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 29.06608695652174,
+   "say": [
+    {
+     "t": "Tunel jest dziwnie cichy. Nawet szczury zrobiły sobie wolne.",
+     "at": 1,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "Według rozkładu za chwilę powinien przejechać skład, którego nie ma.",
+     "at": 7.9,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Czyli jedziemy według rozkładu, którego nie ma. Typowe.",
+     "at": 13.826086956521738,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "W oddali błysnęło światło. Skład dwanaście stał na stacji, której nie ma na peronie.",
+     "at": 20.22608695652174,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Komisarz",
+      "x": -1.3,
+      "z": 2,
+      "yaw": 3.14,
+      "move": [
+       [
+        -1.3,
+        2
+       ],
+       [
+        -1.3,
+        -3
+       ]
+      ]
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": -0.2,
+      "z": 3.4,
+      "yaw": 3.14,
+      "move": [
+       [
+        -0.2,
+        3.4
+       ],
+       [
+        -0.2,
+        -1.6
+       ]
+      ]
+     }
+    ],
+    "train": -14,
+    "cam": {
+     "c": [
+      -0.6,
+      1.5,
+      0
+     ],
+     "d": [
+      7,
+      6
+     ],
+     "yaw": [
+      0.5,
+      0.2
+     ]
+    },
+    "location": "metro"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 30.51778656126482,
+   "say": [
+    {
+     "t": "Dobry wieczór. Zgubiłem się, bo na mapie ktoś dopisał stację ręcznie.",
+     "at": 1,
+     "who": "Pan z mapą",
+     "p": 0.95,
+     "r": 1.1
+    },
+    {
+     "t": "Kto dopisał? Pisak, ołówek czy długopis?",
+     "at": 7.2318181818181815,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "Pisak. Nazwa stacji to Naleśnikowa Podziemna.",
+     "at": 12.131818181818183,
+     "who": "Pan z mapą",
+     "p": 0.95,
+     "r": 1.1
+    },
+    {
+     "t": "Naleśnikowa? Nigdy nie słyszałem. Ale nazwa brzmi przytulnie.",
+     "at": 16.509090909090908,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Skoro stacja jest nowa, zróbmy jej oficjalne otwarcie. Z naleśnikami.",
+     "at": 21.91778656126482,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Komisarz",
+      "x": -1.4,
+      "z": 0.5,
+      "yaw": 0.8
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": 1,
+      "z": 0.8,
+      "yaw": -0.9
+     },
+     {
+      "ref": "Pan_Z_Mapa",
+      "x": -0.2,
+      "z": -1.4,
+      "yaw": 0
+     }
+    ],
+    "train": -14,
+    "cam": {
+     "c": [
+      -0.2,
+      1.5,
+      0
+     ],
+     "d": [
+      6,
+      5
+     ],
+     "yaw": [
+      -0.3,
+      0.25
+     ]
+    },
+    "location": "metro"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 32.68717391304348,
+   "say": [
+    {
+     "t": "Rano ZKM ogłosiło, że linia ma nowy przystanek, a zagadka zniknięcia składu została rozwiązana: skład po prostu pojechał na kolację.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Sprawa zamknięta. Plus quam domum laganorum perdere possumus.",
+     "at": 13.120000000000001,
+     "who": "Komisarz",
+     "p": 0.55,
+     "r": 0.85
+    },
+    {
+     "t": "Czyli nie tylko naleśniki potrafimy spartaczyć. Idziemy do karczmy.",
+     "at": 20.12,
+     "who": "Dyspozytor",
+     "p": 1.15,
+     "r": 1.15
+    },
+    {
+     "t": "Koniec odcinka. Ciąg dalszy nastąpi, o ile pozwoli rozkład.",
+     "at": 25.97217391304348,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Komisarz",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 1
+     },
+     {
+      "ref": "Dyspozytor",
+      "x": 1.4,
+      "z": 0,
+      "yaw": -1
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "d": [
+      6.5,
+      9
+     ],
+     "yaw": [
+      0.3,
+      -0.4
+     ]
+    },
+    "location": "townNight"
+   }
+  }
+ ],
+ "dur": 122.62343873517786,
+ "age": 12,
+ "film": 1
+}

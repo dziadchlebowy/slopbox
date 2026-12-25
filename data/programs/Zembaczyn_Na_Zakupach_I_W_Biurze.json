@@ -1,0 +1,67 @@
+{
+ "k": "show",
+ "title": "Zembaczyn na Zakupach i w Biurze",
+ "desc": "Magazyn o handlu, biurach i hotelach: Hala targowa, CH Elytra, Piotr i Paweł, DiX, Korolin Plaza i Mojeqnto Residence.",
+ "segs": [
+  {
+   "v": "pedestrians",
+   "dur": 10,
+   "say": [
+    {
+     "t": "Zakupy w Zembaczynie zaczynają się przy Hali targowej i kończą tam, gdzie kończy się portfel.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "dubai",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Centrum Handlowe Elytra: setki sklepów, jeden parking i tłum, który wie, czego chce. Czasem.",
+     "at": 1
+    },
+    {
+     "t": "Niedaleko, pod Zamkiem, Parking Podzamcze: miejsca są, tylko trzeba je znaleźć.",
+     "at": 12.5
+    }
+   ]
+  },
+  {
+   "v": "drone",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Sklep Piotr i Paweł i sklep DiX leżą na przeciwnych krańcach mapy, a obie nazwy znają nawet gołębie.",
+     "at": 1
+    },
+    {
+     "t": "DiX jest tak daleko od centrum, że dojazd to już połowa zakupów.",
+     "at": 13.5
+    }
+   ]
+  },
+  {
+   "v": "pcb",
+   "dur": 12,
+   "say": [
+    {
+     "t": "Korolin Plaza to kompleks biurowy daleko na zachód od centrum. Tu rozmowy toczą się szybciej niż windy.",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "v": "spa",
+   "dur": 11,
+   "say": [
+    {
+     "t": "Hotel Mojeqnto Residence leży około osiemdziesięciu bloków od Plaży Zagaje i oferuje to, czego brakuje w mieście: ciszę.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 85,
+ "age": 0
+}

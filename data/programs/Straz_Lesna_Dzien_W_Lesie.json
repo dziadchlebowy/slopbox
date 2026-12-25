@@ -1,0 +1,236 @@
+{
+ "k": "show",
+ "title": "Straż Leśna: Dzień w Lesie (animacja 3D)",
+ "desc": "Edukacyjna animacja przyrodnicza: leśny internet, bezpieczne ognisko, orientacja w terenie i nocne zwierzęta.",
+ "segs": [
+  {
+   "v": "sky",
+   "dur": 34.01081339712918,
+   "say": [
+    {
+     "t": "Las pod Zembaczynem, poranek. Strażnik leśny Borys prowadzi lekcję przyrody dla Oli.",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Panie Borysie, to prawda, że drzewa ze sobą rozmawiają?",
+     "at": 9.040000000000001,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Można tak powiedzieć. Pod ziemią drzewa łączy sieć grzybni, nazywana leśnym internetem. Przez nią wymieniają substancje odżywcze.",
+     "at": 14.190000000000001,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    },
+    {
+     "t": "Czyli las ma Wi-Fi?",
+     "at": 26.632105263157897,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Ma coś lepszego: zasięg bez roamingu.",
+     "at": 29.000287081339714,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Straznik",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 1.1
+     },
+     {
+      "ref": "Ola",
+      "x": 1.2,
+      "z": 0.4,
+      "yaw": -1.1
+     }
+    ],
+    "title": "Straż Leśna",
+    "sub": "Dzień w Lesie · animacja 3D",
+    "loc": "Las pod Zembaczynem",
+    "cam": {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "d": [
+      8,
+      6.5
+     ],
+     "yaw": [
+      -0.4,
+      0.2
+     ],
+     "pitch": 0.2
+    },
+    "location": "forest"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 38.949760765550245,
+   "say": [
+    {
+     "t": "Zasada pierwsza: ognisko palimy tylko w wyznaczonym miejscu. Po zakończeniu zalewamy je wodą, aż przestanie syczeć, i mieszamy popiół z ziemią.",
+     "at": 1,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    },
+    {
+     "t": "A jak się nie zgubić?",
+     "at": 14.694736842105264,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Mech nie rośnie tylko od północy, więc nie jest niezawodnym kompasem. Lepiej mieć mapę i naładowany telefon.",
+     "at": 17.217464114832538,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    },
+    {
+     "t": "A śmieci?",
+     "at": 27.780622009569385,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Zabieramy ze sobą. Skórka od banana rozkłada się całymi tygodniami, a czasem miesiącami.",
+     "at": 29.37607655502393,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Straznik",
+      "x": 2.2,
+      "z": -0.2,
+      "yaw": -1.2
+     },
+     {
+      "ref": "Ola",
+      "x": 4.4,
+      "z": 0.4,
+      "yaw": -1.8
+     }
+    ],
+    "cam": {
+     "c": [
+      3,
+      1.2,
+      -0.6
+     ],
+     "d": [
+      7,
+      5.5
+     ],
+     "yaw": [
+      0.7,
+      0.3
+     ],
+     "pitch": 0.14
+    },
+    "location": "forest"
+   }
+  },
+  {
+   "v": "sky",
+   "dur": 35.16258373205741,
+   "say": [
+    {
+     "t": "A co robią zwierzęta w nocy?",
+     "at": 1,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Sowy polują, bo mają doskonały słuch, a ich lot jest prawie bezgłośny. Dzięki temu myszy ich nie słyszą.",
+     "at": 4.0636363636363635,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    },
+    {
+     "t": "A jeśli spotkam dzika?",
+     "at": 14.2688995215311,
+     "who": "Ola",
+     "p": 1.55,
+     "r": 1.1
+    },
+    {
+     "t": "Zachowaj spokój, nie krzycz i wycofaj się powoli. Nigdy nie wchodź między lochę a młode.",
+     "at": 16.868899521531098,
+     "who": "Strażnik",
+     "p": 0.65,
+     "r": 0.95
+    },
+    {
+     "t": "Lekcja się skończyła, a las szumiał dalej. Ola obiecała, że zostawi w nim tylko ślady butów.",
+     "at": 25.642583732057417,
+     "p": 1,
+     "r": 1
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "chars": [
+     {
+      "ref": "Straznik",
+      "x": -1.4,
+      "z": 0,
+      "yaw": 0.9
+     },
+     {
+      "ref": "Ola",
+      "x": 1.2,
+      "z": 0.4,
+      "yaw": -1.1
+     }
+    ],
+    "cam": {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "d": [
+      6,
+      8.5
+     ],
+     "yaw": [
+      0.2,
+      -0.5
+     ],
+     "pitch": 0.22
+    },
+    "location": "forest"
+   }
+  }
+ ],
+ "dur": 108.12315789473683,
+ "age": 0,
+ "film": 1
+}

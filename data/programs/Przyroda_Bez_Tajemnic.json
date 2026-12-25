@@ -1,0 +1,83 @@
+{
+ "k": "show",
+ "title": "Przyroda Bez Tajemnic",
+ "desc": "Ptaki, żółwie i konie – natura w kilku obrazach.",
+ "segs": [
+  {
+   "v": "bird",
+   "dur": 24,
+   "say": [
+    {
+     "t": "Ptak nie czyta map. Wie, dokąd lecieć, bo ma rozum skrzydeł.",
+     "at": 1
+    },
+    {
+     "t": "A my patrzymy z dołu i też byśmy chcieli.",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "v": "turtle",
+   "dur": 30,
+   "say": [
+    {
+     "t": "Żółw płynie wolno, bo wie, że ocean i tak jest wystarczająco duży.",
+     "at": 1
+    },
+    {
+     "t": "Spieszą się tylko ci, którzy nie znają dna.",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "v": "gull",
+   "dur": 49,
+   "say": [
+    {
+     "t": "Mewa siedzi na łodzi jak kapitan, który zapomniał o rejsie.",
+     "at": 1
+    },
+    {
+     "t": "Morze mruga światłem, a łódź kołysze się grzecznie.",
+     "at": 16.666666666666664
+    },
+    {
+     "t": "Dzień powoli się rozkręca.",
+     "at": 32.33333333333333
+    }
+   ]
+  },
+  {
+   "v": "horses",
+   "dur": 15,
+   "say": [
+    {
+     "t": "Konie biegną po lodzie, jakby ziemia była tylko sugestią.",
+     "at": 1
+    },
+    {
+     "t": "Para z nozdrzy jest ich własną, małą mgłą.",
+     "at": 7.5
+    }
+   ]
+  },
+  {
+   "v": "seabirds",
+   "dur": 36,
+   "say": [
+    {
+     "t": "Ptaki morskie kłócą się o ryby od zawsze, a ryby milczą z godnością.",
+     "at": 1
+    },
+    {
+     "t": "Nad plażą unosi się głośny mewi parlament.",
+     "at": 18
+    }
+   ]
+  }
+ ],
+ "dur": 154,
+ "age": 0
+}

@@ -1,0 +1,47 @@
+{
+ "k": "show",
+ "title": "Plus Quam",
+ "desc": "Nocny program refleksyjny o tym, co nam nie wychodzi.",
+ "segs": [
+  {
+   "v": "snowforest",
+   "dur": 35,
+   "say": [
+    {
+     "t": "Plus quam domum laganorum perdere possumus. Nie tylko naleśniki potrafimy spartaczyć.",
+     "at": 1
+    },
+    {
+     "t": "Zastanówmy się, co jeszcze nam nie wychodzi i dlaczego mimo to kochamy to miasto.",
+     "at": 17.5
+    }
+   ]
+  },
+  {
+   "v": "mystic",
+   "dur": 41,
+   "say": [
+    {
+     "t": "Zembaczyn to miejsce, które łatwo zgubić i jeszcze łatwiej odnaleźć, jeśli ma się dobry rozkład.",
+     "at": 1
+    },
+    {
+     "t": "Filozofia mówi: jedź, aż dojedziesz.",
+     "at": 20.5
+    }
+   ]
+  },
+  {
+   "v": "sunset",
+   "dur": 21,
+   "say": [
+    {
+     "t": "Dobranoc, Zembaczyn.",
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "dur": 97,
+ "age": 0
+}

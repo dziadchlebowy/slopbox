@@ -1,0 +1,76 @@
+{
+ "k": "show",
+ "title": "Na Linii (odc. 1): Spóźniony autobus",
+ "desc": "Serial obyczajowy o kierowcach ZKM. Heniek ma dziś pod górkę, choć trasa jest płaska.",
+ "segs": [
+  {
+   "v": "dubai",
+   "dur": 25,
+   "say": [
+    {
+     "t": "Zembaczyn, godzina szósta. Kierowca Heniek ma przed sobą kurs z Ratusza do Hali targowej i krótką przerwę.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Jadziu, dlaczego rozkład pokazuje, że już tu byłem?",
+     "at": 8.666666666666668,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    },
+    {
+     "t": "Bo był pan, Heniek. Kilka minut temu.",
+     "at": 16.333333333333336,
+     "who": "Jadzia",
+     "p": 1.35,
+     "r": 1.05
+    }
+   ]
+  },
+  {
+   "v": "drone",
+   "dur": 27,
+   "say": [
+    {
+     "t": "Heniek, silnik stuka. Ale tak rytmicznie, że prawie gra.",
+     "at": 1,
+     "who": "Staszek",
+     "p": 0.65,
+     "r": 0.9
+    },
+    {
+     "t": "To nie silnik. To E-Sterownik zapowiada przystanek.",
+     "at": 13.5,
+     "who": "Heniek",
+     "p": 0.8,
+     "r": 0.95
+    }
+   ]
+  },
+  {
+   "v": "sunset",
+   "dur": 21,
+   "say": [
+    {
+     "t": "Koniec kursu. Autobus dojechał, choć pasażerowie twierdzą, że to on ich dowiózł.",
+     "at": 1,
+     "who": "Narrator",
+     "p": 1,
+     "r": 1
+    },
+    {
+     "t": "Bilety kontroluję jutro. Dziś mam dobry humor.",
+     "at": 10.5,
+     "who": "Jadzia",
+     "p": 1.35,
+     "r": 1.05
+    }
+   ]
+  }
+ ],
+ "dur": 73,
+ "age": 7
+}
