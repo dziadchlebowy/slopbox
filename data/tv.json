@@ -557,6 +557,13 @@
    "c": "Music – \"Montauk Point\" by Kevin MacLeod (incompetech.com). Licensed under CC BY 4.0."
   }
  ],
+ "clips": {
+  "ads/Carrefour_BlokadaCenowa_2008.mp4": {
+   "abs": "ads/Carrefour_BlokadaCenowa_2008.mp4",
+   "n": "Carrefour_BlokadaCenowa_2008.mp4",
+   "d": 30
+  }
+ },
  "channels": [
   "TV_Jeden",
   "TV_Dwa",

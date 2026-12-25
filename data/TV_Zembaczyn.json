@@ -1490,13 +1490,19 @@
      ]
     },
     {
+     "v": "ads/Carrefour_BlokadaCenowa_2008.mp4",
+     "dur": 30,
+     "spot": "Carrefour_BlokadaCenowa_2008",
+     "say": []
+    },
+    {
      "v": "stars",
      "dur": 4,
      "jingle": "out",
      "jk": "ad"
     }
    ],
-   "dur": 72.736992481203,
+   "dur": 102.736992481203,
    "age": 0,
    "ad": true
   },
