@@ -34,16 +34,12 @@
    ]
   },
   {
-   "v": "glassheart",
-   "dur": 9,
-   "say": [
-    {
-     "t": "Szklane serce w świetle lampek: kruche, ale dziwnie trwałe.",
-     "at": 1
-    }
-   ]
+   "v": "videos/Fułek edit.mp4",
+   "dur": 19.5,
+   "say": []
   }
  ],
- "dur": 36,
- "age": 0
+ "dur": 46.5,
+ "age": 0,
+ "music": "off"
 }

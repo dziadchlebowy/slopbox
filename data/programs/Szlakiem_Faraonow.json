@@ -5,11 +5,11 @@
  "segs": [
   {
    "v": "egypt",
-   "dur": 13,
+   "dur": 13.4,
    "say": [
     {
      "t": "Nil płynie z południa na północ i od tysięcy lat daje Egiptowi życie.",
-     "at": 1
+     "at": 0
     },
     {
      "t": "Łódź w świetle księżyca to obraz, który niewiele się zmienił od czasów faraonów.",
@@ -42,6 +42,6 @@
    ]
   }
  ],
- "dur": 49,
+ "dur": 49.4,
  "age": 0
 }
