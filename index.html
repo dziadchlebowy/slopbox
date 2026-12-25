@@ -530,7 +530,7 @@ function streamOf(c,s){
 }
 
 /* ───────── stan ───────── */
-let prevCut=false,vidGain=1,powered=false,cur=null,prev=null,curKey='',vol=.7,muted=false,pendStart=0,activeGen=null,genRAF=0,bannerUntil=0,numBuf='',numT=0,hl=0,fxT=0,loadT=0,retryT=0;
+let prevCut=false,vidGain=1,powered=false,cur=null,prev=null,curKey='',vol=.7,muted=false,pendStart=0,activeGen=null,genRAF=0,bannerUntil=0,numBuf='',numT=0,hl=0,fxT=0,loadT=0,retryT=0,noSeek='';
 const sv=parseFloat(ls.g('tv_vol'));if(!isNaN(sv))vol=sv;
 
 /* ───────── dźwięk (syntezator na kanały generowane) ───────── */
@@ -594,8 +594,11 @@ function showMsg(t,s,load){msg.className=load?'load':'';$('#msgt').textContent=t
 const hideMsg=()=>{msg.style.display='none';clearTimeout(loadT)};
 vid.addEventListener('waiting',()=>{clearTimeout(loadT);loadT=setTimeout(()=>showMsg('Ładowanie sygnału…','',true),900)});
 vid.addEventListener('playing',hideMsg);vid.addEventListener('canplay',hideMsg);
-vid.addEventListener('error',()=>{if(!powered||activeGen)return;if(Q.q==='medium'){Q.q='large';vid.dataset.src='';curKey='';sync(true);return}showMsg('Brak sygnału','Kod błędu: E-215 · nie można połączyć z cdn.pixabay.com');clearTimeout(retryT);retryT=setTimeout(()=>{Q.q='medium';vid.dataset.src='';curKey='';sync(true)},6000)});
+vid.addEventListener('error',()=>{if(!powered||activeGen)return;
+  if(CLIPS[curSt&&curSt.seg&&curSt.seg.v]?.abs){ /* własny plik lub link: jedna próba od początku, bez przewijania */
+    if(noSeek!==vid.dataset.src){noSeek=vid.dataset.src;vid.dataset.src='';curKey='';sync(true)}else showMsg('Brak sygnału','Nie można odtworzyć tego pliku wideo');return}if(Q.q==='medium'){Q.q='large';vid.dataset.src='';curKey='';sync(true);return}showMsg('Brak sygnału','Kod błędu: E-215 · nie można połączyć z cdn.pixabay.com');clearTimeout(retryT);retryT=setTimeout(()=>{Q.q='medium';vid.dataset.src='';curKey='';sync(true)},6000)});
 function seek(){
+  if(noSeek&&noSeek===vid.dataset.src){if(PV&&VOD&&VOD.paused)vid.pause();else vid.play().catch(()=>{});return} /* plik nie znosi przewijania */
   const d=vid.duration,off=Math.max(0,Date.now()/1000-pendStart);
   try{vid.currentTime=(isFinite(d)&&d>0)?off%d:off}catch(e){}
   if(PV&&VOD&&VOD.paused){const p=Math.max(0,VOD.t0+VOD.pos-pendStart);try{vid.currentTime=(isFinite(d)&&d>0)?p%d:p}catch(e){}vid.pause();return}
@@ -870,7 +873,7 @@ addEventListener('mousemove',peek);addEventListener('touchstart',peek,{passive:t
 let ty=0,tx=0;
 scr.addEventListener('touchstart',e=>{ty=e.touches[0].clientY;tx=e.touches[0].clientX},{passive:true});
 scr.addEventListener('touchend',e=>{if(!powered||epgOpen())return;const dy=e.changedTouches[0].clientY-ty,dx=e.changedTouches[0].clientX-tx;if(Math.abs(dy)>70&&Math.abs(dy)>Math.abs(dx)*1.5)zap(dy<0?1:-1)});
-scr.addEventListener('wheel',e=>{if(!powered||epgOpen())return;zap(e.deltaY>0?-1:1)},{passive:true});
+scr.addEventListener('wheel',e=>{if(PV||!powered||epgOpen())return;zap(e.deltaY>0?-1:1)},{passive:true});
 scr.addEventListener('dblclick',e=>{if(powered&&!e.target.closest('#ctl,#epg'))fs()});
 
 /* ───────── pętla czasu + sporadyczne zakłócenia ───────── */
@@ -920,7 +923,7 @@ addEventListener('keydown',e=>{
 /* ───────── API podglądu dla edytora ───────── */
 if(PV){
   const st=document.createElement('style');
-  st.textContent='#wrap{background:#000}#bezel{padding:0;border-radius:0;box-shadow:none}#bezel::after,#brand,#ctl,#stby,#vodl,#vodp,#banner,#epg{display:none!important}#tv{width:min(100vw,100vh * 16 / 9)}';
+  st.textContent='body{-webkit-user-select:none;user-select:none}#wrap{background:#000}#bezel{padding:0;border-radius:0;box-shadow:none}#bezel::after,#brand,#ctl,#stby,#vodl,#vodp,#banner,#epg{display:none!important}#tv{width:min(100vw,100vh * 16 / 9)}';
   document.head.appendChild(st);
   const chOf=id=>{const i=DATA.channels.findIndex(c=>(c.dayparts?c.dayparts.flatMap(p=>p.items):c.items).includes(id));return Math.max(0,i)};
   const setCh=n=>{const c=CH[n];cur=c;scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');logoEl.innerHTML=c.logo;$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     '};
