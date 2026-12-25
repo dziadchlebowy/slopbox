@@ -125,15 +125,28 @@ dialog.wide{width:min(760px,calc(100% - 2em))}.mb{padding:1em;max-height:65vh;ov
     <span id="state">✓ Bez zmian</span>
     <button id="undo" title="Ctrl+Z" disabled>↶ Cofnij</button>
     <button id="find">🔍 Znajdź audycję</button>
-    <label class="button">📂 Wczytaj plik<input id="file" type="file" accept=".json"></label>
-    <button id="save" class="primary" title="Ctrl+S">⬇ Pobierz tv.json</button>
+    <label class="button">📂 Wczytaj folder data<input id="file" type="file" webkitdirectory></label>
+    <button id="backup" title="Kopia zapasowa folderu data">⬇ data.zip</button>
+    <button id="save" class="primary" title="Ctrl+S">⬆ Zapisz na GitHubie</button>
   </header>
   <main id="view"></main>
 </div>
 
 <dialog id="dlg"><div class="dh"><div class="head" style="margin:0"><h3 id="dlgTitle"></h3><button class="ico" id="close" aria-label="Zamknij">✕</button></div><input id="q" type="search" placeholder="Szukaj po tytule… (Enter wybiera pierwszą)"></div><div id="results"></div></dialog>
+<dialog id="gh"><form method="dialog" style="padding:1.2em;display:grid;gap:.8em">
+  <h3 style="margin:0">Zapis na GitHubie</h3>
+  <div id="ghList" style="max-height:30vh;overflow:auto;font-size:.85em;white-space:pre-line"></div>
+  <label class="f">Opis zmiany<input id="ghMsg" type="text"></label>
+  <label class="f">Token GitHuba<input id="ghToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+  <label><input id="ghKeep" type="checkbox"> Zapamiętaj token w tej przeglądarce</label>
+  <small>Token typu fine-grained: tylko repo slopbox, uprawnienie Contents: Read and write. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Utwórz token</a></small>
+  <div id="ghErr" role="alert" style="color:#c0262d"></div>
+  <div style="display:flex;gap:.6em;justify-content:flex-end"><button value="cancel">Anuluj</button><button id="ghOk" type="button" class="primary">Zapisz</button></div>
+</form></dialog>
 <div id="toast" role="status"></div>
 
+<script src="dane.js"></script>
+<script src="github.js"></script>
 <script>
 const $=s=>document.querySelector(s),hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
 let D,dirty=false,CH=0,PR=null,hist=[],Z=14,PH=0,SEL=null,SC=0;
@@ -142,7 +155,12 @@ $('#go').onclick=async()=>{
   const salt=new Uint8Array('5e032f9be908e9740e45cedd4db3072e'.match(/../g).map(x=>parseInt(x,16)));
   if(hex(await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:200000,hash:'SHA-256'},k,256))!=='1d90f62365657003d807b681d2c581170c2ab2d1a198b321b597f42bfcb0b603'){$('#err').textContent='Złe hasło';return}
   $('#login').hidden=true;$('#app').hidden=false;
-  try{load(await(await fetch('data/tv.json',{cache:'no-store'})).json())}catch(e){alert('Wskaż plik data/tv.json przyciskiem „Wczytaj plik”.')}
+  try{load(await GH.load(token()))}
+  catch(e){
+    console.warn(e);
+    try{load(await TVData.load());alert('Nie udało się pobrać danych z GitHuba, więc widzisz kopię ze strony. Zapis na GitHubie zadziała po odświeżeniu.')}
+    catch(x){alert('Nie udało się wczytać danych. Wskaż folder data przyciskiem „Wczytaj folder data”.')}
+  }
 };
 $('#pw').onkeydown=e=>{if(e.key==='Enter')$('#go').click()};
 
@@ -535,8 +553,39 @@ function scenes(){
 
 /* ---------- zapis / odczyt ---------- */
 $('#undo').onclick=undo;
-$('#save').onclick=()=>{if(!D)return;const a=el('a',{href:URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:'application/json'})),download:'tv.json'});a.click();mark(false);toast('Pobrano tv.json – podmień nim data/tv.json')};
-$('#file').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());stopPreview();load(d);toast('Wczytano plik')}catch(x){console.warn(x);alert('To nie jest poprawny plik tv.json')}e.target.value=''};
+const token=()=>{try{return sessionStorage.getItem('gh-token')||localStorage.getItem('gh-token')||''}catch(e){return''}};
+function keepToken(t,keep){try{sessionStorage.setItem('gh-token',t);keep?localStorage.setItem('gh-token',t):localStorage.removeItem('gh-token')}catch(e){}}
+$('#backup').onclick=()=>{if(!D)return;el('a',{href:URL.createObjectURL(TVData.zip(TVData.split(D))),download:'data.zip'}).click()};
+$('#save').onclick=()=>{
+  if(!D||$('#gh').open)return;
+  let c;try{c=GH.changes(D)}catch(e){return alert(e.message)}
+  if(!c.out.length)return toast('Nie ma czego zapisywać');
+  $('#ghList').textContent='Pliki do zmiany ('+c.out.length+'):\n'+c.out.map(f=>(f.content===null?'usuń ':'')+f.path).join('\n');
+  $('#ghMsg').value='Edytor: zmiany w ramówce';$('#ghToken').value=token();
+  try{$('#ghKeep').checked=!!localStorage.getItem('gh-token')}catch(e){}
+  $('#ghErr').textContent='';$('#gh').showModal();
+};
+$('#ghOk').onclick=async()=>{
+  const t=$('#ghToken').value.trim(),btn=$('#ghOk');
+  if(!t)return $('#ghErr').textContent='Wklej token.';
+  btn.disabled=true;$('#ghErr').textContent='';
+  try{
+    const sent=JSON.stringify(D),r=await GH.save(JSON.parse(sent),t,$('#ghMsg').value.trim()||'Edytor: zmiany w ramówce');
+    keepToken(t,$('#ghKeep').checked);
+    if(JSON.stringify(D)===sent)mark(false);
+    $('#gh').close();toast('Zapisano na GitHubie (plików: '+r.count+'). Strona odświeży się za chwilę.');
+  }catch(e){console.warn(e);$('#ghErr').textContent=e.message}
+  finally{btn.disabled=false}
+};
+$('#ghToken').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#ghOk').click()}};
+$('#file').onchange=async e=>{
+  try{
+    const files={};
+    for(const f of e.target.files)if(f.name.endsWith('.json'))files[f.webkitRelativePath.split('/').slice(1).join('/')]=JSON.parse(await f.text());
+    const d=TVData.join(files);stopPreview();load(d);toast('Wczytano folder');
+  }catch(x){console.warn(x);alert('To nie jest poprawny folder data: '+x.message)}
+  e.target.value='';
+};
 addEventListener('keydown',e=>{
   if($('#app').hidden)return;const k=e.key.toLowerCase(),typing=e.target.closest?.('input,textarea,select');
   if((e.ctrlKey||e.metaKey)&&k==='s'){e.preventDefault();document.activeElement?.blur();$('#save').click()}
