@@ -316,922 +316,168 @@ const JW='https://www.joshwoodward.com/mp3/';
 const jw=(folder,code,num,slug,title,d)=>({t:title,a:'Josh Woodward',u:`${JW}${folder}/NoVox/JoshWoodward-${code}-NoVox-${num}-${slug}.mp3`,d:d||200,bed:true,c:`Music – "${title} (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/`});
 /* Adresy instrumentali złożone ze wzorca nazw plików (nie widziałem ich bezpośrednio, serwis blokuje boty) –
    utwór, którego plik nie istnieje, jest automatycznie pomijany; gdy zawiodą wszystkie, gra syntezator. */
-const MUSIC = [
-    {t:'The Forgotten One',a:'Zembaczyn',u:'music/The%20Forgotten%20One%20DB.mp3',d:110,bed:true},
-    {t:'Fever Dream',a:'Zembaczyn',u:'music/fever%20dream.mp3',d:248,bed:true},
-    {t:'Mojeknuto',a:'Zembaczyn',u:'music/mojeknuto.mp3',d:126,bed:true},
-    {t:'Mojeqnto',a:'Zembaczyn',u:'music/mojeqnto.mp3',d:148,bed:true},
-    {
-        t: 'Once Tomorrow',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/Breadcrumbs/NoVox/JoshWoodward-Breadcrumbs-NoVox-09-OnceTomorrow.mp3',
-        d: 249,
-        bed: true,
-        c: 'Music – "Once Tomorrow (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Saturday',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-Saturday-NoVox.mp3',
-        d: 267,
-        bed: true,
-        c: 'Music – "Saturday (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'The Parade',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-TheParade-NoVox.mp3',
-        d: 161,
-        bed: true,
-        c: 'Music – "The Parade (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Flypaper',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/JoshWoodward-TheSimpleLifePart-06-Flypaper.mp3',
-        d: 200,
-        bed: true,
-        c: 'Music – "Flypaper (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'The Bottom',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-TheBottom-NoVox.mp3',
-        d: 154,
-        bed: true,
-        c: 'Music – "The Bottom (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'On Brevity',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-OnBrevity-NoVox.mp3',
-        d: 188,
-        bed: true,
-        c: 'Music – "On Brevity (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Good to Go',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-GoodToGo-NoVox.mp3',
-        d: 187,
-        bed: true,
-        c: 'Music – "Good to Go (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'I Wanna Know',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-IWannaKnow-NoVox.mp3',
-        d: 156,
-        bed: true,
-        c: 'Music – "I Wanna Know (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Shower Scene',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/CrawfordStreet/NoVox/JoshWoodward-CS-NoVox-07-ShowerScene.mp3',
-        d: 130,
-        bed: true,
-        c: 'Music – "Shower Scene (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Insomnia',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/DirtyWings/NoVox/JoshWoodward-DW-NoVox-03-Insomnia.mp3',
-        d: 210,
-        bed: true,
-        c: 'Music – "Insomnia (Instrumental)" by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Waiting Takes Time',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/JoshWoodward-CrawfordStreet-NoVox-14-WaitingTakesTime.mp3',
-        d: 184,
-        bed: true,
-        c: 'Music by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Thread',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/JoshWoodward-Thread-NoVox.mp3',
-        d: 119,
-        bed: true,
-        c: 'Music by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Call Me By My Number',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/JoshWoodward-CallMeByMyNumber-NoVox.mp3',
-        d: 138,
-        bed: true,
-        c: 'Music by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'Amaranthine, You Fly',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/JoshWoodward-PerAspera-NoVox-06-AmaranthineYouFly.mp3',
-        d: 268,
-        bed: true,
-        c: 'Music by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'The Box',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/JoshWoodward-TheBox-NoVox.mp3',
-        d: 292,
-        bed: true,
-        c: 'Music by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    },
-    {
-        t: 'I Want to Destroy Something Beautiful',
-        a: 'Josh Woodward',
-        u: 'https://www.joshwoodward.com/mp3/DirtyWings/NoVox/JoshWoodward-DW-NoVox-01-IWantToDestroySomethingBeautiful.mp3',
-        d: 228,
-        bed: true,
-        c: 'Music by Josh Woodward. Free download: https://www.joshwoodward.com/'
-    }
-];
-/* Kevin MacLeod (incompetech.com), CC BY 4.0 – pliki z katalogu mp3-royaltyfree; brakujący plik jest automatycznie pomijany */
-const KMU='https://incompetech.com/music/royalty-free/mp3-royaltyfree/';
-const km=(title,d,m)=>({t:title,a:'Kevin MacLeod',u:KMU+encodeURIComponent(title)+'.mp3',d,m,bed:true,c:'Music – "'+title+'" by Kevin MacLeod (incompetech.com). Licensed under CC BY 4.0.'});
-MUSIC.push(
- km('Fluffing a Duck',124,'fun'),km('Sneaky Snitch',135,'fun'),km('Monkeys Spinning Monkeys',124,'fun'),km('Carefree',180,'fun'),km('Wallpaper',160,'fun'),km('Pixel Peeker Polka - faster',140,'fun'),km('Scheming Weasel (faster)',120,'fun'),km('Chee Zee Jungle',140,'fun'),
- km('Local Forecast - Elevator',180,'calm'),km('Airport Lounge',160,'calm'),km('Bossa Antigua',180,'calm'),km('Dreamy Flashback',120,'calm'),km('Heartbreaking',160,'calm'),km('Mesmerizing Galaxy Loop',180,'calm'),km('Night in Venice',314,'calm'),
- km('Investigations',190,'epic'),km('Cipher',200,'epic'),km('Impact Moderato',190,'epic'),km('Mechanolith',200,'epic'),km('Danse Macabre - Busy Strings',160,'epic'),
- km('Deuces',190,'jazz'),km('Space Jazz',370,'jazz'),km('Crinoline Dreams',190,'jazz'),km('Fuzzball Parade',150,'fun'),km('Montauk Point',180,'jazz')
-);
+/* ───────── treść stacji: data/tv.json (edycja w edytor.html) ───────── */
+const DATA=(()=>{try{const x=new XMLHttpRequest();x.open('GET','data/tv.json?'+Date.now(),false);x.send();return JSON.parse(x.responseText)}catch(e){document.body.textContent='Nie można wczytać data/tv.json. Otwórz stronę przez serwer WWW (np. GitHub Pages).';throw e}})();
+const CV=DATA.voices,MUSIC=DATA.music;
+
+
+
+
+
 
 
 const badMusic = new Set();
 
 const fmt=sec=>new Date(sec*1000).toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'});
-const fmtd=sec=>{const m=Math.floor(sec/60),s=Math.floor(sec%60);return m+':'+String(s).padStart(2,'0')};
+
 function rnd(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const hr=n=>rnd(Math.floor(n)*2654435761>>>0)();
 const ls={g:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 
-/* ───────── scenariusze lektora ───────── */
-const NARR={
- waterfall1:['Woda spada z wysokości, jakby miała ważne spotkanie w dolinie.','Skały milczą. Strumień opowiada za nich.'],
- waterfall2:['Rzeka niesie wodę od początku świata i jeszcze jej nie zabrakło.','Hałas wodospadu to rozmowa, w której każdy mówi naraz.','Cierpliwość wody pokonuje nawet najtwardszy kamień.'],
- waterfall3:['Szum wody ma w sobie więcej muzyki niż niejedna playlista.','Tu nawet cisza płynie.'],
- forestmoss:['Mech porasta ścieżkę po cichu, żeby nikt nie zauważył, kto tu rządzi.','Las nie zna pośpiechu, tylko pory roku.'],
- mtnsunset:['Słońce schodzi za szczyty, a góry udają, że wcale się nie wzruszyły.','Chmury płyną dalej. Zawsze mają dokąd.'],
- bird:['Ptak nie czyta map. Wie, dokąd lecieć, bo ma rozum skrzydeł.','A my patrzymy z dołu i też byśmy chcieli.'],
- dubai:['Szkło, stal i słońce. Człowiek postanowił dotknąć nieba i prawie mu się udało.','Wieżowiec stoi dumnie, choć winda i tak jedzie dłużej, niż myślimy.'],
- sunrise:['Świt wchodzi do lasu na palcach, żeby nie obudzić drzew.','Promienie układają się między pniami jak światło w katedrze.'],
- lake:['Jezioro trzyma niebo w kieszeni i wypuszcza je dopiero wieczorem.','Cisza ma tu głos, ale tylko dla tych, którzy słuchają.'],
- forest2:['Las rośnie bez planu, a mimo to wszystko do siebie pasuje.','Dowód, że bałagan też bywa piękny.'],
- ink:['Atrament w wodzie tworzy chmury, których nikt nie zamawiał.','Chaos, który tańczy, nazywamy sztuką.'],
- turtle:['Żółw płynie wolno, bo wie, że ocean i tak jest wystarczająco duży.','Spieszą się tylko ci, którzy nie znają dna.'],
- ocean:['Fala przychodzi, odchodzi, wraca. Żadna nie zdradza, ile ją to kosztuje.','Ocean ma czas. My mamy kalendarz.'],
- fogmtn:['Mgła zakrywa góry, żeby poczuły się trochę mniejsze.','Po chwili odsłania je z powrotem. Wielkość lubi wracać.'],
- beach:['Poranek na plaży to chwila, gdy morze i piasek jeszcze się nie pokłóciły.','Pierwsze fale zbierają muszle jak drobne.'],
- snowforest:['Śnieg okrył las pierzyną, a drzewa pozwoliły sobie na chwilę snu.','Gdzieś pod spodem czeka wiosna. Cierpliwie.'],
- horses:['Konie biegną po lodzie, jakby ziemia była tylko sugestią.','Para z nozdrzy jest ich własną, małą mgłą.'],
- leaves:['Jesień maluje liście na złoto, a rachunek wystawia dopiero zimą.','Każdy liść spada z godnością.'],
- aurora:['Zorza polarna to niebo, które potrafi uśmiechnąć się na zielono.','Ludzie ustawiają się w kolejce po zachwyt, ale kolejka i tak się nie kończy.'],
- stars:['Gwiazdy świecą od milionów lat, a nikt nie mówi im dziękuję.','Dziękujemy.'],
- meadow:['Łąka falująca na wietrze to najstarszy ekran telewizyjny na świecie.','Bez reklam. No, prawie.','Trawa szumi, a my słuchamy.'],
- cherry:['Kwiaty wiśni otwierają się na kilka dni, bo wiedzą, że krótko znaczy cenniej.','Wiosna nie przeprasza za spóźnienie.'],
- seabirds:['Ptaki morskie kłócą się o ryby od zawsze, a ryby milczą z godnością.','Nad plażą unosi się głośny mewi parlament.'],
- gull:['Mewa siedzi na łodzi jak kapitan, który zapomniał o rejsie.','Morze mruga światłem, a łódź kołysze się grzecznie.','Dzień powoli się rozkręca.'],
- mystic:['W tym lesie mgła chodzi swoimi ścieżkami.','Gdyby drzewa umiały mówić, i tak by milczały. To dobra strategia.'],
- books:['Książki leżą na piasku, a ocean z szacunkiem zostawia im stronę.','Najlepsza biblioteka ma okna na morze.'],
- alps:['Alpy o poranku mają to coś, co sprawia, że człowiek chce wierzyć we wschody.','Mgła zalewa doliny jak mleko w filiżance.'],
- cliffwaves:['Fale uderzają w skały, które nauczyły się nie reagować.','Horyzont czeka, aż się nagadają.'],
- dewfield:['Rosa na trawie to pierwsza robota poranka.','Mgła unosi się znad pola jak para znad zupy.'],
- wind:['Wiatr kręci łopatami i robi prąd, a ludzie mówią: ekologia.','Wiatr mówi: ja to robię od zawsze.'],
- banff:['Jezioro w Parku Banff ma kolor, którego nie wymyślił żaden producent farb.','Turyści robią zdjęcia. Jezioro robi wrażenie.'],
- golden:['Złota godzina nadaje każdej fali ton jak z dobrego filmu.','Morze i piasek podają sobie ostatnie promienie.'],
- sunset:['Zachód słońca to dzienne podsumowanie, które zawsze wypada pozytywnie.','Niebo ma kolory, których nie ma w żadnej szufladzie.'],
- oldforest:['Stary las pamięta rzeczy, o których my nie mamy pojęcia.','Pnie stoją jak starszyzna w kolejce po spokój.'],
- sky:['Chmury puchate jak poduszki. Ktoś tam na górze ma dziś dobry dzień.'],
- byron:['Fale, deski i ludzie, którzy mają czas.','Piana wraca do morza jak dobry żart.'],
- riverleaves:['Liście płyną rzeką jak małe łódki bez kapitana.','Woda niesie je do jesiennego końca.'],
- drone:['Z lotu ptaka las wygląda jak zielony dywan, który ktoś rozwinął za szeroko.','Dron leci, a my udajemy, że wiemy dokąd.'],
- cozy:['Za oknem pada deszcz, w kominku trzaska ogień. Nic więcej nie trzeba.'],
- fog:['Nad mgłą słońce wygląda jak ktoś, kto wstał pierwszy.','Mgła ma za zadanie wszystko złagodzić.']
-};
-const RL={
- kfc:`<svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="14" fill="#E4002B"/><g fill="#fff"><rect x="14" y="68" width="8" height="24"/><rect x="30" y="68" width="8" height="24"/><rect x="46" y="68" width="8" height="24"/><rect x="62" y="68" width="8" height="24"/><rect x="78" y="68" width="8" height="24"/></g><text x="50" y="58" font-family="Arial Black,Arial" font-weight="900" font-size="38" text-anchor="middle" fill="#fff">KFC</text></svg>`,
- mcd:`<svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="22" fill="#DA291C"/><path d="M20 78V42Q20 20 33 20Q46 20 50 44Q54 20 67 20Q80 20 80 42V78" fill="none" stroke="#FFC72C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
- tesco:`<svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="10" fill="#fff" stroke="#00539F" stroke-width="3"/><path d="M12 26H88" stroke="#00539F" stroke-width="6"/><path d="M12 35H88" stroke="#EE1C2E" stroke-width="6"/><text x="50" y="66" font-family="Arial Black,Arial" font-style="italic" font-weight="900" font-size="25" text-anchor="middle" fill="#00539F">TESCO</text><path d="M12 74H88" stroke="#EE1C2E" stroke-width="6"/><path d="M12 83H88" stroke="#00539F" stroke-width="6"/></svg>`,
- carrefour:`<svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="12" fill="#fff" stroke="#004E9F" stroke-width="3"/><polygon points="14,50 45,18 45,82" fill="#E4032E"/><polygon points="86,50 55,18 55,82" fill="#004E9F"/><circle cx="50" cy="50" r="7" fill="#fff"/></svg>`,
- pip:`<svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="18" fill="#D2232A"/><text x="50" y="62" font-family="Arial Black,Arial" font-weight="900" font-size="38" text-anchor="middle" fill="#fff">PiP</text></svg>`,
- auchan:`<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#E2001A"/><text x="50" y="72" font-family="Arial Black,Arial" font-weight="900" font-size="64" text-anchor="middle" fill="#fff">A</text></svg>`,
- pko:`<svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="12" fill="#003574"/><text x="50" y="56" font-family="Arial Black,Arial" font-weight="900" font-size="30" text-anchor="middle" fill="#fff">PKO</text><text x="50" y="76" font-family="Arial,sans-serif" font-weight="700" font-size="11" text-anchor="middle" fill="#fff">BANK POLSKI</text></svg>`
-};
-const SPOTS={
- storm:{n:'Parasol Sztorm',tag:'Bo deszcz nie pyta o plany',cta:'Kup przed chmurami',c:['#17358f','#3b82f6'],off:'-30%',d:12,lines:[['Pani','Znowu pada? Ja mam Parasol Sztorm!'],['Lektor','Wytrzyma wiatr, grad i teściową. Dostępny w pięciu kolorach i jednym rozmiarze: wystarczającym.'],['Lektor','Parasol Sztorm. Bo deszcz nie pyta o plany.']]},
- flowers:{n:'Mydło Łąkowe',tag:'Pachnie jak pole, bez komarów',cta:'Powąchaj w sklepie',c:['#14532d','#84cc16'],d:11,lines:[['Dziecko','Mamo, ty pachniesz łąką!'],['Lektor','Mydło Łąkowe: trzydzieści ziół i ani jednego komara.'],['Lektor','Mydło Łąkowe. Pachnie jak pole.']]},
- sandhand:{n:'Krem Piaskownica',tag:'Dla dłoni, które lubią plażę',cta:'W każdej aptece',c:['#b45309','#f59e0b'],d:14,lines:[['Pan','Po całym dniu na plaży ręce jak papier ścierny.'],['Lektor','Krem Piaskownica nawilża, wygładza i wyciąga piasek nawet z kieszeni.'],['Lektor','Krem Piaskownica. Dla dłoni, które lubią plażę.']]},
- stones:{n:'Bank Pod Palmą',tag:'Kredyt na wszystko, a przynajmniej na kokosy',cta:'Zapytaj o ofertę',c:['#0f766e','#2dd4bf'],off:'0% prowizji',d:12,lines:[['Klient','Chciałbym kredyt na wyspę.'],['Lektor','W Banku Pod Palmą oprocentowanie jest jak fala: niskie, a czasem spienione.'],['Lektor','Bank Pod Palmą. Kredyt na wszystko, a przynajmniej na kokosy.']]},
- cozy:{n:'Herbata Kominek',tag:'Gorąca nawet po godzinie',cta:'Zaparz sobie spokój',c:['#7c2d12','#f97316'],d:12,lines:[['Babcia','Wnusiu, herbatę zaparzyłam godzinę temu.'],['Lektor','Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz.'],['Lektor','Herbata Kominek. Zaparz sobie spokój.']]},
- xmas:{n:'Pożyczka Gwiazdka',tag:'Święta raz w roku, rata co miesiąc',cta:'Zapytaj doradcę',c:['#7f1d1d','#ef4444'],off:'Tylko dziś!',d:13,lines:[['Pan','Czy mogę pożyczyć na choinkę?'],['Lektor','Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku.'],['Lektor','Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem.']]},
- leaves:{n:'Grabie Jesienne Max',tag:'Liście same się nie zbiorą',cta:'Do kupienia na bazarku',c:['#78350f','#d97706'],d:13,lines:[['Pan','Znowu liście na trawniku.'],['Lektor','Grabie Jesienne Max: szerokie, lekkie i odporne na narzekanie sąsiadów.'],['Lektor','Grabie Jesienne Max. Bo liście same się nie zbiorą.']]},
- books:{n:'Księgarnia Falochron',tag:'Książki suche i bezpieczne',cta:'Zajrzyj po fali',c:['#1e3a8a','#38bdf8'],d:13,lines:[['Pani','Szukam książki na plażę.'],['Lektor','W Księgarni Falochron każda książka jest sucha, bezpieczna i gotowa na sztorm.'],['Lektor','Księgarnia Falochron. Czytaj z brzegu.']]},
- stars:{n:'Planetarium Domowe',tag:'Gwiazdy bez wychodzenia z domu',cta:'Zamów projektor',c:['#312e81','#a855f7'],off:'-25%',d:11,lines:[['Dziecko','Tato, a gwiazdy mogą być w pokoju?'],['Lektor','Planetarium Domowe zamienia sufit w niebo, a salon w obserwatorium.'],['Lektor','Planetarium Domowe. Gwiazdy na zawołanie.']]},
- kot:{v:'cat1',n:'Karma Mruczek',tag:'Bo kot ma zawsze rację',cta:'W dobrych sklepach',c:['#9a3412','#fb923c'],d:12,lines:[['Dziecko','Mamo, kot patrzy na mnie z wyrzutem!'],['Lektor','Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek.'],['Lektor','Karma Mruczek. Bo kot ma zawsze rację.']]},
- sal:{v:'salad',n:'Sałatka Zdrówko',tag:'Zielone na talerzu, spokój w głowie',cta:'Zamów dziś',c:['#166534','#4ade80'],d:12,lines:[['Pan','Czy to na pewno obiad?'],['Lektor','Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia.'],['Lektor','Sałatka Zdrówko. Zielone na talerzu, spokój w głowie.']]},
- spa2:{v:'spa',n:'Salon Spokojna Dłoń',tag:'Pięć minut relaksu, trzydzieści minut spokoju',cta:'Umów wizytę',c:['#831843','#f472b6'],d:12,lines:[['Pani','Potrzebuję oddechu.'],['Lektor','Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli.'],['Lektor','Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej.']]},
- kfc:{v:'turkey',n:'KFC',tag:'Coś chrupiącego na dziś',cta:'Zamów wiaderko',c:['#8f0018','#E4002B'],d:12,logo:RL.kfc,lines:[['Pan','Poproszę coś chrupiącego.'],['Lektor','Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy.'],['Lektor','KFC. Zjedz coś chrupiącego.']]},
- mcd:{v:'pedestrians',n:'McDonald’s',tag:'Zestaw, który zna każdy',cta:'Wpadnij na zestaw',c:['#a81f15','#DA291C'],d:12,logo:RL.mcd,lines:[['Dziecko','Mamo, ja chcę zestaw z zabawką!'],['Lektor','McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży.'],['Lektor','McDonald’s. Wpadnij na zestaw.']]},
- tesco:{v:'salad',n:'Tesco',tag:'Zakupy do koszyka',cta:'Zrób zakupy',c:['#00539F','#1d7fd8'],d:12,logo:RL.tesco,lines:[['Pani','Mam listę zakupów, ale zgubiłam długopis.'],['Lektor','W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór.'],['Lektor','Tesco. Zakupy bez zbędnego chodzenia.']]},
- carrefour:{v:'wheat',n:'Carrefour',tag:'Znajdź swój koszyk',cta:'Zajrzyj do sklepu',c:['#004E9F','#E4032E'],d:12,logo:RL.carrefour,lines:[['Pan','Gdzie tu są makarony?'],['Lektor','Carrefour: szeroki wybór produktów, od świeżych warzyw po artykuły do domu.'],['Lektor','Carrefour. Znajdź swój koszyk.']]},
- pip:{v:'pedestrians',n:'Piotr i Paweł',tag:'Wejdź po jedno, wyjdź z koszykiem',cta:'Wpadnij po zakupy',c:['#a8161c','#D2232A'],d:12,logo:RL.pip,lines:[['Pani','Chcę kupić jedną rzecz, a wracam z torbą.'],['Lektor','Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej.'],['Lektor','Piotr i Paweł. Wpadnij po zakupy.']]},
- auchan:{v:'meadow',n:'Auchan',tag:'Zakupy bez pośpiechu',cta:'Wybierz się całą rodziną',c:['#b0001a','#E2001A'],d:12,logo:RL.auchan,lines:[['Pan','Idziemy na zakupy rodzinnie.'],['Lektor','Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu.'],['Lektor','Auchan. Zakupy bez pośpiechu.']]},
- pko:{v:'dubai',n:'PKO Bank Polski',tag:'Zadbaj o swoje finanse',cta:'Zobacz ofertę',c:['#002250','#003574'],d:12,logo:RL.pko,lines:[['Klient','Chciałbym założyć konto.'],['Lektor','PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku.'],['Lektor','PKO Bank Polski. Zadbaj o swoje finanse.']]}
-};
-const NEWS=['Autobus linii 7 przyjechał przed czasem; kierowca dostał medal','Gołębie w Pcimiu zakładają związek zawodowy','Naukowcy: kawa jest zdrowa, ale tylko w poniedziałki','Rondo w Wąchocku nareszcie ma rondo','Burmistrz zapowiada: ławki będą cieplejsze od jutra','Pierwszy w kraju kebab z dostawą dronem – na dach','Kot z Zakopanego zdał teorię na prawo jazdy','Remont drogi zakończony tydzień przed rozpoczęciem','Pogoda na weekend: będzie. Szczegóły niebawem','Konkurs na najkrótszą kolejkę do okienka. Wyniki jutro','Cena pomidora w górę. Pomidor nie komentuje','Rower miejski z koszykiem znaleziony na drzewie'];
-const PROD=['Cud-Mop Turbo 3000','Patelnia, która pamięta PRL','Skarpety Antyzgubne, dwanaście par','Zestaw Noży Katana Kuchenna','Poduszka Chmurka Max','Obieraczka do Wszystkiego','Latarka Słoneczna dziewięć w jednym','Kołdra Samopoprawiająca','Garnek Parowy Ekspres','Szczotka do Grzbietu Premium'];
 
-/* ───────── klocki programów ───────── */
-const SG=(v,lines,dd)=>{const d=dd||CLIPS[v].d,a=lines||NARR[v]||[];return{v,dur:d,say:a.map((t,i)=>({t,at:1+i*(d-2)/a.length}))}};
-const SGs=(...ids)=>ids.map(v=>SG(v));
+
+
+
+const NEWS=['Autobus linii 7 przyjechał przed czasem; kierowca dostał medal','Gołębie w Pcimiu zakładają związek zawodowy','Naukowcy: kawa jest zdrowa, ale tylko w poniedziałki','Rondo w Wąchocku nareszcie ma rondo','Burmistrz zapowiada: ławki będą cieplejsze od jutra','Pierwszy w kraju kebab z dostawą dronem – na dach','Kot z Zakopanego zdał teorię na prawo jazdy','Remont drogi zakończony tydzień przed rozpoczęciem','Pogoda na weekend: będzie. Szczegóły niebawem','Konkurs na najkrótszą kolejkę do okienka. Wyniki jutro','Cena pomidora w górę. Pomidor nie komentuje','Rower miejski z koszykiem znaleziony na drzewie'];
+
+
+
+
+
 const SH=(title,desc,segs,x={})=>({k:'show',title,desc,segs,dur:segs.reduce((a,g)=>a+g.dur,0),age:0,...x});
 const JIN=(k,v,jk)=>({v,dur:k==='in'?5:4,jingle:k,jk:jk||'ad'});
-const mkAd=(k,map)=>{const sp=map[k],L=sp.lines;let t=.8;const say=L.map(([w,x])=>{const cv=CV[w]||[1.05,1.1],at=t;t+=x.length*.09/cv[1]+.8;return{t:x,at,who:w==='Lektor'?undefined:w,p:cv[0],r:cv[1]}});return{v:sp.v||k,dur:Math.max(sp.d||12,t+.5),spot:sp.n,ad:sp,say}};
-const ADS=(ids,map=SPOTS)=>SH('Blok reklamowy','Spoty reklamowe.',[JIN('in','sky'),...ids.map(k=>mkAd(k,map)),JIN('out','stars')],{ad:true});
-const PRM=()=>SH('Zapowiedzi','Zapowiedzi programów stacji na dalsze godziny.',[JIN('in','stars','og'),{v:'sky',dur:13,promo:true},{v:'sky',dur:13,promo:true},JIN('out','sky','og')],{promo:true});
+
+
+
 const IDENT=()=>SH('Ident stacji','Wizytówka stacji.',[{v:'sky',dur:10,ident:1,anim:{style:'ident'},say:[]}],{ident:true});
-const GEN=(g,dur,title,desc)=>({k:'gen',gen:g,dur,title,desc,age:0});
-const NB=['dubai','lake','pedestrians','storm','sunset','coaster','wind','horses','seagull2','sky','drone','rafting','golden','banff','dunes','byron','pcb','fog','robot'];
-const mkNews=(off,pool=NEWS,tags=['PILNE','Z KRAJU','NA ŻYWO','W SKRÓCIE'],pre='Wiadomości. ')=>NB.map((_,i)=>{const v=NB[(i+off)%NB.length],h=pool[(i*5+off)%pool.length];return{v,dur:Math.max(CLIPS[v].d,9),head:h,tag:tags[i%4],say:[{t:pre+h+'.',at:1}]}});
-const mkShop=off=>['sandhand','cozy','xmas','leaves','books','stars','salad','oldforest','turkey','horses','spa','glassheart'].map((v,i)=>{const j=i+off,nm=PROD[j%PROD.length],p=Math.floor(hr(j+5)*160)+19,o=Math.round((p+.99)*(2+hr(j+9)*1.5)),dc=Math.round((1-(p+.99)/o)*100);return{v,dur:Math.max(CLIPS[v].d,11),prod:nm,p,o,dc,say:[{t:nm+'! Dziś tylko '+p+' złotych! Zadzwoń teraz!',at:1}]}});
+
+
+
+
 const L=(c,s,l)=>`<div class="lg ${c}" ${s?`style="${s}"`:''}>${l}</div>`;
-const baj=w=>w.split('').map((c,i)=>`<span style="--r:${[-6,4,-3,6,-5,3,-4,5][i%8]}deg;color:${['#ff4d6d','#ffd23f','#3bceac','#4ea8ff','#ff9f1c','#b36bff','#7bd88f'][i%7]}">${c}</span>`).join('');
-const SLEEP=[SG('stars',['Dobranoc, kochani. Gwiazdy już wyszły, żeby pilnować Waszych snów.','Zamknijcie oczy. Policzę do trzech, bez pośpiechu.']),SG('horses',['Konie biegną do swojej stajni, bo i one idą spać.','Kopyta cichną jak cykady.']),SG('mystic',['W lesie zasypiają wszystkie zwierzęta.','Nawet sowa mówi: ciii.']),SG('cozy',['A w domu ciepło i dobrze, bo za oknem pada deszcz.','Dobranoc.'])];
 
-/* ───────── TV Zembaczyn: pasma, seriale, magazyny ───────── */
-const CV={Narrator:[1,1],Heniek:[.8,.95],Jadzia:[1.35,1.05],Staszek:[.65,.9],Pasażer:[1.05,1.1],Babcia:[1.3,.85],Roman:[.7,1],Kasia:[1.45,1.1],Komisarz:[.55,.85],Dyspozytor:[1.15,1.15],'Pan z mapą':[.95,1.1],Lektor:[1.05,1.12],Pani:[1.4,1.05],Pan:[.75,1],Klient:[1,1.05],Dziecko:[1.8,1.15],Szef:[.6,.95]};
-const SGD=(v,lines)=>{const d=CLIPS[v].d;return{v,dur:d,say:lines.map(([w,t],i)=>({t,at:1+i*(d-2)/lines.length,who:w,p:(CV[w]||[1,1])[0],r:(CV[w]||[1,1])[1]}))}};
-const ZNEWS=['ZKM: rozkłady jazdy obowiązują od 8 września – sprawdź swoją linię','Karczma Naleśnikarnia ogłasza rekord: tysiąc naleśników, z czego połowa nawet udana','Hala targowa: pomidory tańsze, plotki droższe','Lotnisko Bryza wciąż w budowie. Burmistrz: pas już jest, brakuje samolotów','Parking Podzamcze: miejsca są, tylko trzeba je znaleźć','Nad Plażą Zagaje ustawiono ławki z podgrzewaniem','Dziad Tower i UFO Tower: mieszkańcy ustalili, który jest wyższy. Nie ustalili który','Linie metra kursują bez zakłóceń. Pasażerowie podejrzliwie zadowoleni','Fabryka Dywanów wprowadza dywan z wbudowanym przystankiem','Zembaczyn: nie tylko naleśniki potrafimy spartaczyć, ale pracujemy nad tym'];
-const ZTAGS=['ZEMBACZYN','ZKM','NALEŚNIKI','MIASTO'];
-const ZTICK=['ZKM Zembaczyn · ul. Zamkowa 35 · 24-150 Zembaczyn','Rozkłady jazdy od 8.09.2026 – szukaj według linii lub przystanku','Karczma Naleśnikarnia: specjał Zembaczyna','Pobierz E-STEROWNIK i aktualne dane rozkładowe','Plus quam domum laganorum perdere possumus – nie tylko naleśniki potrafimy spartaczyć','Spacer: Zamek Ruperta, Ratusz, Hala targowa, Plaża Zagaje','TV Zembaczyn – program fikcyjny, miasto prawie prawdziwe'];
-const ZSP={
- nal:{v:'cozy',n:'Karczma Naleśnikarnia',tag:'Naleśniki, które wychodzą (czasem)',cta:'Zajrzyj na patelnię',c:['#92400e','#f59e0b'],off:'Drugi gratis',d:14,lines:[['Babcia','Naleśniki jak u mnie? Takich nie ma nigdzie.'],['Lektor','Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.'],['Lektor','Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.']]},
- hala:{v:'meadow',n:'Hala targowa',tag:'Świeże warzywa, stare plotki',cta:'Ceny jak na hali',c:['#166534','#84cc16'],d:13,lines:[['Pani','Pomidory po dwa złote? To prawda?'],['Lektor','Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe.'],['Lektor','Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza.']]},
- dyw:{v:'leaves',n:'Fabryka Dywanów',tag:'Dywany, po których chodzą miasta',cta:'Zamów wzór',c:['#7f1d1d','#e11d48'],d:13,lines:[['Pani','Szukam dywanu, który wytrzyma moje dzieci.'],['Lektor','Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy.'],['Lektor','Fabryka Dywanów. Pod nogami cały Zembaczyn.']]},
- zkm:{v:'xmas',n:'ZKM Zembaczyn',tag:'Jedź i nie licz przystanków',cta:'Szukaj linii lub przystanku',c:['#0c4a6e','#0ea5e9'],d:13,lines:[['Pan','Ile przystanków do Ratusza?'],['Lektor','Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września.'],['Lektor','Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz.']]},
- plaza:{v:'beach',n:'Plaża Zagaje',tag:'Piasek z kostek, woda z wyobraźni',cta:'Przyjdź z ręcznikiem',c:['#0369a1','#f59e0b'],d:14,lines:[['Dziecko','Mamo, a tu jest morze?'],['Lektor','Plaża Zagaje: piasek z kostek, woda z wyobraźni i widok bez ceny.'],['Lektor','Plaża Zagaje. Weź ręcznik, zostaw rozkład.']]},
- ogrod:{v:'flowers',n:'Ogród Botaniczny',tag:'Rośliny, które widziały więcej niż Ty',cta:'Bilety w kasie',c:['#14532d','#22c55e'],d:11,lines:[['Pani','Co to za kwiat?'],['Lektor','W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem.'],['Lektor','Ogród Botaniczny. Tu się zakwita.']]},
- zai:{v:'stars',n:'ZembAI',tag:'Mądrzejsze, niż się wydaje',cta:'Zapytaj ZembAI',c:['#312e81','#a855f7'],d:13,lines:[['Klient','Czy sztuczna inteligencja zrobi mi naleśnika?'],['Lektor','ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki.'],['Lektor','ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy.']]},
- elytra:{v:'dubai',n:'CH Elytra',tag:'Setki sklepów, jeden parking',cta:'Zrób zakupy',c:['#be185d','#f472b6'],d:13,lines:[['Pani','Idę na chwilę, po jedną rzecz.'],['Lektor','Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście.'],['Lektor','CH Elytra. Wejdź po jedno, wyjdź z siatką.']]},
- mewa:{v:'gull',n:'Sklep firmowy G. Mewa',tag:'Zajrzyj, zanim zajrzy konkurencja',cta:'Zapraszamy',c:['#075985','#38bdf8'],d:12,lines:[['Pan','Czy macie coś z mewą?'],['Lektor','Sklep firmowy G. Mewa: tu wszystko ma charakter i trochę pierza.'],['Lektor','G. Mewa. Lot na zakupy.']]},
- lot:{v:'sky',n:'Lotnisko Bryza (w budowie)',tag:'Już wkrótce polecisz stąd. Prawie',cta:'Śledź postępy budowy',c:['#1e293b','#38bdf8'],d:13,lines:[['Pan','Poproszę bilet do Zembaczyna.'],['Lektor','Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń.'],['Lektor','Lotnisko Bryza. W budowie, ale z ambicjami.']]},
- port:{v:'cliffwaves',n:'Port Bryza i Port Fermata',tag:'Dwa porty, jedno morze',cta:'Rejsy bez rozkładu',c:['#0f172a','#0ea5e9'],d:14,lines:[['Pan','Z którego portu odpływa ten statek?'],['Lektor','Z Portu Bryza albo z Portu Fermata, o ile kapitan pamięta, który z nich dziś otwarto.'],['Lektor','Porty Zembaczyna. Dwa porty, jedno morze.']]},
- huta:{v:'golden',n:'Huta Zembaczyn SA',tag:'Stal, z której robimy wszystko',cta:'Praca na hucie',c:['#7c2d12','#fb923c'],d:13,lines:[['Szef','Szukamy ludzi z żelazną cierpliwością.'],['Lektor','Huta Zembaczyn: stal na mosty, szyny i inne rzeczy, które powinny wytrzymać.'],['Lektor','Huta Zembaczyn. Trwałe jak rozkład, którego nikt nie zmienia.']]},
- piram:{v:'dubai',n:'Piramida – apartamenty',tag:'Widok na wieczność',cta:'Umów oglądanie',c:['#854d0e','#eab308'],d:13,lines:[['Pani','Czy z okna widać Ratusz?'],['Lektor','Apartamenty w Piramidzie: trójkątne okna, kwadratowe ceny, widok na wieczność.'],['Lektor','Piramida. Zamieszkaj na szczycie.']]},
- tow:{v:'drone',n:'Dziad Tower i UFO Tower',tag:'Dwa wieżowce, jedno miasto',cta:'Wybierz wieżowiec',c:['#4c1d95','#22d3ee'],d:13,lines:[['Pan','Który jest wyższy?'],['Lektor','Dziad Tower i UFO Tower: mieszkańcy od lat toczą spór, który jest wyższy. Winda się nie wypowiada.'],['Lektor','Dziad Tower albo UFO Tower. Mieszkaj z widokiem na sąsiada.']]},
- parkpod:{v:'stones',n:'Parking Podzamcze',tag:'Miejsca są, tylko trzeba je znaleźć',cta:'Wjazd od strony zamku',c:['#374151','#9ca3af'],d:12,lines:[['Pan','Krążę tu od godziny.'],['Lektor','Parking Podzamcze: setki miejsc i jedno, które zawsze jest zajęte.'],['Lektor','Parking Podzamcze. Zaparkuj pod zamkiem.']]},
- pp:{v:'pedestrians',n:'Sklep Piotr i Paweł',tag:'Zawsze jest wszystko oprócz tego, po co przyszedłeś',cta:'Zajrzyj na zakupy',c:['#1d4ed8','#f97316'],d:12,lines:[['Pani','Chciałam kupić jedną rzecz.'],['Lektor','W sklepie Piotr i Paweł znajdziesz tysiąc innych, a tej jednej szukaj na dziale obok.'],['Lektor','Piotr i Paweł. Wejdź po jedno, wyjdź z koszykiem.']]},
- dix:{v:'drone',n:'DiX',tag:'Sklep tak daleko, że ma własną pogodę',cta:'Pojedź, zobaczysz',c:['#0f172a','#14b8a6'],d:13,lines:[['Pan','Gdzie jest ten DiX?'],['Lektor','DiX leży daleko od centrum, więc dojazd to już część zakupów.'],['Lektor','DiX. Warto jechać, zanim się rozmyślisz.']]},
- korolin:{v:'pcb',n:'Korolin Plaza',tag:'Biura, w których spotkania zaczynają się o czasie',cta:'Wynajmij biuro',c:['#334155','#94a3b8'],d:13,lines:[['Szef','Spotkanie o dziewiątej? Będzie o dziewiątej.'],['Lektor','Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech.'],['Lektor','Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie.']]},
-  cobus:{v:'cabin',n:'Hotel Cobus',tag:'Nocleg w sercu Kobylina',cta:'Zarezerwuj pokój',c:['#1e3a8a','#fbbf24'],d:14,lines:[['Pani','Gdzie w Zembaczynie można się porządnie wyspać?'],['Lektor','Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower.'],['Lektor','Hotel Cobus. Zamelduj się po swojemu.']]},
-};
-const ZADS=ids=>ADS(ids,ZSP);
-const Z_DD=SH('Dzień Dobry, Zembaczyn','Poranny magazyn: pogoda, komunikaty i pierwszy naleśnik miasta.',[
- SG('sunrise',['Dzień dobry, Zembaczyn! Za oknem świt, a w metrze pierwszy skład już czeka.','Zanim zaparzysz kawę, sprawdź, na którym przystanku wsiadasz.']),
- SG('dewfield',['Pogoda dla miasta? Ładna, o ile nie spojrzysz w prognozę.','Rosa na trawie, rosa na szynach. ZKM prosi o ostrożność.']),
- SG('meadow',['Wiadomość dnia: łąki wokół miasta rosną, choć nikt ich o to nie prosił.','Mapa Zembaczyna ma sześć tysięcy bloków, więc łąka też ma swój adres.','Trawa szumi, a my słuchamy komunikatów.']),
- SG('lake',['A teraz Kawa z ZKM, czyli co dziś się spóźni.','Spokojnie. Opóźnienie to też forma pewności.'])]);
-const Z_KAWA=SH('Kawa z ZKM','Komunikaty z linii i z całego miasta, podane na gorąco.',[
- SG('cozy',['Komunikat ZKM: dziś kursujemy według rozkładu obowiązującego od ósmego września.']),
- SG('riverleaves',['Jesienne liście na torach to nie wymówka, to tradycja.','Kierowcy mają dziś nadzwyczaj dobry humor. Pasażerowie też, ale ostrożnie.']),
- SG('byron',['Nad miastem pięknie, w metrze przewiewnie.','Do usłyszenia za kwadrans, czyli za jeden rozkład.'])]);
-const Z_LINIE=SH('Linie na Żywo','Przegląd sytuacji na liniach metra i autobusów.',[
- SG('drone',['Z lotu ptaka widać wszystkie linie: te narysowane i te, które kierowcy naciągają na skrótach.','Obiekt ZKM Zembaczyn, ZEAiT R-1 Kobylin, melduje spokojny dzień.']),
- SG('dubai',['Centrum miasta. Przy Ratuszu ludzie wsiadają, wysiadają, a rozkład patrzy na nich z dumą.','Okolice Hali targowej dziś bez zmian.']),
- SG('wind',['Wiatr w tunelach metra to najtańsza klimatyzacja w mieście.']),
- SG('sky',['Chmury płyną po niebie bez rozkładu. Zazdrościmy.'])]);
-const Z_ES=SH('E-Sterownik: Szkoła Kierowcy','Poradnik dla kierowców ZKM: jak pobrać program i aktualne dane rozkładowe.',[
- SG('forestmoss',['E-Sterownik to narzędzie dla kierowców Zarządu Komunikacji Miejskiej.','Zaczynamy od pobrania programu. Prosto, bez pośpiechu.']),
- SG('waterfall1',['Potem pobierasz aktualne dane rozkładowe. Najświeższe czekają w wydaniu oznaczonym latest.','Bez danych sterownik jedzie według własnej wyobraźni.']),
- SG('lake',['Wybierz linię, wybierz kurs i jedź zgodnie z planem.','A jeśli plan się zmienia, odśwież dane.']),
- SG('stars',['Pamiętaj: dobry kierowca nie spóźnia się, tylko przybywa z opóźnieniem.'])]);
-const Z_HIS=SH('Historia Komunikacji Miejskiej','Jak jeździło się dawniej i dlaczego trasy zmieniały zdanie.',[
- SG('oldforest',['Każda linia ma swoją historię. Niektóre mają nawet kilka wersji, bo trasa zmieniała zdanie.','Dawne rozkłady żyją w tabeli, którą można przeglądać do woli.']),
- SG('golden',['Dawniej autobus jechał wolniej, ale za to z większym przekonaniem.','Przystanki wyrastały tam, gdzie ktoś kiedyś stanął i czekał wystarczająco długo.']),
- SG('gull',['Zarząd Komunikacji Miejskiej od początku miał jedną zasadę: kurs ma być, a pasażer ma wsiąść.','Reszta to szczegóły, o których opowiemy po przerwie.'])]);
-const Z_ATL=SH('Atlas Zembaczyna','Dokument o mapie miasta: z lotu ptaka, z bliska i z kostek.',[
- SG('drone',['Atlas Zembaczyna. Mapa miasta zajmuje sześć tysięcy na sześć tysięcy bloków.','Każdy z nich ma współrzędne, choć niektóre wolą o tym nie mówić.']),
- SG('alps',['Mapę można przybliżać i przesuwać, jak w prawdziwym serwisie z mapami.','Można włączyć etykiety, siatkę, linie metra i dodatkowe warstwy.']),
- SG('cliffwaves',['Tryb satelity pokazuje teren z lotu ptaka, a tryb mapy podaje same kolory.','Ocean z kostek też ma swój odcień.']),
- SG('forest2',['Zembaczyn powstał z kostek, cierpliwości i odrobiny matematyki.','Tak powstają miasta, których nie da się zgubić na mapie.'])]);
-const Z_SPAC=SH('Spacerownik: Stare Miasto','Spacer po zabytkach: Zamek Ruperta, Ratusz, Baszta, Bazylika i Pałac Przymierza.',[
- SG('banff',['Rozpoczynamy spacer pod Zamkiem Ruperta.','Stąd do Ratusza jest tylko trzydzieści dziewięć bloków, ale my idziemy powoli.']),
- SG('lake',['Przy Ratuszu rynek żyje: handel, plotki, bilety do metra.','Do Hali targowej stąd pięćdziesiąt siedem bloków. Warto wziąć koszyk.']),
- SG('oldforest',['Za Basztą stoi Studnia Pod Basztą. Wrzuć monetę i życz sobie, żeby autobus przyjechał.','Studnia jeszcze nie odpowiedziała, ale też nie zwróciła monety.']),
- SG('golden',['Na koniec Bazylika Archikatedralna świętego Jacka Odrowąża, monumentalna i milcząca.','A obok Pałac Przymierza, gdzie umowy podpisują się same, o ile nikt nie patrzy.'])]);
-const Z_KRAJ=SH('Zembaczyn Gospodarczy','Magazyn o zakładach miasta: Huta, Konstal, Fabryka Dywanów i ZembAI.',[
- SG('wind',['Huta Zembaczyn pracuje na trzy zmiany, a komin ma własne poczucie humoru.','Niedaleko Fabryka Dywanów, gdzie każdy wzór ma własny numer rozkładu.']),
- SG('drone',['Konstal i ZembAI: jedno robi, drugie myśli, że robi.','Oba zatrudniają ludzi, którzy lubią kawę i terminy.']),
- SG('cliffwaves',['Asfaltownia WZA leży daleko od centrum, więc asfalt dowozi się długo.','Dlatego zembaczyńskie drogi mają taką historię.'])]);
-const Z_PORT=SH('Porty i Przestworza','Reportaż o portach Bryza i Fermata, lotnisku w budowie i opuszczonym statku.',[
- SG('gull',['Port Bryza i Port Fermata dzielą prawie trzysta sześćdziesiąt bloków wody i niezgodę co do rozkładu rejsów.','Mewy są neutralne i jedzą frytki z obu portów.','Port Bryza przyjmuje statki, Port Fermata przyjmuje uwagi.']),
- SG('seabirds',['Lotnisko Bryza jest w budowie. Pas startowy już jest, brakuje samolotów i pozwoleń.','Do Portu Bryza stąd dwieście dwadzieścia dziewięć bloków, więc przesiadka będzie dość spacerowa.']),
- SG('mystic',['Daleko od centrum stoi opuszczony statek. Nikt nie wie, kto go tu zaparkował.','Legenda głosi, że kapitan wyszedł po naleśniki i nie wrócił.'])]);
-const Z_NAL=SH('Kuchnia Naleśnikowa','Program kulinarny o specjale Zembaczyna i łacińskim motcie miasta.',[
- SG('cozy',['Witamy w Kuchni Naleśnikowej, gdzie patelnia jest naszą sceną.']),
- SG('leaves',['Pierwszy naleśnik zawsze wychodzi źle. U nas wychodzi tak do ostatniego.','Sekret to cierpliwość i rozgrzana patelnia.']),
- SG('books',['Na starej księdze kucharskiej widnieje motto naszego miasta, po łacinie.','Plus quam domum laganorum perdere possumus. Po naszemu: nie tylko naleśniki potrafimy spartaczyć.']),
- SG('xmas',['A najlepsze naleśniki jemy w Karczmie Naleśnikarnia. Smacznego, Zembaczyn.'])]);
-const Z_NIGHT=SH('Metro po Północy','Nocne pasmo spokoju: ostatnie składy i pierwsze myśli.',[
- SG('stars',['Dobry wieczór, a właściwie dobranoc. Tu Metro po Północy.']),
- SG('aurora',['Ostatnie pociągi odjeżdżają, pierwsze jeszcze śpią.','W tym czasie rozkład jest tylko wspomnieniem.']),
- SG('fogmtn',['Nocne linie jeżdżą rzadziej, ale z większą klasą.']),
- SG('cozy',['Zostań z nami. Do rana jeszcze kawał rozkładu.'])]);
-const Z_PQ=SH('Plus Quam','Nocny program refleksyjny o tym, co nam nie wychodzi.',[
- SG('snowforest',['Plus quam domum laganorum perdere possumus. Nie tylko naleśniki potrafimy spartaczyć.','Zastanówmy się, co jeszcze nam nie wychodzi i dlaczego mimo to kochamy to miasto.']),
- SG('mystic',['Zembaczyn to miejsce, które łatwo zgubić i jeszcze łatwiej odnaleźć, jeśli ma się dobry rozkład.','Filozofia mówi: jedź, aż dojedziesz.']),
- SG('sunset',['Dobranoc, Zembaczyn.'])]);
-const Z_INFO1=SH('Zembaczyn Info','Wiadomości z miasta i z linii ZKM.',mkNews(0,ZNEWS,ZTAGS,'Zembaczyn Info. '),{overlay:'news'});
-const Z_INFO2=SH('Zembaczyn Info – wydanie wieczorne','Podsumowanie dnia w mieście.',mkNews(5,ZNEWS,ZTAGS,'Zembaczyn Info. '),{overlay:'news'});
-/* seriale */
-const Z_NL1=SH('Na Linii (odc. 1): Spóźniony autobus','Serial obyczajowy o kierowcach ZKM. Heniek ma dziś pod górkę, choć trasa jest płaska.',[
- SGD('dubai',[['Narrator','Zembaczyn, godzina szósta. Kierowca Heniek ma przed sobą kurs z Ratusza do Hali targowej i krótką przerwę.'],['Heniek','Jadziu, dlaczego rozkład pokazuje, że już tu byłem?'],['Jadzia','Bo był pan, Heniek. Kilka minut temu.']]),
- SGD('drone',[['Staszek','Heniek, silnik stuka. Ale tak rytmicznie, że prawie gra.'],['Heniek','To nie silnik. To E-Sterownik zapowiada przystanek.']]),
- SGD('sunset',[['Narrator','Koniec kursu. Autobus dojechał, choć pasażerowie twierdzą, że to on ich dowiózł.'],['Jadzia','Bilety kontroluję jutro. Dziś mam dobry humor.']])],{age:7});
-const Z_NL2=SH('Na Linii (odc. 2): Kontrola biletów','Jadzia wychodzi na trasę. Pasażerowie chowają bilety w nietypowych miejscach.',[
- SGD('byron',[['Jadzia','Dzień dobry, kontrola biletów. Proszę o bilet, a w razie czego o dobre wytłumaczenie.'],['Pasażer','Mam bilet! Tylko go nie widzę.']]),
- SGD('wind',[['Heniek','Jadziu, ten pan naprawdę ma bilet. Jest w kapeluszu.'],['Jadzia','No proszę. To pierwszy taki przypadek od czasu mapy.']]),
- SGD('golden',[['Narrator','Zembaczyn zasypia. Linia kursuje dalej, bo ktoś musi.'],['Staszek','Nie ma złego opóźnienia, które nie skończyłoby się pętlą.']])],{age:7});
-const Z_DL1=SH('Dom Naleśnika (odc. 1): Przepis na szczęście','Saga rodzinna o karczmie, w której naleśniki wychodzą różnie, a spory zawsze.',[
- SGD('cozy',[['Babcia','Kasiu, naleśnik to nie obiad. To tradycja i dobra patelnia.']]),
- SGD('leaves',[['Kasia','Babciu, my je sprzedajemy w Karczmie od dwudziestu lat, a patelnia dalej ta sama.'],['Babcia','Bo ona zna wszystkie tajemnice.']]),
- SGD('oldforest',[['Roman','Plus quam domum laganorum perdere possumus. Nie tylko naleśniki potrafimy spartaczyć.'],['Babcia','Roman, zjedz coś i przestań filozofować.']]),
- SGD('stars',[['Narrator','Tej nocy w Karczmie Naleśnikarnia nikt nie spał. Ciasto rosło, a spory też.']])],{age:7});
-const Z_DL2=SH('Dom Naleśnika (odc. 2): Gość z metra','Do karczmy wchodzi pan z mapą. Rodzina podejrzewa kontrolę, a to tylko głód.',[
- SGD('dewfield',[['Kasia','Do karczmy wszedł pan z mapą i zapytał, gdzie tu przystanek metra.'],['Roman','Przystanek jest za rogiem, tylko wejście jest od spodu.']]),
- SGD('riverleaves',[['Babcia','Metro, metro. W moich czasach jeździło się szybciej, bo nikt nie patrzył na zegarek.'],['Pan z mapą','Zostawiam napiwek. Siedem naleśników.']]),
- SGD('lake',[['Narrator','Naleśniki zniknęły z talerza szybciej niż skład z peronu.']])],{age:7});
-const Z_MZ1=SH('Metro Zero (odc. 1): Zaginiony skład','Serial kryminalny. Z rozkładu znika skład numer dwanaście.',[
- SGD('fogmtn',[['Narrator','Noc. Metro Zembaczyn. Z rozkładu zniknął jeden skład.'],['Dyspozytor','Komisarzu, skład dwanaście wyjechał z zajezdni i nigdy nie dojechał.']]),
- SGD('mystic',[['Komisarz','W tunelu panuje cisza. Zbyt cicho, jak na miasto z metrem.'],['Dyspozytor','Czujniki pokazują pasażera. Jednego. I mapę w ręku.'],['Komisarz','Mapę? Zaraz. To nasza mapa. Warstwa linii metra jest włączona.']]),
- SGD('aurora',[['Narrator','Zagadka rozwiązana? Nie. Skład wrócił, ale z dodatkową stacją pod Zamkiem Ruperta.']])],{age:12});
-const Z_MZ2=SH('Metro Zero (odc. 2): Stacja, której nie ma','Na mapie jest stacja, której nie ma na peronie. Komisarz wraca na tory.',[
- SGD('fog',[['Komisarz','Na mapie jest stacja, której nie ma na peronie.'],['Dyspozytor','A w rozkładzie jest odjazd, którego nie było nigdy.']]),
- SGD('stars',[['Narrator','Godzina trzecia. Miasto śpi, ale metro czuwa.']]),
- SGD('snowforest',[['Komisarz','Sprawdź etykiety i siatkę. Ktoś dopisał stację ręcznie, pod Piramidą.'],['Dyspozytor','To nie sabotaż. To czyjś żart. Autor podpisał się: mapa.'],['Narrator','Koniec odcinka. Ciąg dalszy nastąpi, o ile pozwoli rozkład.']])],{age:12});
 
-/* ───────── filmy animowane (2D i 3D) – scenariusze ───────── */
-Object.assign(CV,{Nikodem:[1.55,1.1],Filemon:[.8,1],Leon:[1.35,1.1],Hela:[1.1,.9],Rysio:[.45,.95],Kapitan:[.6,.9],Zdzisiek:[1.25,1.1],Burmistrz:[.85,.95],Profesor:[.7,.9],Ola:[1.55,1.1]});
-const estS=(x,w)=>x.length*.085/Math.max(.6,(CV[w]||[1,1])[1])+.35;
-const SCN=(style,bg,chars,lines,o={})=>{
-  let t=1;const say=lines.map(([w,x])=>{const at=t,cv=CV[w]||[1,1],tx=typeof x==='function'?'x'.repeat(170):x;t+=estS(tx,w)+.55;return{t:x,at,who:w==='Narrator'?undefined:w,p:cv[0],r:cv[1]}});
-  return{v:'sky',dur:Math.max(o.min||7,t+.8),say,head:o.head,tag:o.tag,anim:{style,bg,chars,...o}};
-};
-const FILM=(title,desc,scenes,x={})=>SH(title,desc,scenes,{film:1,...x});
-/* postacie 2D */
-const cNik=(x,o)=>({id:'Nikodem',k:'pancake',x,...o});
-const cBab=(x,o)=>({id:'Babcia',k:'human',x,f:1,look:{shirt:'#b5454b',pants:'#6b4c3b',hair:'#d8d8d8',hs:'bun',apron:1,gl:1},...o});
-const cFil=(x,o)=>({id:'Filemon',k:'cat',x,f:1,...o});
-const cLeo=(x,o)=>({id:'Leon',k:'fox',x,...o});
-const cHel=(x,o)=>({id:'Hela',k:'owl',x,f:1,...o});
-const cHen=(x,o)=>({id:'Heniek',k:'human',x,look:{shirt:'#2f6f4e',pants:'#2b2f3a',hair:'#3a2a1a',hs:'cap',mu:1},...o});
-const cRys=(x,o)=>({id:'Rysio',k:'robot',x,...o});
-const cKas=(x,o)=>({id:'Kasia',k:'human',x,f:1,look:{shirt:'#e66b9a',pants:'#3b4a7a',hair:'#7a4a1b',hs:'long'},...o});
-const FILM_NIK=FILM('Naleśnik Nikodem i Wielka Patelnia (animacja 2D)','Animowana komedia o naleśniku, który uciekł z patelni, żeby zobaczyć Zembaczyn: Halę targową, Ratusz i Zamek Ruperta.',[
- SCN('2d','kitchen',[cNik(.3),cBab(.72)],[
-  ['Narrator','Karczma Naleśnikarnia, Zembaczyn. Godzina dziesiąta rano. Na patelni leży naleśnik, który ma wielkie plany.'],
-  ['Babcia','Jeszcze minutka i będziesz idealnie złocisty, mój mały.'],
-  ['Nikodem','Babciu, ja nie chcę być zjedzony! Ja chcę zobaczyć Zembaczyn!'],
-  ['Babcia','Naleśniki nie chodzą na spacery. Naleśniki się je, z dżemem albo z serem.'],
-  ['Nikodem','To ja jestem naleśnik wyjątkowy. Do widzenia!'],
-  ['Narrator','I Nikodem wyskoczył przez okno, prosto na bruk.']],{title:'Naleśnik Nikodem',sub:'animacja 2D · TV Zembaczyn',loc:'Karczma Naleśnikarnia'}),
- SCN('2d','street',[cNik(.35,{move:[.2,.5]}),cFil(.78)],[
-  ['Narrator','Ulica przy Hali targowej. Tu warzywa są świeże, a plotki jeszcze świeższe.'],
-  ['Filemon','Mrau. Co my tu mamy? Ruchomy naleśnik. Zjem cię w trzy sekundy.'],
-  ['Nikodem','Zaraz, zaraz! Jestem przewodnikiem. Za darmo pokażę ci najlepsze miejsca w mieście.'],
-  ['Filemon','Przewodnik w postaci obiadu? Brzmi podejrzanie, ale zamieniam się w słuch.'],
-  ['Nikodem','Zacznijmy od Ratusza. Stąd to tylko pięćdziesiąt siedem bloków, czyli jeden mały spacer.']],{loc:'Hala targowa'}),
- SCN('2d','square',[cNik(.4),cFil(.68)],[
-  ['Narrator','Plac przed Ratuszem. W tle Zamek Ruperta, a nad głowami gołębie, które widziały już wszystko.'],
-  ['Nikodem','Ratusz to serce miasta. Od Zamku Ruperta dzieli go zaledwie trzydzieści dziewięć bloków.'],
-  ['Filemon','A co jest napisane na tej tablicy? Jakiś łaciński napis.'],
-  ['Nikodem','Plus quam domum laganorum perdere possumus. To motto Zembaczyna.'],
-  ['Filemon','Brzmi poważnie. Co znaczy?'],
-  ['Nikodem','Nie tylko naleśniki potrafimy spartaczyć. Czyli: błądzić jest rzeczą ludzką, a smażyć rzeczą trudną.'],
-  ['Filemon','Mądre. Ale dalej jestem głodny.']],{loc:'Ratusz i Zamek Ruperta'}),
- SCN('2d','kitchen',[cNik(.3),cBab(.7),cFil(.88)],[
-  ['Babcia','Nikodemie! Wszędzie cię szukałam. A co to za kot?'],
-  ['Filemon','Przyprowadziłem go z powrotem, proszę pani. Za nagrodę poproszę trzy naleśniki.'],
-  ['Nikodem','Babciu, widziałem Ratusz, Halę i Zamek. Wrócę do karczmy, ale pod jednym warunkiem.'],
-  ['Babcia','Jakim?'],
-  ['Nikodem','Napiszesz na tablicy, że naleśnik też ma prawo głosu.'],
-  ['Babcia','Dobrze. Ale i tak cię posypię cukrem, bo nie wytrzymam.'],
-  ['Narrator','I tak Nikodem został maskotką karczmy, a Filemon dostał obiad. Koniec.']],{fx:'confetti'})
-],{age:0});
-const FILM_LEO=FILM('Lis Leon i Zagubiony Autobus (animacja 2D)','Bajka edukacyjna: jak czytać rozkład jazdy i po co autobusowi cyfrowy pomocnik.',[
- SCN('2d','busstop',[cLeo(.3),cHel(.72)],[
-  ['Narrator','Przystanek przy Hali targowej. Lis Leon czeka na autobus od rana i powoli zmienia się w posąg.'],
-  ['Leon','Pani Sowo, minęła już godzina, a autobusu nie ma. Chyba się zepsuł.'],
-  ['Hela','A sprawdziłeś rozkład jazdy, Leonie? Wisi tuż obok ciebie.'],
-  ['Leon','To ta tablica z cyferkami? Myślałem, że to wyniki loterii.'],
-  ['Hela','Nie, to rozkład. W pierwszej kolumnie jest numer linii, a obok godziny odjazdów.']],{title:'Lis Leon i Zagubiony Autobus',sub:'animacja 2D · bajka edukacyjna',loc:'Przystanek przy Hali targowej'}),
- SCN('2d','busstop',[cLeo(.3),cHel(.72)],[
-  ['Hela','Godzina odjazdu to chwila, w której autobus rusza z przystanku, a nie chwila, w której o nim pomyślisz.'],
-  ['Leon','Czyli jeśli jest dwunasta pięć, to nie czekam na dwunastą trzydzieści?'],
-  ['Hela','Dokładnie. Od ósmego września obowiązują nowe rozkłady, więc stare kartki wyrzuć do kosza.'],
-  ['Leon','A jak znajdę swoją linię, jeśli nie znam numeru?'],
-  ['Hela','Możesz szukać według przystanku. Wpisujesz nazwę i widzisz wszystkie odjazdy.']]),
- SCN('2d','busstop',[cLeo(.3),cHen(.6),cHel(.8)],[
-  ['Narrator','Wtem zza rogu wyjechał autobus. Kierowca Heniek zahamował z gracją słonia na lodzie.'],
-  ['Heniek','Dzień dobry! Kto tu na linię do Hali targowej?'],
-  ['Leon','Ja! Przepraszam, myślałem, że pan nie istnieje.'],
-  ['Heniek','Istnieję, tylko mam małe opóźnienie. Ale za to z przekonaniem.'],
-  ['Hela','Pamiętaj, Leonie: spóźnienie to nie wymówka, to informacja.']],{bus:1}),
- SCN('2d','street',[cLeo(.3),cHen(.68,{f:1})],[
-  ['Leon','Panie Heniek, co to za program, który zapowiada przystanki?'],
-  ['Heniek','To E-Sterownik, mój cyfrowy pomocnik. Instaluję go i pobieram do niego aktualne dane rozkładowe.'],
-  ['Leon','A po co dane?'],
-  ['Heniek','Bo rozkład się zmienia. Jak dane są stare, autobus jedzie według wspomnień.'],
-  ['Narrator','I tak lis Leon nauczył się czytać rozkład, a sowa Hela po raz kolejny udowodniła, że mądrość zaczyna się od przeczytania tablicy. Koniec.']],{fx:'confetti',loc:'Linia do Hali targowej'})
-],{age:0});
-const FILM_RYS=FILM('Robot Rysio i Mapa Bloków (animacja 2D)','Lekcja matematyki na mapie Zembaczyna: współrzędne, twierdzenie Pitagorasa i prawdziwe odległości między miejscami.',[
- SCN('2d','board',[cRys(.07),cKas(.93)],[
-  ['Kasia','Rysiu, ile bloków jest od Zamku Ruperta do Ratusza?'],
-  ['Rysio','Obliczam. Potrzebuję współrzędnych obu punktów na mapie.'],
-  ['Rysio','Zamek Ruperta: iks minus dwieście trzydzieści trzy, igrek osiemdziesiąt. Ratusz: iks minus sto dziewięćdziesiąt cztery, igrek osiemdziesiąt trzy.'],
-  ['Rysio','Różnica w poziomie to trzydzieści dziewięć bloków, a w pionie tylko trzy.'],
-  ['Rysio','Z twierdzenia Pitagorasa odległość to pierwiastek z sumy kwadratów obu różnic. Wychodzi około trzydziestu dziewięciu bloków.'],
-  ['Kasia','To prawie linia prosta!']],{title:'Robot Rysio i Mapa Bloków',sub:'animacja 2D · matematyka na mapie',plot:{pts:[[-233,80,'Zamek Ruperta'],[-194,83,'Ratusz']],eq:['odległość = pierwiastek z (poziomo² + pionowo²)','poziomo 39, pionowo 3  →  około 39 bloków'],dt:14,step:10}}),
- SCN('2d','board',[cRys(.07),cKas(.93)],[
-  ['Kasia','A teraz trudniej: od Ratusza do Hali targowej.'],
-  ['Rysio','Ratusz ma współrzędne minus sto dziewięćdziesiąt cztery i osiemdziesiąt trzy, Hala targowa minus sto sześćdziesiąt trzy i sto trzydzieści jeden.'],
-  ['Rysio','Różnica w poziomie to trzydzieści jeden, w pionie czterdzieści osiem.'],
-  ['Rysio','Trzydzieści jeden do kwadratu to dziewięćset sześćdziesiąt jeden. Czterdzieści osiem do kwadratu to dwa tysiące trzysta cztery.'],
-  ['Rysio','Razem trzy tysiące dwieście sześćdziesiąt pięć, a pierwiastek z tego to około pięćdziesiąt siedem.'],
-  ['Kasia','Pięćdziesiąt siedem bloków! Zgadza się z mapą.']],{plot:{pts:[[-194,83,'Ratusz'],[-163,131,'Hala targowa']],eq:['31² + 48² = 961 + 2304 = 3265','pierwiastek z 3265 ≈ 57 bloków'],dt:18,step:10}}),
- SCN('2d','board',[cRys(.07),cKas(.93)],[
-  ['Kasia','Zróbmy rekord: od Portu Bryza do Portu Fermata.'],
-  ['Rysio','Port Bryza to piętnaście i siedemdziesiąt jeden, Port Fermata trzysta pięćdziesiąt dziewięć i sto siedemdziesiąt cztery.'],
-  ['Rysio','Różnica w poziomie to trzysta czterdzieści cztery, w pionie sto trzy. Wynik: prawie trzysta sześćdziesiąt bloków wody.'],
-  ['Kasia','Statek będzie potrzebował kawy.'],
-  ['Rysio','Wniosek: najkrótsza droga między dwoma punktami to prosta, chyba że po drodze jest Hala targowa i pokusy.'],
-  ['Narrator','Koniec lekcji. Rysio dostał piątkę, a Kasia zaległe naleśniki.']],{plot:{pts:[[15,71,'Port Bryza'],[359,174,'Port Fermata']],eq:['344² + 103² = 118336 + 10609 = 128945','pierwiastek z 128945 ≈ 359 bloków'],dt:15,step:50},fx:'confetti'})
-],{age:0});
-const K3=(id,x,z,yaw,look,o)=>({id,k:'block',x,z,yaw,look,...o});
-const LK={kom:{skin:'#e8b98f',shirt:'#4b5563',pants:'#1f2937',hair:'#2b1b0e',hat:'cop'},dys:{skin:'#d9a37a',shirt:'#c2410c',pants:'#1e293b',hair:'#111111'},map:{skin:'#f0c8a0',shirt:'#15803d',pants:'#713f12',hair:'#a16207'},kap:{skin:'#e8b98f',shirt:'#1e3a8a',pants:'#e2e8f0',hair:'#6b7280',hat:'cap'},zdz:{skin:'#c68642',shirt:'#f8fafc',pants:'#1e40af',hair:'#1c1917'},bur:{skin:'#f0c8a0',shirt:'#111827',pants:'#111827',hair:'#6b7280',hat:'top'},prof:{skin:'#f0c8a0',shirt:'#6d28d9',pants:'#374151',hair:'#d1d5db',gl:1,beard:1},ola:{skin:'#e8b98f',shirt:'#db2777',pants:'#1d4ed8',hair:'#7c2d12',pig:1,s:.85}};
-const FILM_MZ=FILM('Metro Zero 3D: Blokowa Zagadka (animacja 3D)','Kryminał w świecie z kostek: komisarz i dyspozytor szukają składu, który zniknął z rozkładu.',[
- SCN('3d','townNight',[K3('Komisarz',-1.4,0,1.1,LK.kom),K3('Dyspozytor',1.4,0,-1.1,LK.dys)],[
-  ['Narrator','Noc w Zembaczynie. Pod Piramidą ktoś zostawił otwarte wejście do metra.'],
-  ['Komisarz','Dyspozytorze, to ten skład, który zniknął z rozkładu?'],
-  ['Dyspozytor','Skład dwanaście. Wyjechał o północy i ślad po nim zaginął. Czujniki pokazują tylko pasażera z mapą.'],
-  ['Komisarz','Mapa? W mieście z sześciotysięczną mapą każdy ma mapę. Idziemy.']],{title:'Metro Zero 3D',sub:'Blokowa Zagadka · animacja 3D',loc:'Pod Piramidą',cam:{c:[0,1.4,0],d:[8,6.5],yaw:[-.35,.3]}}),
- SCN('3d','metro',[K3('Komisarz',-1.3,2,3.14,LK.kom,{move:[[-1.3,2],[-1.3,-3]]}),K3('Dyspozytor',-.2,3.4,3.14,LK.dys,{move:[[-.2,3.4],[-.2,-1.6]]})],[
-  ['Komisarz','Tunel jest dziwnie cichy. Nawet szczury zrobiły sobie wolne.'],
-  ['Dyspozytor','Według rozkładu za chwilę powinien przejechać skład, którego nie ma.'],
-  ['Komisarz','Czyli jedziemy według rozkładu, którego nie ma. Typowe.'],
-  ['Narrator','W oddali błysnęło światło. Skład dwanaście stał na stacji, której nie ma na peronie.']],{train:-14,cam:{c:[-.6,1.5,0],d:[7,6],yaw:[.5,.2]}}),
- SCN('3d','metro',[K3('Komisarz',-1.4,.5,.8,LK.kom),K3('Dyspozytor',1.0,.8,-.9,LK.dys),K3('Pan z mapą',-.2,-1.4,0,LK.map)],[
-  ['Pan z mapą','Dobry wieczór. Zgubiłem się, bo na mapie ktoś dopisał stację ręcznie.'],
-  ['Komisarz','Kto dopisał? Pisak, ołówek czy długopis?'],
-  ['Pan z mapą','Pisak. Nazwa stacji to Naleśnikowa Podziemna.'],
-  ['Dyspozytor','Naleśnikowa? Nigdy nie słyszałem. Ale nazwa brzmi przytulnie.'],
-  ['Komisarz','Skoro stacja jest nowa, zróbmy jej oficjalne otwarcie. Z naleśnikami.']],{train:-14,cam:{c:[-.2,1.5,0],d:[6,5],yaw:[-.3,.25]}}),
- SCN('3d','townNight',[K3('Komisarz',-1.4,0,1.0,LK.kom),K3('Dyspozytor',1.4,0,-1.0,LK.dys)],[
-  ['Narrator','Rano ZKM ogłosiło, że linia ma nowy przystanek, a zagadka zniknięcia składu została rozwiązana: skład po prostu pojechał na kolację.'],
-  ['Komisarz','Sprawa zamknięta. Plus quam domum laganorum perdere possumus.'],
-  ['Dyspozytor','Czyli nie tylko naleśniki potrafimy spartaczyć. Idziemy do karczmy.'],
-  ['Narrator','Koniec odcinka. Ciąg dalszy nastąpi, o ile pozwoli rozkład.']],{cam:{c:[0,1.4,0],d:[6.5,9],yaw:[.3,-.4]}})
-],{age:12});
-const FILM_BRY=FILM('Wielki Dzień w Porcie Bryza (animacja 3D)','Komedia portowa w świecie z kostek: statek z Fermaty, lotnisko w budowie i legenda o kapitanie, który wyszedł po naleśniki.',[
- SCN('3d','port',[K3('Burmistrz',-2.6,.8,1.2,LK.bur),K3('Kapitan',-1.0,-.4,-.7,LK.kap),K3('Zdzisiek',-3.8,-1.2,.6,LK.zdz)],[
-  ['Narrator','Port Bryza, poranek. Dziś wielki dzień: do portu ma zawinąć statek z Portu Fermata.'],
-  ['Burmistrz','Panie kapitanie, od Fermaty dzieli nas prawie trzysta sześćdziesiąt bloków wody. Jak długo to potrwa?'],
-  ['Kapitan','Przy dobrej pogodzie jeden dzień, a przy złej jeden dzień i jedna kłótnia.'],
-  ['Zdzisiek','Proszę pana, a co z lotniskiem? Pas już jest, a samolotów dalej nie widać.'],
-  ['Burmistrz','Lotnisko Bryza jest w budowie. Jak skończymy, będzie można wyjechać na wakacje bez wychodzenia z miasta.']],{title:'Wielki Dzień w Porcie Bryza',sub:'animacja 3D · komedia portowa',loc:'Port Bryza',cam:{c:[-1.5,1.4,0],d:[9,7.5],yaw:[.7,.4]}}),
- SCN('3d','port',[K3('Kapitan',-1.2,.2,-1.3,LK.kap),K3('Zdzisiek',-3.2,.4,1.3,LK.zdz),K3('Burmistrz',-2.2,-1.8,.2,LK.bur)],[
-  ['Kapitan','Zdziśku, stań przy cumie i trzymaj linę. Linę, nie moją czapkę.'],
-  ['Zdzisiek','Panie kapitanie, ale czapka też się przydaje.'],
-  ['Narrator','W oddali na horyzoncie pojawił się statek.'],
-  ['Kapitan','To nie ten. To stary opuszczony statek, który ludzie nazywają widmem.'],
-  ['Burmistrz','Opowiadają, że kapitan wyszedł po naleśniki i nie wrócił.'],
-  ['Zdzisiek','Na naleśniki w Karczmie Naleśnikarnia warto czekać, ale nie aż tyle lat.']],{cam:{c:[-2,1.4,0],d:[8,7],yaw:[.9,.5]}}),
- SCN('3d','port',[K3('Burmistrz',-2.4,1,1.1,LK.bur),K3('Kapitan',-1.2,-.6,-.9,LK.kap),K3('Zdzisiek',-3.6,-1,.5,LK.zdz)],[
-  ['Narrator','Wreszcie statek z Fermaty zacumował. Burmistrz przeciął wstęgę, a mewy zaprotestowały.'],
-  ['Kapitan','Witamy w Porcie Bryza! Rozkład rejsów jest dostępny w ZKM, o ile ktoś go znajdzie.'],
-  ['Burmistrz','Rozkłady obowiązują od ósmego września. Szukajcie według linii albo według przystanku.'],
-  ['Zdzisiek','A lina do cumowania jest dwa razy dłuższa niż rozkład.'],
-  ['Narrator','Koniec. A statek-widmo? Podobno dalej czeka na naleśniki.']],{cam:{c:[-2,1.6,0],d:[10,7],yaw:[.5,.9]}})
-],{age:0});
-const FILM_KOS=FILM('Profesor Kostka: Jak Znaleźć Linię (animacja 3D)','Edukacyjna animacja 3D: jak szukać rozkładu w ZKM, do czego służy E-Sterownik i jak daleko są od siebie miejsca w Zembaczynie.',[
- SCN('3d','town',[K3('Profesor',-1.5,0,1.1,LK.prof),K3('Ola',1.2,.6,-1.1,LK.ola)],[
-  ['Narrator','Zembaczyn, plac przy Ratuszu. Profesor Kostka prowadzi lekcję w plenerze.'],
-  ['Ola','Panie profesorze, jak sprawdzić, o której mam autobus?'],
-  ['Profesor','Wejdź na stronę ZKM Zembaczyn i znajdź rozkłady jazdy. Od ósmego września obowiązuje nowy układ.'],
-  ['Ola','A jak wybrać właściwą linię?'],
-  ['Profesor','Można szukać według linii albo według przystanku. Jeśli znasz przystanek, wybierz go i zobaczysz wszystkie odjazdy.']],{title:'Profesor Kostka',sub:'Jak Znaleźć Linię · animacja 3D',loc:'Plac przy Ratuszu',cam:{c:[0,1.4,0],d:[7,6],yaw:[-.3,.3]}}),
- SCN('3d','town',[K3('Profesor',-1.5,0,1.1,LK.prof),K3('Ola',1.2,.6,-1.1,LK.ola)],[
-  ['Ola','A kto prowadzi autobusy i skąd wie, co robić?'],
-  ['Profesor','Kierowcy mają program E-Sterownik. Pobierają go razem z aktualnymi danymi rozkładowymi.'],
-  ['Ola','Czyli dane trzeba odświeżać?'],
-  ['Profesor','Dokładnie. Stare dane to jak stara mapa: ciekawa, ale prowadzi do dawnych czasów.'],
-  ['Ola','A jest gdzieś historia linii?'],
-  ['Profesor','Tak. Historia komunikacji miejskiej zawiera tabelę dawnych tras. Niektóre linie zmieniały zdanie częściej niż pogoda.']],{cam:{c:[0,1.5,0],d:[6,6.5],yaw:[.35,-.3]}}),
- SCN('3d','town',[K3('Profesor',-1.5,0,1.0,LK.prof,{move:[[-1.5,0],[-1.5,-2.5]]}),K3('Ola',1.2,.6,-1.0,LK.ola,{move:[[1.2,.6],[1.2,-1.9]]})],[
-  ['Profesor','Miasto jest wielkie: mapa ma sześć tysięcy bloków na sześć tysięcy. Od Zamku Ruperta do Ratusza to trzydzieści dziewięć bloków, a od Ratusza do Hali targowej pięćdziesiąt siedem.'],
-  ['Ola','To znaczy, że wszystko jest blisko?'],
-  ['Profesor','Blisko, jeśli nie liczyć sklepu DiX, który leży tak daleko od centrum, że ma własną pogodę.'],
-  ['Ola','A hotel Mojeqnto Residence? Podobno jest przy plaży.'],
-  ['Profesor','Tak, około osiemdziesięciu bloków od Plaży Zagaje. Zamelduj się i zapomnij o rozkładzie.'],
-  ['Narrator','Lekcja się skończyła, a autobus przyjechał z dziesięciominutowym opóźnieniem. Ale z przekonaniem.']],{cam:{c:[0,1.4,-1],d:[8,6],yaw:[0,.35]}})
-],{age:0});
 
-/* ───────── nowe programy z klipów Pixabay ───────── */
-const G_EGIPT=SH('Szlakiem Faraonów','Nil, pustynia i hieroglify w filmowej podróży.',[
- SG('egypt',['Nil płynie z południa na północ i od tysięcy lat daje Egiptowi życie.','Łódź w świetle księżyca to obraz, który niewiele się zmienił od czasów faraonów.']),
- SG('hiero',['Hieroglify to pismo obrazkowe: ptaki, oczy i fale, które dla Egipcjan znaczyły słowa.'],9),
- SG('dunes',['Wydmy przesuwają się powoli, a piasek zapamiętuje tylko ostatnie ślady.','Pustynia ma ciszę, jakiej nie da się kupić w żadnym sklepie.'])]);
-const G_ZWIERZ=SH('Mali Mieszkańcy Świata','Zwierzęta w krótkich portretach: kot, pies, lis arktyczny, owca i krowa morska.',[
- SG('cat1',['Kot pręgowany: najlepszy drapieżnik w domu, o ile nie liczyć lodówki.'],8),
- SG('puppy',['Szczeniak uczy się świata nosem. Nos się nie myli, tylko czasem prowadzi do kapci.'],8),
- SG('arcticfox',['Lis arktyczny zmienia futro razem z porami roku: latem brązowe, zimą białe.'],8),
- SG('sheep',['Owca pasie się na łące i udaje, że nie słyszy owczarka.'],8),
- SG('manatee',['Krowa morska to roślinożerca, który większość dnia spędza na jedzeniu roślin. Marzenie każdego lenia.'],10)]);
-const G_WIEW=SH('Wiewiórcze Życie','Trzy odcinki o wiewiórkach: zapasy, ogon i kobel.',[
- SG('sq1',['Wiewiórka pospolita to mistrzyni logistyki: zbiera orzechy i ukrywa je w setkach miejsc.','Część zapasów zapomina, a z zapomnianych orzechów wyrastają nowe drzewa.']),
- SG('sq2',['Ogon służy jej za ster, parasol i kołdrę, wszystko w jednym.','Przy skoku z gałęzi pomaga utrzymać równowagę.']),
- SG('sq3',['Wiewiórki zasypiają w gniazdach zwanych koblami, zbudowanych z gałązek i mchu.','Jeśli zobaczysz kobel wysoko na drzewie, ktoś tam właśnie ma urlop.'])]);
-const G_ADR=SH('Adrenalina','Kolejka górska, rafting, wspinaczka i lodowiec.',[
- SG('coaster',['Widok z pierwszej osoby na kolejce górskiej: żołądek zostaje na pierwszej pętli.','Fizyka mówi, że to tylko zamiana energii potencjalnej w kinetyczną, ale krzyk mówi coś innego.']),
- SG('rafting',['Rafting to spływ pontonem po górskiej rzece. Sternik wydaje komendy, a załoga robi wszystko odwrotnie.']),
- SG('climber',['Alpinista wspina się metr po metrze, a każdy metr to osobna decyzja.'],9),
- SG('glacier',['Lodowiec to rzeka lodu, która płynie tak wolno, że nikt nie zdąży tego zauważyć.'])]);
-const G_TECH=SH('Od Miedzi do Gwiazd','Płytka drukowana, robot i mgławica: technika w trzech krokach.',[
- SG('pcb',['Płytka drukowana to mapa miedzianych dróg, którymi biegnie prąd, tak jak autobusy po mieście.']),
- SG('robot',['Robot w stylu steampunk udaje człowieka, choć napędza go głównie wyobraźnia.'],9),
- SG('nebula',['Mgławica emisyjna to chmura gazu, najczęściej wodoru, którą rozświetlają pobliskie gwiazdy.','Z takich mgławic rodzą się nowe gwiazdy, a z nich, po miliardach lat, nowe światy.'])]);
-const G_SWIETA=SH('Święta w Domu','Spokojny program przed Wigilią: choinka, kominek i góry pod śniegiem.',[
- SG('xmasroom',['Salon przed Wigilią: choinka, kominek i herbata, która stygnie, bo ktoś zasnął.','W świątecznym salonie czas płynie dwa razy wolniej, a ciasto znika dwa razy szybciej.','Piernik, pierogi i barszcz: święta mają swoją kuchnię i swoje spory o to, czego w niej brakuje.']),
- SG('lantern',['Przesilenie zimowe jest tuż, tuż. Od jutra dni zaczynają się wydłużać, choć herbata dalej stygnie tak samo.'],10),
- SG('steamxmas',['Ozdoby w stylu steampunk: trybiki, mosiądz i anielski spokój.'],9),
- SG('cabin',['Domek w górach, śnieg za oknem i trzask drewna w piecu.','Nic nie dzieje się szybko, i o to właśnie chodzi.'])]);
-const G_SPA=SH('Pięć Minut Spokoju','Masaż, róża, hortensja i szklane serce: pięć minut dla siebie.',[
- SG('spa',['Masaż i cisza: pięć minut, które naprawdę potrafią zmienić dzień.'],9),
- SG('rose',['Biała róża: symbol prostoty i cierpliwości. Płatki otwierają się wolniej, niż ktoś chce.'],9),
- SG('hydrangea',['Hortensja zmienia kolor w zależności od kwasowości gleby. Roślina, która ma nastrój.'],9),
- SG('glassheart',['Szklane serce w świetle lampek: kruche, ale dziwnie trwałe.'],9)]);
-const G_KUCH=SH('Smaki Świąt','Magazyn kulinarny: indyk, sałatka, chleb i herbata.',[
- SG('turkey',['Pieczony indyk to klasyk, choć w polskich domach pierwsze miejsce i tak zajmuje karp.'],9),
- SG('salad',['Sałatka na święta: lekka przeciwwaga dla trzech rodzajów ciasta.'],9),
- SG('wheat',['Kłosy pszenicy to początek chleba, a chleb to początek prawie każdego obiadu.'],9),
- SG('cozy',['Gdy nic nie pomaga, pomaga herbata.'])]);
-const G_DOBR=SH('Dobranocka Świąteczna','Bajka na dobranoc: latarnia, miś polarny i świecące gwiazdy.',[
- SG('lantern',['Dobranoc, kochani. Latarnia świeci, żeby święty Mikołaj znalazł Wasz dom.'],10),
- SG('polarbear',['Miś polarny śpi pod gwiazdami. Jemu też śni się coś ciepłego.'],9),
- SG('xmasroom2',['W domu cicho. Tylko choinka mruga do zegara.'],9),
- SG('steamxmas',['Dobranoc. Do jutra, i do Wigilii.'],8)],{age:7});
-/* audycje z domeny publicznej (Internet Archive) – lektor stacji komentuje */
-const SGf=(v,pairs)=>{const d=CLIPS[v].d;return{v,dur:d,say:pairs.map(([f,t])=>({t,at:Math.max(1.5,f*d)}))}};
-const R_MOON=SH('Seans Niemy: Podróż na Księżyc (1902)','Film Georges’a Méliès, pierwsze kino science fiction, w domenie publicznej. Wersja z Internet Archive (przesłał mrscobie, CC BY 3.0). Komentuje lektor stacji.',[SGf('pdmoon',[
- [0,'Rok tysiąc dziewięćset drugi. Georges Méliès, iluzjonista z Paryża, kręci film o podróży na Księżyc: pierwszy w historii film science fiction.'],
- [.04,'Film jest niemy, ale nie bezgłośny: w tej wersji gra muzyka, a lektor tłumaczy to, czego nie widać.'],
- [.08,'Profesor Barbenfouillis zwołuje Akademię Astronomii. Pomysł jest prosty: polecieć na Księżyc, wystrzeliwszy kapsułę z gigantycznej armaty.'],
- [.15,'Naukowcy kłócą się, ktoś rzuca papierami. Tak wyglądały zebrania już w tysiąc dziewięćset drugim.'],
- [.22,'W hali powstaje kapsuła, a armatę ładują dziewczęta z chóru. Kamera nie udaje, że to nie teatr.'],
- [.30,'Start! Armata strzela, a kapsuła leci prosto w oko Człowieka z Księżyca. To jeden z najsłynniejszych kadrów w historii kina.'],
- [.38,'Na Księżycu podróżnicy rozkładają parasole, a nad nimi wschodzi Ziemia. Śpią, a niebo zaczyna padać śniegiem.'],
- [.45,'Gwiazdy mają ludzkie twarze, a na rogalu księżyca siedzi bogini Febe. Taki wtedy był kosmos.'],
- [.52,'Pod ziemią rosną ogromne grzyby, a z ziemi wyskakują Selenici. Wystarczy uderzenie parasolem i znikają w obłoku dymu.'],
- [.60,'Naukowcy trafiają przed oblicze Króla Selenitów. Profesor rzuca się na niego i król rozpada się w dym.'],
- [.68,'Ucieczka! Cała banda biegnie do kapsuły, a jeden z Selenitów kurczowo trzyma się liny.'],
- [.76,'Kapsuła spada z krawędzi Księżyca prosto na Ziemię i wpada do oceanu, gdzie pływa jak korek.'],
- [.84,'Statek holuje kapsułę do portu. Podróżnicy wracają do domu, jakby wrócili z wakacji.'],
- [.91,'Finał: parada i pomnik na cześć wyprawy. Rodzi się tradycja, w której każdy podbój kosmosu kończy się uroczystością.'],
- [.96,'Ciekawostka: oryginał trwał około czternastu minut, a kopie kolorowano ręcznie, klatka po klatce. Koniec seansu.']])],{age:7});
-const R_DUCK=SH('Z archiwum: Duck and Cover (1951)','Amerykański film instruktażowy dla dzieci z czasów zimnej wojny, w domenie publicznej (Prelinger Archives). Oryginalny dźwięk po angielsku, lektor stacji dodaje kontekst.',[SGf('pdduck',[
- [0,'Rok tysiąc dziewięćset pięćdziesiąty pierwszy. Film instruktażowy dla dzieci o tym, jak zachować się w razie ataku atomowego. Gwiazdą jest żółw Bert.'],
- [.1,'Oryginalna ścieżka dźwiękowa jest po angielsku. Lektor stacji tylko podpowiada, o co chodzi.'],
- [.35,'Hasło brzmi: schowaj się i zakryj. Dzieci miały ćwiczyć to w szkole, tak jak dziś ćwiczy się alarm przeciwpożarowy.'],
- [.62,'Dziś film ogląda się jako dokument epoki: pokazuje, jakimi środkami próbowano oswoić strach w czasach zimnej wojny.'],
- [.9,'W dwa tysiące czwartym roku film trafił do National Film Registry, amerykańskiego rejestru ważnych filmów.']])],{age:7});
-const R_CHEV=SH('Z archiwum: Reklamy kinowe z 1955 roku','Zbiór krótkich reklam kinowych z roku 1955, w domenie publicznej (Prelinger Archives). Komentuje lektor stacji.',[SGf('pdchev',[
- [0,'Retro TV prezentuje reklamy kinowe z tysiąc dziewięćset pięćdziesiątego piątego roku. Reklamy też mają swoją historię.'],
- [.2,'Zwróć uwagę na kolory i hasła: dawniej sprzedawano uśmiech, a samochód był dodatkiem.'],
- [.5,'Reklamy puszczano w kinach przed seansem, dlatego są krótkie, głośne i bardzo pewne siebie.'],
- [.8,'Gdyby dziś pojawiła się taka reklama, w komentarzach wybuchłaby wojna o felgi.'],
- [.95,'To był blok reklam z archiwum. Wracamy do teraźniejszości.']])],{age:0});
-/* ───────── Radni spod Biedry ───────── */
-Object.assign(CV,{Nafaso:[.7,1],Szlug:[.55,.92],Teleki:[1.2,1.12],Korek:[.9,1.05],Szczotka:[1.35,1.05],'Sardyński':[.8,.95],Ewko:[1.05,1.12],Chrupka:[1.55,1.05],'Ksiądz Gniewomir':[.65,.85]});
-const FILM_RADNI=FILM('Radni spod Biedry (odc. 1): Nos, parówka i apteczny milion','Komedia obyczajowa z Żyrmun: radni z ławki pod Biedronką debatują o fontannie z majonezu.',[
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.4, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "parowka"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.65, "s": 1, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}],[["Narrator", "Godzina 10:43. Ławka przy wejściu do Biedronki."], ["Narrator", "Jan Nafaso siedzi na ławce. W ręku trzyma otwarte opakowanie parówek, które najwyraźniej przeleżały kilka dni w samochodzie. Obok niego stoi Wojciech Szlug, który właśnie kończy czwartego papierosa."], ["Nafaso", "Wiesz, Wojtek, ja ci powiem jedną rzecz. Człowiek jest jak kiszony ogórek. Jak go za długo trzymać w słoiku, to zaczyna myśleć."], ["Szlug", "Co ty pierdolisz?"], ["Nafaso", "No właśnie. Ty nie myślisz, bo palisz. Mózg ci się uwędził."], ["Szlug", "Ja przynajmniej nie jem tego, co ty."], ["Narrator", "Nafaso wyciąga parówkę, ogląda ją z każdej strony, po czym wkłada do ust."], ["Nafaso", "To jest z promocji. Smakuje jak Mortadela z 1987 roku."], ["Szlug", "Skąd ty wiesz, jak smakowała Mortadela z 1987 roku?"], ["Nafaso", "Bo jadłem."], ["Szlug", "Miałeś wtedy dwadzieścia lat?"], ["Nafaso", "Nie, ale byłem obecny duchem."]],{"title": "RADNI SPOD BIEDRY", "sub": "Odcinek 1: „Nos, parówka i apteczny milion”", "loc": "Żyrmuny · Biedronka, ul. Suwalska przy Malborskiej"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.4, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "parowka"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.65, "s": 1, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}],[["Narrator", "Szlug wkłada papierosa do nosa i próbuje go zapalić."], ["Nafaso", "WOJTEK! ZNOWU NOSOWO?!"], ["Szlug", "A co? Gardło mam zajęte."]],{}),
- SCN('2d','biedra',[{"id": "auto", "k": "car", "x": 0.82, "move": [1.3, 0.82]}, {"id": "Nafaso", "k": "human", "x": 0.2, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "parowka"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.36, "s": 1, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.6, "s": 1, "f": 1, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki", "move": [0.82, 0.6]}],[["Narrator", "Pod Biedronkę podjeżdża elegancki samochód. Wysiada z niego Krzysztof Teleki, syn Tomasza Telekiego, właściciela Apteki Szybko Tomasz Teleki. Ma markową kurtkę, drogi telefon i minę człowieka, który uważa, że świat jest jego własnością."], ["Teleki", "O, znowu wy tutaj?"], ["Nafaso", "O, książę Apteczny! Jak tam tatuś? Dalej sprzedaje tabletki na sraczkę?"], ["Teleki", "Mój ojciec prowadzi poważny biznes, a nie jakieś żarcie śmieci spod sklepu."], ["Szlug", "A ty co, tabletkę na głupotę bierzesz?"], ["Teleki", "Nie muszę. Mam genetycznie lepszy mózg."], ["Nafaso", "To czemu cię tak ojciec pilnuje, żebyś samodzielnie nie kupował chleba?"], ["Narrator", "Teleki przewraca oczami."], ["Teleki", "Ja wam mówię, że jakbym chciał, to bym tę całą Biedronkę kupił."], ["Nafaso", "To kup. I zrób z niej muzeum. Będziemy eksponatami."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "parowka"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Do ławki dołączają Bartosz Korek, Danuta Szczotka, Piotr Sardyński, Rafał Ewko i Grażyna Chrupka."], ["Korek", "Panowie, mam ważną sprawę. Trzeba coś zrobić z tym parkingiem."], ["Szczotka", "Ja od dawna mówię, że tu jest bałagan. Ktoś powinien wreszcie posprzątać."], ["Sardyński", "A ja proponuję postawić tutaj rondo."], ["Ewko", "Jakie rondo? Tu nawet nie ma miejsca na wózek sklepowy."], ["Chrupka", "A ja bym chciała, żeby zrobili tu jakąś gastronomię. Człowiek by sobie coś zjadł."], ["Nafaso", "JA MAM POMYSŁ!"], ["Narrator", "Wszyscy odwracają głowy."], ["Nafaso", "Zrobimy fontannę z majonezu."], ["Korek", "Co?"], ["Nafaso", "Fontannę. Majonezową. W środku będzie pływała kiełbasa. Każdy będzie mógł sobie nabrać do reklamówki."], ["Chrupka", "A będzie czosnkowy?"], ["Nafaso", "Oczywiście. Z czosnkiem to nawet woda lepiej smakuje."], ["Szczotka", "Ja się nie zgadzam. To niehigieniczne."], ["Szlug", "A ja proponuję zrobić palarnię podziemną."], ["Ewko", "Ty już masz palarnię. To się nazywa twoje płuca."], ["Szlug", "Zamknij się, Ewko."]],{"loc": "Obrady na ławce"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.1, "s": 0.9, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.25, "s": 0.9, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Korek", "k": "human", "x": 0.4, "s": 0.9, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Chrupka", "k": "human", "x": 0.55, "s": 0.9, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.78, "s": 0.95, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1, "prop": "book"}, "tag": "Ksiądz Gniewomir", "move": [1.1, 0.78]}],[["Narrator", "Od strony ulicy Malborskiej nadchodzi ksiądz Gniewomir Boguciewicz. Ubrany schludnie, z brewiarzem pod pachą. Widząc zgromadzenie, podchodzi do ławki."], ["Ksiądz Gniewomir", "Szczęść Boże. Co państwo tutaj debatują?"], ["Korek", "Sprawy samorządowe, księże."], ["Ksiądz Gniewomir", "A konkretnie?"], ["Nafaso", "Fontanna majonezowa."], ["Narrator", "Zapada cisza."], ["Ksiądz Gniewomir", "Słucham?"], ["Chrupka", "I rondo, proszę księdza."], ["Ksiądz Gniewomir", "Rozumiem. A może zamiast tego zajęlibyście się państwo czymś pożytecznym?"], ["Szlug", "Ksiądz to nie rozumie życia."], ["Ksiądz Gniewomir", "Wojciechu, widzę, że znowu palisz."], ["Szlug", "Ale nosem."], ["Ksiądz Gniewomir", "To wcale nie poprawia sytuacji."], ["Nafaso", "Księże, a czy grzechem jest zjeść parówkę, która była trzy dni w kieszeni?"], ["Ksiądz Gniewomir", "Janie, to już nie jest kwestia teologii, tylko rozsądku."]],{"loc": "Od strony ulicy Malborskiej"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Nagle Nafaso zaczyna grzebać w reklamówce."], ["Nafaso", "O KURWA!"], ["Korek", "Co się stało?!"], ["Nafaso", "ZNIKNĘŁA MI KANAPKA!"], ["Szlug", "Jaka kanapka?"], ["Nafaso", "Z SEREM, ŚLEDZIEM I DŻEMEM TRUSKAWKOWYM!"], ["Chrupka", "Fuj!"], ["Nafaso", "To był mój obiad!"], ["Teleki", "Może ktoś ją wyrzucił, bo wyglądała jak odpad biologiczny."], ["Nafaso", "TY SIĘ NIE ODZYWAJ, BANANIE! TY NAWET NIE WIESZ, JAK SMAKUJE CHLEB Z POPRZEDNIEGO DNIA!"], ["Narrator", "Teleki zaczyna nagrywać wszystko telefonem."], ["Teleki", "Tato, nie uwierzysz, co tu się dzieje."], ["Nafaso", "NAGRYWAJ, NAGRYWAJ! BĘDZIESZ MIAŁ MATERIAŁ DO REKLAMY APTEKI!"], ["Narrator", "Szlug w tym czasie próbuje odpalić papierosa nosem. Papieros wypada mu na ziemię."], ["Szlug", "No ja pierdolę!"], ["Ewko", "Wojtek, ty już nawet nosa nie umiesz obsłużyć."]],{"loc": "Wielki skandal"}),
- SCN('2d','biedra',[{"id": "Teleki", "k": "human", "x": 0.07, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Szczotka", "k": "human", "x": 0.1757142857142857, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Korek", "k": "human", "x": 0.2814285714285715, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Nafaso", "k": "human", "x": 0.3871428571428571, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "parowka"}, "tag": "Nafaso"}, {"id": "Chrupka", "k": "human", "x": 0.4928571428571429, "s": 0.8, "f": 0, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "Szlug", "k": "human", "x": 0.5985714285714285, "s": 0.8, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "Ewko", "k": "human", "x": 0.7042857142857142, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Sardyński", "k": "human", "x": 0.81, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.93, "s": 0.85, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1, "prop": "book"}, "tag": "Ksiądz Gniewomir"}],[["Narrator", "Wszyscy siedzą na ławce. Ksiądz Gniewomir stoi z boku, wyraźnie zmęczony sytuacją."], ["Sardyński", "Dobra, głosujemy. Kto za fontanną majonezową?"], ["Narrator", "Nafaso podnosi rękę. Chrupka również."], ["Szczotka", "Ja przeciw."], ["Korek", "Wstrzymuję się."], ["Ewko", "Ja też."], ["Szlug", "Ja za, ale tylko jeśli będzie można palić pod nią."], ["Teleki", "Ja mogę to sfinansować, ale pod warunkiem, że będzie nosić nazwę „Teleki Plaza”."], ["Nafaso", "A JA CHCĘ, ŻEBY BYŁA TAM KIEŁBASA!"], ["Ksiądz Gniewomir", "Panowie, ja już pójdę. Niech Pan Bóg ma was w opiece."], ["Narrator", "Ksiądz odchodzi w stronę Malborskiej."]],{"loc": "Komisja majonezowa"}),
- SCN('2d','biedra',[{"id": "Teleki", "k": "human", "x": 0.15, "s": 0.95, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}, {"id": "Szlug", "k": "human", "x": 0.3833333333333333, "s": 0.95, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "Nafaso", "k": "human", "x": 0.6166666666666666, "s": 0.95, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "kanapka"}, "tag": "Nafaso"}, {"id": "Chrupka", "k": "human", "x": 0.8499999999999999, "s": 0.95, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Nagle Nafaso wyciąga z kieszeni drugą kanapkę."], ["Nafaso", "O! ZNALAZŁA SIĘ!"], ["Chrupka", "A z czym?"], ["Nafaso", "Z PASZTETEM, OGÓRKIEM I... CZYMŚ ZIELONYM."], ["Szlug", "To pleśń, Janek."], ["Nafaso", "NIE, TO SZCZYPIOREK!"], ["Narrator", "Wszyscy patrzą na kanapkę."], ["Teleki", "Ja pierdolę. Muszę zadzwonić do ojca po coś na żołądek."], ["Nafaso", "A WEŹ MI TEŻ JEDNO OPAKOWANIE! NA ZAPAS!"]],{"end": ["RADNI SPOD BIEDRY", "CIĄG DALSZY NASTĄPI...", "Następny odcinek: „Teleki kontra paragon grozy”"]}),
-].map(g=>(g.anim.end&&(g.dur+=6),g)),{age:16});
 
-CV['Tomasz Teleki']=[.6,.9];
-const FILM_RADNI2=FILM("Radni spod Biedry (odc. 2): Teleki kontra paragon grozy","Paragon, galeria premium i zaginiona kiełbasa na Żyrmunach.",[
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.38, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "paragon"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.62, "s": 1, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}],[["Narrator", "Jan Nafaso siedzi na ławce i przegląda paragon. Obok niego Wojciech Szlug pali papierosa – nosem."], ["Nafaso", "Wojtek, patrz na to."], ["Szlug", "Co?"], ["Nafaso", "Kupiłem wczoraj parówki za 4,99. Dzisiaj kosztują 5,49."], ["Szlug", "No i?"], ["Nafaso", "PIĘĆDZIESIĄT GROSZY! ZA CO?! ZA TE PÓŁ CENTYMETRA KIEŁBASY?!"], ["Szlug", "Inflacja."], ["Nafaso", "Inflacja to jest wtedy, jak ci brzuch rośnie od jedzenia. A nie jakieś matematyczne wymysły!"]],{"title": "RADNI SPOD BIEDRY", "sub": "Odcinek 2: „Teleki kontra paragon grozy”", "loc": "Żyrmuny · Biedronka, ul. Suwalska przy Malborskiej"}),
- SCN('2d','biedra',[{"id": "auto", "k": "car", "x": 0.82, "move": [1.3, 0.82]}, {"id": "Nafaso", "k": "human", "x": 0.38, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "paragon"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.62, "s": 1, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.8, "s": 1, "f": 1, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki", "move": [1.0, 0.8]}],[["Narrator", "Podjeżdża samochód Krzysztofa Telekiego."], ["Teleki", "Co znowu za zebranie patologii?"], ["Nafaso", "O, apteczny królewicz. Przyszedł sprawdzić, czy Biedronka ma leki na biedę?"], ["Teleki", "Ja tutaj nie kupuję. Ja mam kartę do restauracji."], ["Szlug", "A ja mam kartę do kiosku. I co?"]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "paragon"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Teleki", "Słuchajcie, mam propozycję. Zorganizujemy tutaj centrum handlowe premium."], ["Korek", "Tutaj?"], ["Teleki", "Tak. Biedronkę zastąpimy galerią. Będzie butik, restauracja, salon SPA i apteka mojego ojca."], ["Szczotka", "A kto to sfinansuje?"], ["Teleki", "Mój tata."], ["Sardyński", "A kto będzie zarządzał?"], ["Teleki", "Ja."], ["Ewko", "Czyli nikt."], ["Chrupka", "A będzie można kupić coś do jedzenia?"], ["Teleki", "Oczywiście. Kuchnia fusion."], ["Nafaso", "A flaki?"], ["Teleki", "Nie."], ["Nafaso", "A kaszanka?"], ["Teleki", "Nie."], ["Nafaso", "A śledź z bitą śmietaną?"], ["Teleki", "WYPIERDALAJ."], ["Nafaso", "No to nie ma sensu."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.25, "s": 0.95, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.5, "s": 0.95, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Korek", "k": "human", "x": 0.75, "s": 0.95, "f": 1, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}],[["Szlug", "Kurwa, ostatni."], ["Nafaso", "To może przestań palić?"], ["Szlug", "Ty przestań jeść rzeczy, które mają datę ważności wczoraj."], ["Nafaso", "To nie jest data ważności. To data sugerowana!"], ["Szlug", "Ja ci zaraz zasugeruję."], ["Narrator", "Szlug wkłada papierosa do nosa."], ["Korek", "Wojtek, może byś chociaż raz zapalił normalnie?"], ["Szlug", "Normalnie to ja paliłem w 1982."], ["Nafaso", "A pamiętasz, jak w podstawówce podpaliłeś firankę?"], ["Szlug", "To był eksperyment chemiczny."], ["Nafaso", "Ty wtedy miałeś 16 lat."], ["Szlug", "No właśnie. Młody naukowiec."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.1, "s": 0.85, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Chrupka", "k": "human", "x": 0.26666666666666666, "s": 0.85, "f": 0, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "Ewko", "k": "human", "x": 0.43333333333333335, "s": 0.85, "f": 0, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Szlug", "k": "human", "x": 0.6, "s": 0.85, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.9, "s": 0.9, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1, "prop": "book"}, "tag": "Ksiądz Gniewomir", "move": [1.1, 0.9]}],[["Narrator", "Ksiądz Gniewomir Boguciewicz idzie od strony Malborskiej."], ["Ksiądz Gniewomir", "Szczęść Boże. Widzę, że znowu obrady."], ["Chrupka", "Księże, Teleki chce nam zbudować galerię!"], ["Ksiądz Gniewomir", "To chyba dobrze?"], ["Ewko", "Nie, bo nie będzie flaków."], ["Ksiądz Gniewomir", "Aha..."], ["Nafaso", "Księże, mam pytanie. Czy Pan Jezus jadł parówki?"], ["Ksiądz Gniewomir", "Janie, nie sądzę, żeby w tamtych czasach były parówki w obecnej postaci."], ["Nafaso", "Czyli nie jadł."], ["Ksiądz Gniewomir", "Tego nie powiedziałem."], ["Nafaso", "A może jadł kiełbasę z osła?"], ["Ksiądz Gniewomir", "Proszę, zakończmy ten temat."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Teleki odbiera telefon."], ["Teleki", "Halo, tato? No cześć. Słuchaj, mam pomysł. Zrobimy tutaj drugą Aptekę Szybko."], ["Teleki", "No, przy Biedronce. Będzie konkurencja. No co? Ja będę zarządzał."], ["Teleki", "Ale tato..."], ["Teleki", "NIE, NIE JESTEM NIEODPOWIEDZIALNY!"], ["Narrator", "Rozłącza się."], ["Nafaso", "I co, synku? Tatuś nie dał kieszonkowego?"], ["Teleki", "Zamknij się, Nafaso."], ["Szczotka", "A może byś się wreszcie do pracy wziął?"], ["Teleki", "Ja pracuję."], ["Sardyński", "Gdzie?"], ["Teleki", "Nad sobą."], ["Ewko", "To musi być ciężka praca, bo efektów nie widać."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long", "prop": "kielbasa"}, "tag": "Chrupka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.985, "s": 0.72, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}],[["Nafaso", "KURWA MAĆ!"], ["Korek", "Co znowu?"], ["Nafaso", "KTO MI ZJADŁ KIEŁBASĘ?!"], ["Chrupka", "Jaką kiełbasę?"], ["Nafaso", "TĘ, CO LEŻAŁA NA ŁAWCE!"], ["Szlug", "Janek, ona leżała tam od wczoraj."], ["Nafaso", "NO I CO?!"], ["Szlug", "Już nawet gołębie jej nie chciały."], ["Nafaso", "TO BYŁA KIEŁBASA PREMIUM!"], ["Teleki", "Premium? To była kiełbasa z przeceny."], ["Nafaso", "NIE ZNASZ SIĘ NA GASTRONOMII!"], ["Narrator", "Grażyna Chrupka wyciąga z torebki kawałek kiełbasy."], ["Chrupka", "Czy o tę chodzi?"], ["Nafaso", "TAK!"], ["Chrupka", "Zabrałam ją, bo myślałam, że to śmieć."], ["Nafaso", "GRAŻYNA! TO BYŁ MÓJ SKARB!"], ["Narrator", "Szlug wybucha śmiechem i wypuszcza papierosa z nosa."], ["Ksiądz Gniewomir", "Panowie, naprawdę. Nie da się tak funkcjonować."], ["Nafaso", "Księże, ale ja jestem głodny!"], ["Ksiądz Gniewomir", "To może kup sobie świeżą bułkę?"], ["Nafaso", "A MOŻE BYĆ Z WCZORAJ?"]],{}),
- SCN('2d','biedra',[{"id": "auto", "k": "car", "x": 0.82, "move": [1.3, 0.82]}, {"id": "Teleki", "k": "human", "x": 0.55, "s": 1, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}],[["Narrator", "Teleki siedzi w samochodzie i dzwoni do ojca."], ["Teleki", "Tato, słuchaj. Ja już nie mogę z tymi ludźmi."], ["Tomasz Teleki", "Krzysiu, mówiłem ci, żebyś nie zadawał się z tym towarzystwem."], ["Teleki", "Ale oni są wszędzie!"], ["Tomasz Teleki", "To wracaj do domu."], ["Teleki", "Dobra. A dasz mi pięćset złotych?"], ["Tomasz Teleki", "Za co?"], ["Teleki", "Za straty moralne."]],{"loc": "Po napisach"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.38, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.62, "s": 1, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}],[["Narrator", "Tymczasem Nafaso i Szlug siedzą na ławce."], ["Nafaso", "Wojtek, mam pomysł na jutro."], ["Szlug", "Jaki?"], ["Nafaso", "Zrobimy bigos z lodów."], ["Szlug", "Z czego?"], ["Nafaso", "Z LODÓW. Z KAPUSTĄ."], ["Szlug", "Ty jesteś pojebany."], ["Nafaso", "Ale za to kreatywny."]],{"end": ["RADNI SPOD BIEDRY", "CIĄG DALSZY NASTĄPI...", "Następny odcinek: „Bigos z lodów i kryzys na Malborskiej”"]}),
-].map(g=>(g.anim.end&&(g.dur+=6),g)),{age:16});
 
-const FILM_RADNI3=FILM("Radni spod Biedry (odc. 3): Bigos z lodów i kryzys na Malborskiej","Nafaso otwiera na chodniku kuchnię autorską. Żyrmuny wstrzymują oddech.",[
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.38, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "parowka"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.62, "s": 1, "f": 1, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "pot", "k": "pot", "x": 0.5}],[["Narrator", "Jan Nafaso przychodzi pod Biedronkę z reklamówką. Wyciąga z niej kapustę kiszoną, dwa opakowania lodów waniliowych, słoik musztardy i podejrzanie wyglądający kawałek kiełbasy."], ["Szlug", "Co ty tam znowu taszczysz?"], ["Nafaso", "Składniki."], ["Szlug", "Do czego?"], ["Nafaso", "Do bigosu."], ["Szlug", "Przecież mówiłeś, że robisz bigos z lodów."], ["Nafaso", "No i robię. Trzeba tylko zachować proporcje."], ["Szlug", "Jakie proporcje?"], ["Nafaso", "Dwie gałki lodów na pół kilo kapusty. Musztarda według uznania."], ["Szlug", "To nie jest bigos. To jest zrzygos."], ["Nafaso", "A tu mam zakwas. Stał od listopada."], ["Szlug", "Którego roku?"], ["Nafaso", "Nie pamiętam. Ale nabrał charakteru."]],{"title": "RADNI SPOD BIEDRY", "sub": "Odcinek 3: „Bigos z lodów i kryzys na Malborskiej”", "loc": "Żyrmuny · Biedronka, ul. Suwalska przy Malborskiej"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "pot", "k": "pot", "x": 0.16}],[["Narrator", "Do ławki dołączają Bartosz Korek, Danuta Szczotka, Piotr Sardyński, Rafał Ewko i Grażyna Chrupka."], ["Korek", "Co to za zapach?"], ["Szczotka", "Ja czuję coś między śmietnikiem a mleczarnią."], ["Chrupka", "Janek, co ty znowu wymyśliłeś?"], ["Nafaso", "BIGOS LODOWY. Nowa kuchnia żyrmuńska."], ["Sardyński", "A można spróbować?"], ["Ewko", "Piotr, nie rób tego. Masz jeszcze rodzinę."], ["Narrator", "Nafaso miesza składniki plastikową łyżką."], ["Nafaso", "Najpierw lody, potem kapusta, potem kiełbasa. Na koniec musztarda. I trzeba to odstawić, żeby się przegryzło."], ["Szlug", "Ile?"], ["Nafaso", "Minimum trzy dni."], ["Szczotka", "To będzie stało pod sklepem trzy dni?"], ["Nafaso", "Jak trzeba, to i tydzień."]],{}),
- SCN('2d','biedra',[{"id": "auto", "k": "car", "x": 0.82, "move": [1.3, 0.82]}, {"id": "pot", "k": "pot", "x": 0.12}, {"id": "Nafaso", "k": "human", "x": 0.25, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.38, "s": 1, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "Chrupka", "k": "human", "x": 0.5, "s": 1, "f": 0, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "Teleki", "k": "human", "x": 0.66, "s": 1, "f": 1, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki", "move": [0.82, 0.66]}],[["Narrator", "Podjeżdża Krzysztof Teleki. Wysiada z samochodu, trzymając papierową torbę z drogimi zakupami."], ["Teleki", "Co tu tak śmierdzi? Ktoś otworzył kontener?"], ["Nafaso", "To kuchnia autorska, paniczu."], ["Teleki", "Wygląda jak coś, co powinno być zutylizowane."], ["Nafaso", "Ty się nie znasz. To jest fusion."], ["Teleki", "Fusion czego? Śmietnika z lodówką?"], ["Chrupka", "Krzysiu, nie obrażaj. Może nawet dobre."], ["Teleki", "To spróbuj."], ["Chrupka", "Nie, ja tylko mówię, że może."], ["Narrator", "Teleki robi zdjęcie garnka."], ["Teleki", "Wrzucę to do internetu. Niech ludzie zobaczą, co się dzieje na Żyrmunach."], ["Nafaso", "Oznacz mnie. Jan Nafaso, szef kuchni."], ["Szlug", "Szef kuchni polowej. Bez kuchni."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.1, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.30000000000000004, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Ewko", "k": "human", "x": 0.5, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.9, "s": 0.9, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1, "prop": "book"}, "tag": "Ksiądz Gniewomir", "move": [1.1, 0.9]}, {"id": "pot", "k": "pot", "x": 0.65}],[["Narrator", "Przychodzi ksiądz Gniewomir Boguciewicz."], ["Ksiądz Gniewomir", "Szczęść Boże. Co państwo przygotowują?"], ["Nafaso", "Bigos, księże. Tylko nowoczesny."], ["Ksiądz Gniewomir", "Z czego?"], ["Nafaso", "Z lodów, kapusty, kiełbasy i musztardy."], ["Ksiądz Gniewomir", "Rozumiem. A czy ktoś państwa prosił o przygotowanie tego dania?"], ["Nafaso", "Nie, ale lud potrzebuje nowych smaków."], ["Ksiądz Gniewomir", "Lud potrzebuje chyba przede wszystkim świeżych produktów i zdrowego rozsądku."], ["Szlug", "Ksiądz zawsze musi wszystko komplikować."], ["Ksiądz Gniewomir", "Wojciechu, ostatnio widziałem, jak próbowałeś palić papierosa przez nos."], ["Szlug", "To była sytuacja wyjątkowa."], ["Ksiądz Gniewomir", "U ciebie każda sytuacja jest wyjątkowa."], ["Nafaso", "Księże, a jak się poświęci bigos, to będzie bezpieczniejszy?"], ["Ksiądz Gniewomir", "Nie. Poświęcenie nie zastępuje lodówki ani terminu przydatności do spożycia."], ["Ewko", "Wreszcie ktoś powiedział mu prawdę."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "cone", "k": "cone", "x": 0.16}, {"id": "pot", "k": "pot", "x": 0.3}],[["Narrator", "Danuta Szczotka zauważa, że reklamówka z resztą składników przewróciła się na chodnik."], ["Szczotka", "Jan! Twoja kapusta leży na ziemi!"], ["Nafaso", "TO NIE KAPUSTA, TO BAZA SMAKOWA!"], ["Korek", "Zaraz ktoś w to wejdzie."], ["Sardyński", "Trzeba zabezpieczyć teren."], ["Teleki", "Mam w samochodzie pachołek."], ["Ewko", "Po co ci pachołek?"], ["Teleki", "Bo mam samochód, w przeciwieństwie do niektórych."], ["Narrator", "Teleki przynosi pachołek i ustawia go obok rozlanej zalewy."], ["Szlug", "No, teraz wygląda jak poważna inwestycja drogowa."], ["Nafaso", "To jest strefa gastronomiczna. Nie dotykać!"], ["Chrupka", "Janek, te lody już się całkiem roztopiły."], ["Nafaso", "I BARDZO DOBRZE! Będą miały konsystencję sosu."], ["Szczotka", "Ja zaraz zadzwonię po kogoś, żeby to posprzątał."], ["Nafaso", "Nie wolno! To dojrzewa!"]],{"loc": "Kryzys na Malborskiej"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.08, "s": 0.8, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.2, "s": 0.8, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.32, "s": 0.8, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.44000000000000006, "s": 0.8, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.56, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Sardyński", "k": "human", "x": 0.6799999999999999, "s": 0.8, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.8, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.92, "s": 0.8, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}, {"id": "pot", "k": "pot", "x": 0.16}],[["Narrator", "Nafaso nakłada wszystkim po odrobinie bigosu do plastikowych kubeczków."], ["Nafaso", "Proszę państwa, degustacja. Pierwsza edycja Żyrmuńskiego Festiwalu Bigosu Lodowego."], ["Korek", "Ja podziękuję."], ["Szczotka", "Ja też."], ["Sardyński", "Może symbolicznie?"], ["Ewko", "Piotr, nie musisz udowadniać odwagi."], ["Chrupka", "Dajcie mi powąchać."], ["Narrator", "Chrupka pochyla się nad kubeczkiem, po czym natychmiast się odsuwa."], ["Chrupka", "Janek, to pachnie jak skarpeta po maratonie."], ["Nafaso", "Czyli aromat intensywny. Bardzo dobrze."], ["Narrator", "Teleki dostaje telefon od ojca."], ["Teleki", "Halo, tato?"], ["Tomasz Teleki", "Krzysiu, dlaczego dostałem zdjęcie jakiegoś garnka z twoim komentarzem „lokalna gastronomia”?"], ["Teleki", "Bo tu się dzieją rzeczy nie do opisania."], ["Tomasz Teleki", "To wracaj do apteki i przestań się wygłupiać."], ["Teleki", "Ale ja chciałem zrobić promocję!"], ["Tomasz Teleki", "To zrób promocję na elektrolity. Przydadzą się po tym, co tam jedzą."], ["Nafaso", "Widzisz? Nawet twój ojciec docenia mój projekt."], ["Teleki", "On właśnie kazał mi wracać do domu."]],{"loc": "Wielka degustacja"}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.2, "s": 0.95, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.4, "s": 0.95, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Korek", "k": "human", "x": 0.6000000000000001, "s": 0.95, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Ewko", "k": "human", "x": 0.8, "s": 0.95, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "pot", "k": "pot", "x": 0.08}],[["Narrator", "Szlug przeszukuje kieszenie."], ["Szlug", "Ma ktoś ognia?"], ["Korek", "Przed chwilą paliłeś."], ["Szlug", "Tamten był ostatni."], ["Nafaso", "Wojtek, ty powinieneś rzucić."], ["Szlug", "A ty powinieneś przestać gotować."], ["Nafaso", "Ja przynajmniej coś tworzę."], ["Szlug", "Ty tworzysz zagrożenie sanitarne."], ["Narrator", "Szlug wyciąga z kieszeni zgniecioną paczkę. Jest pusta."], ["Szlug", "No nie..."], ["Ewko", "Koniec świata?"], ["Szlug", "Gorzej. Nie mam papierosów."], ["Nafaso", "To może zjedz bigos. Podobno uspokaja."], ["Szlug", "Wolę już oddychać."]],{}),
- SCN('2d','biedra',[{"id": "auto", "k": "car", "x": 0.82, "move": [1.3, 0.82]}, {"id": "pot", "k": "pot", "x": 0.3}, {"id": "jar", "k": "jar", "x": 0.5}, {"id": "Nafaso", "k": "human", "x": 0.2, "s": 1, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.4, "s": 1, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Sardyński", "k": "human", "x": 0.12, "s": 0.8, "f": 0, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Szczotka", "k": "human", "x": 0.62, "s": 0.8, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.7, "s": 0.85, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1, "prop": "book"}, "tag": "Ksiądz Gniewomir"}, {"id": "Teleki", "k": "human", "x": 0.85, "s": 0.8, "f": 1, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}],[["Narrator", "Ksiądz Gniewomir spogląda na zegarek."], ["Ksiądz Gniewomir", "Drodzy państwo, ja muszę już iść. Proszę tylko, żebyście posprzątali po sobie i nie częstowali tym nikogo bez jego wiedzy."], ["Szczotka", "Ja dopilnuję."], ["Nafaso", "Ale garnek zostaje?"], ["Szczotka", "Nie."], ["Nafaso", "To zamach na lokalną kulturę!"], ["Narrator", "Sardyński bierze garnek i ostrożnie odstawia go przy koszu."], ["Sardyński", "Może ktoś to odbierze jako odpady bio."], ["Ewko", "To już nie jest bio. To jest osobna kategoria."], ["Narrator", "Teleki wsiada do samochodu."], ["Teleki", "Ja jadę. Nie chcę mieć z tym nic wspólnego."], ["Nafaso", "Krzysiu! Weź słoik na wynos!"], ["Teleki", "NIE!"], ["Narrator", "Nafaso patrzy na garnek, wzdycha i nabiera jeszcze jedną łyżkę."], ["Nafaso", "Samemu też można. Nawet lepiej. Więcej dla mnie."], ["Szlug", "Janek, ty kiedyś naprawdę skończysz w szpitalu."], ["Nafaso", "Ale przynajmniej z pełnym brzuchem."], ["Narrator", "Kamera oddala się. Na ławce zostaje samotny słoik musztardy."]],{"end": ["RADNI SPOD BIEDRY", "CIĄG DALSZY NASTĄPI...", "W następnym odcinku: Sardyński zakłada komitet, a Nafaso odkrywa jogurt po terminie"]}),
-].map(g=>(g.anim.end&&(g.dur+=6),g)),{age:16});
 
-CV['Głośnik']=[1.3,.95];
-const FILM_RADNI4=FILM('Radni spod Biedry (odc. 4): Radni na Zamku – Nafaso spotyka księcia Ruperta','Linią 102 z Suwalskiej na Zamek Ruperta. Nafaso zabiera koronę z folii.',[
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "kubek"}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Przed Biedronką na Żyrmunach. Nafaso siedzi na ławce i miesza coś w plastikowym kubku. Szlug stoi obok i próbuje zapalić papierosa nosem. Teleki przegląda telefon."], ["Nafaso", "Ja wam powiem, że człowiek powinien czasem odwiedzić historię."], ["Szlug", "A co, znowu ci się przeterminował jogurt?"], ["Nafaso", "Nie. Wczoraj jadłem taki jogurt, że on już chyba pamiętał czasy Piastów. I dlatego pomyślałem, że pojedziemy na zamek."], ["Teleki", "Na jaki zamek?"], ["Nafaso", "Na Zamek Ruperta. W Zembaczynie. Tam, gdzie mieszkali królowie, książęta i inni ludzie, którzy nie musieli kupować parówek na promocji."], ["Teleki", "Mój ojciec zna ludzi, którzy mogliby kupić ten zamek."], ["Szlug", "Twój ojciec zna ludzi, którzy mogliby kupić nawet tę ławkę, a dalej siedzisz nam na głowie."], ["Teleki", "To nie jest ławka. To element małej architektury."], ["Korek", "Ja bym pojechał. Dawno nie byłem w centrum."], ["Szczotka", "A czym pojedziemy? Taksówką Telekiego?"], ["Teleki", "Mogę zamówić."], ["Nafaso", "Nie ma mowy. Jedziemy komunikacją miejską. Chcę poczuć lud."], ["Sardyński", "Linia 102 jedzie z Suwalskiej do Centrum."], ["Ksiądz Gniewomir", "To rozsądny pomysł. Tylko proszę, zachowujcie się normalnie. Jedziemy zwiedzać zabytek, a nie urządzać tam targowisko."], ["Nafaso", "Księże, ja na zamku będę zachowywał się jak szlachcic."], ["Chrupka", "Ty najpierw przestań jeść z kubka coś, co wygląda jak zaprawa murarska."], ["Nafaso", "To jest pasta królewska. Receptura tajna."], ["Szlug", "Tajna, bo sanepid jej szuka."], ["Narrator", "Grupa rusza na przystanek SUWALSKA."]],{"title": "RADNI SPOD BIEDRY", "sub": "Odcinek 4: „Radni na Zamku”", "loc": "Żyrmuny · Biedronka, ul. Suwalska"}),
- SCN('2d','przystanek',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "cig"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Radni stoją na przystanku SUWALSKA. Nadjeżdża autobus linii 102."], ["Sardyński", "To nasz autobus. Wsiadamy tutaj, na Suwalskiej."], ["Teleki", "Mam nadzieję, że jest klimatyzacja."], ["Szlug", "A ja mam nadzieję, że nie ma zakazu palenia."], ["Ksiądz Gniewomir", "Jest zakaz. I bardzo dobrze."], ["Nafaso", "Ja chcę siedzieć przy oknie. Muszę obserwować, jak zmienia się krajobraz. Może zobaczę jakąś dziką kapustę."], ["Narrator", "Wszyscy wsiadają. Szlug siada z tyłu, Teleki zajmuje dwa miejsca, kładąc na drugim swoją torbę."], ["Szczotka", "Zdejmij torbę, ludzie chcą usiąść."], ["Teleki", "To torba premium."], ["Korek", "To niech sobie kupi bilet premium."], ["Narrator", "Autobus rusza."]],{"loc": "Przystanek Suwalska"}),
- SCN('2d','autobus',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Autobus jedzie zgodnie z trasą linii 102. Na tablicy wyświetla się kierunek CENTRUM."], ["Sardyński", "Z Tłoczyna autobus rusza z przystanku TŁOCZYN. Potem jest OLECKA, POLSODA i FABRYKA POMP."], ["Nafaso", "Fabryka pomp? To tam robią pompy do bigosu?"], ["Szlug", "Nie. Do twojego żołądka powinni zrobić osobną."], ["Narrator", "Autobus zatrzymuje się na przystanku MALBORSKA."], ["Chrupka", "O, Malborska. Nasza okolica."], ["Nafaso", "Żegnaj, Biedro. Wrócę jako człowiek zamkowy."], ["Teleki", "Ja wrócę jako właściciel zamku."], ["Ksiądz Gniewomir", "Najpierw wróć jako człowiek, który nie zostawia śmieci w autobusie."], ["Narrator", "Autobus dojeżdża do przystanku SUWALSKA. Grupa już jest w środku."], ["Sardyński", "Tu wsiedliśmy. Następny ważny dla nas przystanek to PL. GDAŃSKI."], ["Narrator", "Autobus jedzie dalej. Mija PL. GDAŃSKI, a następnie przejeżdża przez rejon Mostu Tylżyckiego."], ["Nafaso", "Most Tylżycki. Czyli jak ktoś ma Tylżę, to może przejść?"], ["Korek", "Nie zaczynaj."], ["Narrator", "Autobus zatrzymuje się na BULWARACH OLSZEWSKIEGO."], ["Szlug", "Ładna nazwa. Olszewski to ten, co wynalazł coś do palenia?"], ["Ksiądz Gniewomir", "Nie. I nie będziemy teraz szukać patronów papierosów."], ["Narrator", "Autobus jedzie dalej i zatrzymuje się przy CH ELYTRA."], ["Teleki", "O, Elytra. Tam przynajmniej są sklepy z prawdziwymi rzeczami."], ["Nafaso", "A mają kiszoną kiełbasę?"], ["Teleki", "Nie."], ["Nafaso", "To nie są prawdziwe rzeczy."], ["Narrator", "Autobus zatrzymuje się na EKSPRESOWEJ, a następnie przy RONDZIE ELBLĄSKIM."], ["Szczotka", "Jeszcze chwila i będziemy na miejscu."], ["Sardyński", "Następny przystanek to KATEDRA, a potem CENTRUM."], ["Ksiądz Gniewomir", "Katedrę zostawimy sobie na osobną wizytę. Dzisiaj jedziemy na zamek."], ["Narrator", "Autobus zatrzymuje się na KATEDRZE. Po chwili rusza dalej."], ["Głośnik", "Następny przystanek: CENTRUM."], ["Sardyński", "Wysiadamy!"], ["Narrator", "Grupa wysiada na przystanku CENTRUM. Zgodnie z rozkładem podróż od SUWALSKIEJ do CENTRUM trwa 7 minut."]],{"loc": "Linia 102 → Centrum"}),
- SCN('2d','starowka',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Grupa znajduje się w centrum Starego Miasta. W oddali widać Zamek Ruperta."], ["Nafaso", "Oto on! Zamek! Czuję historię!"], ["Szlug", "Ja czuję, że ktoś w autobusie rozlał kefir."], ["Teleki", "Zamek jest imponujący. Chociaż przy mojej przyszłej rezydencji będzie wyglądał skromnie."], ["Korek", "Ty nawet mieszkania nie umiesz sobie sam posprzątać."], ["Teleki", "Od tego są ludzie."], ["Szczotka", "A od myślenia?"], ["Teleki", "Też mam ludzi."], ["Ksiądz Gniewomir", "Może zamiast się przechwalać, po prostu obejrzymy zabytek?"], ["Nafaso", "Ja chcę zobaczyć salę tronową. Może mają tam tron z podgrzewaniem."], ["Chrupka", "Po co ci podgrzewany tron?"], ["Nafaso", "Żeby bigos nie wystygł."], ["Narrator", "Wszyscy ruszają w stronę zamku."]],{"loc": "Stare Miasto"}),
- SCN('2d','zamek',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap", "prop": "nose"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Przed Zamkiem Ruperta. Grupa ogląda mury i dziedziniec. Nafaso podchodzi do tablicy informacyjnej."], ["Nafaso", "Słuchajcie! Zembaczyn, dawniej Rupertogród, lokował książę Rupert w 1321 roku!"], ["Korek", "No i?"], ["Nafaso", "Czyli miasto ma ponad siedemset lat. To znaczy, że już wtedy mogli tu robić parówki."], ["Szczotka", "Nie mogli. Nie wymyślaj historii spożywczej."], ["Teleki", "Rupert musiał być bardzo bogaty. Ciekawe, czy miał aptekę."], ["Ksiądz Gniewomir", "To był książę, nie właściciel sieci aptek."], ["Teleki", "Każdy ma jakieś ograniczenia."], ["Narrator", "Szlug próbuje zapalić papierosa nosem. Wiatr zawiewa mu dym w twarz."], ["Szlug", "Nawet na zamku nie da się spokojnie zapalić."], ["Ksiądz Gniewomir", "Może to znak, żeby wreszcie przestać."], ["Szlug", "Księże, ja już próbowałem. Papieros sam wraca."]],{"loc": "Zamek Ruperta"}),
- SCN('2d','zamek',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "crown": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Na dziedzińcu Nafaso staje na środku i rozkłada ręce."], ["Nafaso", "Ja, Jan Nafaso, obejmuję ten zamek we władanie!"], ["Teleki", "Nie obejmujesz. Ja go kupię."], ["Nafaso", "Za późno. Ja już jestem księciem."], ["Korek", "Księciem czego?"], ["Nafaso", "Księciem Żurku i Królem Kiełbasy."], ["Chrupka", "Brakuje ci tylko korony."], ["Nafaso", "Mam ją w plecaku. Z folii aluminiowej."], ["Narrator", "Nafaso wyciąga z plecaka krzywo złożoną koronę z folii aluminiowej i wkłada ją na głowę."], ["Szczotka", "Wyglądasz jak pieczony ziemniak."], ["Teleki", "To obraza majestatu."], ["Nafaso", "Za obrazę majestatu grozi kara: trzy dni jedzenia bigosu z lodów!"], ["Ksiądz Gniewomir", "Nikt nie będzie jadł bigosu z lodów. I nikt nie jest tu prawdziwym księciem."], ["Narrator", "Wszyscy wybuchają śmiechem."]],{}),
- SCN('2d','zamek',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "kanapka", "crown": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a", "prop": "phone"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Grupa siada w miejscu do odpoczynku. Nafaso wyciąga z plecaka plastikowy pojemnik."], ["Szczotka", "Tylko nie mów, że znowu przyniosłeś to swoje jedzenie."], ["Nafaso", "To jest uczta w stylu średniowiecznym. Chleb, kiełbasa, musztarda i jogurt."], ["Korek", "Jogurt?"], ["Nafaso", "Dla szlachetności."], ["Teleki", "W średniowieczu nie było takich jogurtów."], ["Nafaso", "Skąd wiesz? Byłeś tam?"], ["Szlug", "On był w średniowieczu. Tylko wtedy nie było jeszcze jego karty kredytowej."], ["Narrator", "Teleki robi zdjęcie pojemnikowi."], ["Teleki", "To zdjęcie trafi na moje media społecznościowe. Podpiszę: „Prywatna degustacja na Zamku Ruperta”."], ["Chrupka", "Napisz prawdę: „Nafaso przyniósł podejrzany prowiant”."], ["Ksiądz Gniewomir", "Jedzenie zostawcie w pojemniku, a śmieci zabierzcie ze sobą. Zamek nie jest wysypiskiem."], ["Nafaso", "Księże, ja mam kulturę. Jestem teraz szlachtą."], ["Szlug", "Szlachta nie trzymała chyba kiełbasy w kieszeni kurtki."], ["Nafaso", "To była szlachta oszczędna."], ["Narrator", "Wszyscy kończą odpoczynek."]],{"loc": "Książęca uczta"}),
- SCN('2d','zamek',[{"id": "Nafaso", "k": "human", "x": 0.07, "s": 0.78, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "crown": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.17750000000000002, "s": 0.78, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.28500000000000003, "s": 0.78, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Korek", "k": "human", "x": 0.3925, "s": 0.78, "f": 0, "look": {"shirt": "#2f5d8a", "pants": "#222", "hair": "#4a2f1b", "gl": 1}, "tag": "Korek"}, {"id": "Szczotka", "k": "human", "x": 0.5, "s": 0.78, "f": 0, "look": {"shirt": "#7a3f7a", "pants": "#333", "hair": "#b5651d", "hs": "bun"}, "tag": "Szczotka"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.6075000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}, {"id": "Sardyński", "k": "human", "x": 0.7150000000000001, "s": 0.78, "f": 1, "look": {"shirt": "#3f7a5a", "pants": "#2b3a5a", "hair": "#999", "hs": "bald"}, "tag": "Sardyński"}, {"id": "Ewko", "k": "human", "x": 0.8225, "s": 0.78, "f": 1, "look": {"shirt": "#c96a2b", "pants": "#2b2b2b", "hair": "#222"}, "tag": "Ewko"}, {"id": "Chrupka", "k": "human", "x": 0.9300000000000002, "s": 0.78, "f": 1, "look": {"shirt": "#d94f70", "pants": "#4a3a5a", "hair": "#d8b36a", "hs": "long"}, "tag": "Chrupka"}],[["Narrator", "Grupa jeszcze raz spogląda na zamek."], ["Teleki", "Przyznaję, zamek ma klimat. Mógłbym tu zrobić hotel."], ["Korek", "A kto by w nim spał?"], ["Teleki", "Ludzie z pieniędzmi."], ["Nafaso", "Ja bym spał w kuchni."], ["Szczotka", "Ty byś spał w spiżarni."], ["Nafaso", "To nawet lepiej. Blisko jedzenia."], ["Ksiądz Gniewomir", "Dobrze, że tu przyjechaliśmy. Historia przypomina nam, że miasto jest czymś więcej niż parkingiem przed sklepem."], ["Szlug", "A papierosy?"], ["Ksiądz Gniewomir", "Papierosy nadal są złym pomysłem."], ["Szlug", "Czyli nic się nie zmieniło."], ["Narrator", "Grupa odchodzi od zamku. Nafaso odwraca się jeszcze raz i salutuje folią aluminiową."], ["Nafaso", "Żegnaj, Rupertogródzie! Kiedyś wrócę po koronę!"], ["Teleki", "Nie wrócisz. Ja kupię zamek i zmienię nazwę na Telekigród."], ["Korek", "Brzmi jak choroba."], ["Narrator", "Wszyscy odchodzą, kłócąc się o to, kto ma rację."]],{}),
- SCN('2d','biedra',[{"id": "Nafaso", "k": "human", "x": 0.2, "s": 0.95, "f": 0, "look": {"shirt": "#6d6a3f", "pants": "#3b3b3b", "hair": "#777", "mu": 1, "prop": "kubek", "crown": 1}, "tag": "Nafaso"}, {"id": "Szlug", "k": "human", "x": 0.4, "s": 0.95, "f": 0, "look": {"shirt": "#4a4a55", "pants": "#2b2f3a", "hair": "#2a1a10", "hs": "cap"}, "tag": "Szlug"}, {"id": "Teleki", "k": "human", "x": 0.6000000000000001, "s": 0.95, "f": 0, "look": {"shirt": "#111827", "pants": "#c9b48a", "hair": "#e0b84a"}, "tag": "Teleki"}, {"id": "Ksiądz Gniewomir", "k": "human", "x": 0.8, "s": 0.95, "f": 1, "look": {"shirt": "#16161a", "pants": "#16161a", "hair": "#555", "priest": 1}, "tag": "Ksiądz Gniewomir"}],[["Narrator", "Ostatnie ujęcie: Nafaso idzie z pustym pojemnikiem. Zatrzymuje się i zagląda do środka."], ["Nafaso", "Wiecie co? Na zamku było fajnie, ale człowiek i tak najlepiej czuje się pod Biedrą."], ["Szlug", "Bo tam jest ławka."], ["Nafaso", "I parówki."], ["Teleki", "I potencjał inwestycyjny."], ["Ksiądz Gniewomir", "I nadzieja, że jutro będziecie rozsądniejsi."], ["Nafaso", "Jutro zrobię królewski rosół z oranżadą."], ["Szlug", "Ja wysiadam."], ["Narrator", "Koniec odcinka."]],{"end": ["RADNI SPOD BIEDRY", "KONIEC ODCINKA 4", "Żegnaj, Rupertogródzie!"]}),
-].map(g=>(g.anim.end&&(g.dur+=6),g)),{age:12});
 
-/* TV Zembaczyn: nowe audycje z miejscami z mapy */
-const Z_SWIAT=SH('Zembaczyn Świąteczny','Przedświąteczny spacer po mieście: szopka pod Zamkiem Ruperta, jarmark na Hali targowej i zapach naleśników.',[
- SG('lantern',['Zembaczyn przed świętami: na Hali targowej pachnie piernikiem, a w Karczmie Naleśnikarnia pachnie wszystkim naraz.'],11),
- SG('bethlehem',['Pod Zamkiem Ruperta stanęła szopka, a Ratusz ozdobiono światełkami, które mrugają zgodnie z rozkładem.'],11),
- SG('xmasroom2',['W domach pachnie barszczem, w metrze pachnie mandarynkami.'],9),
- SG('cabin',['Najlepsze święta to takie, w których nikt się nie spieszy, nawet ZKM.','Wesołych świąt, Zembaczyn.'])]);
-const Z_ZAKUPY=SH('Zembaczyn na Zakupach i w Biurze','Magazyn o handlu, biurach i hotelach: Hala targowa, CH Elytra, Piotr i Paweł, DiX, Korolin Plaza i Mojeqnto Residence.',[
- SG('pedestrians',['Zakupy w Zembaczynie zaczynają się przy Hali targowej i kończą tam, gdzie kończy się portfel.'],10),
- SG('dubai',['Centrum Handlowe Elytra: setki sklepów, jeden parking i tłum, który wie, czego chce. Czasem.','Niedaleko, pod Zamkiem, Parking Podzamcze: miejsca są, tylko trzeba je znaleźć.']),
- SG('drone',['Sklep Piotr i Paweł i sklep DiX leżą na przeciwnych krańcach mapy, a obie nazwy znają nawet gołębie.','DiX jest tak daleko od centrum, że dojazd to już połowa zakupów.']),
- SG('pcb',['Korolin Plaza to kompleks biurowy daleko na zachód od centrum. Tu rozmowy toczą się szybciej niż windy.'],12),
- SG('spa',['Hotel Mojeqnto Residence leży około osiemdziesięciu bloków od Plaży Zagaje i oferuje to, czego brakuje w mieście: ciszę.'],11)]);
 
-/* ───────── NEWS.TV: studio 3D, prowadzący, ujęcia kamer ───────── */
-Object.assign(CV,{'Prowadzący':[.8,1.05],'Prowadząca':[1.3,1.05],Reporter:[.95,1.12]});
-const LKN={m:{skin:'#e8b98f',shirt:'#0f2a5c',pants:'#111827',hair:'#2b1b0e'},f:{skin:'#e0a98a',shirt:'#c8102e',pants:'#111827',hair:'#5a2a12',lh:1}};
-const AM=(x,z,yaw)=>K3('Prowadzący',x,z,yaw,LKN.m),AF=(x,z,yaw)=>K3('Prowadząca',x,z,yaw,LKN.f);
-const SHOT={
- wide:{c:[0,2.2,-2],d:[12,10.5],yaw:[-.14,.14],pitch:.12},
- mid:{c:[0,2.0,-2],d:[6.6,5.4],yaw:[.1,-.1],pitch:.1},
- cl:{c:[-1.2,2.05,-2.2],d:[3.9,3.2],yaw:[.28,.14],pitch:.05},
- cr:{c:[1.2,2.05,-2.2],d:[3.9,3.2],yaw:[-.28,-.14],pitch:.05},
- side:{c:[0,2.0,-2],d:[9.5,8.2],yaw:[.55,.35],pitch:.12},
- crane:{c:[0,1.6,-2],d:[15,11.5],yaw:[-.4,.2],pitch:.4},
- over:{c:[1.3,2.0,-2.4],d:[5,4.2],yaw:[-.75,-.5],pitch:.06}
-};
-const ST=(shot,head,tag,lines)=>SCN('3d','studio',[AM(-1.3,-2.3,.18),AF(1.3,-2.3,-.18)],lines,{cam:SHOT[shot],head,tag});
-const BRL=(v,head,tag,lines)=>{let t=1;const say=lines.map(x=>{const at=t;t+=x.length*.085/1.12+.8;return{t:x,at,who:'Reporter',p:.95,r:1.12}});return{v,dur:Math.max(CLIPS[v].d,t+.6),say,head,tag}};
-const N_MAIN=SH('NEWS.TV – wydanie główne','Studio 3D, prowadzący i relacje reporterów: najważniejsze wydarzenia dnia i ciekawostki z kraju.',[
- ST('wide','W wydaniu: autobus, gołębie i rondo','W SKRÓCIE',[['Prowadząca','Dobry wieczór, witamy w NEWS.TV, w wydaniu głównym naszego serwisu.'],['Prowadzący','W programie: autobus, który przyjechał przed czasem, związek zawodowy gołębi i rondo, na które miasto czekało całe lata.'],['Prowadząca','Zaczynamy od komunikacji.']]),
- ST('cl','Autobus linii 7 przyjechał przed czasem','PILNE',[['Prowadzący','Sensacja na przystanku: autobus linii siódmej przyjechał siedem minut przed rozkładem.'],['Prowadzący','Rzecznik przewoźnika tłumaczy, że kierowca po prostu źle odczytał zegarek, na szczęście na własną korzyść.'],['Prowadząca','Pasażerowie zdążyli już odejść, a kierowca dostał medal za punktualność. Nie wiadomo jeszcze, za którą.']]),
- BRL('pedestrians','Na żywo: przystanek, który stracił autobus','NA ŻYWO',['Jesteśmy na przystanku, gdzie jeszcze przed chwilą stał autobus. Pasażerowie mówią, że takie rzeczy się nie zdarzają, więc pewnie to sen.','Kierowca zapowiada, że jutro znów zjawi się punktualnie, czyli według rozkładu spóźniony.']),
- ST('mid','Gołębie w Pcimiu zakładają związek zawodowy','Z KRAJU',[['Prowadząca','W Pcimiu gołębie założyły związek zawodowy. Domagają się ochrony przed kruszonym chlebem i ławek bez kolców.'],['Prowadzący','Rzecznik ptaków zapowiada, że w razie braku porozumienia zorganizują strajk włoski, czyli stanie w miejscu przez cały dzień.'],['Prowadząca','Burmistrz obiecuje rozmowy, o ile gołębie przyniosą własne krzesła.']]),
- BRL('seagull2','Relacja z pcimskiego rynku','NA ŻYWO',['Stoję na pcimskim rynku. Ptaki ustawiły się w równym szeregu i patrzą na ratusz z wyrzutem.','Na transparencie czytamy: chleb tak, kruszenie nie.']),
- ST('cr','Rondo w Wąchocku nareszcie ma rondo','REGIONY',[['Prowadzący','W Wąchocku otwarto rondo, na które mieszkańcy czekali od lat. Rondo ma środek, cztery wyjazdy i pierwszeństwo zgodne z przepisami.'],['Prowadząca','Pierwszy kierowca, który przejechał nowym rondem, objechał je trzy razy, bo tak mu się spodobało.'],['Prowadzący','Urząd przypomina, że kółka dla przyjemności nie wliczają się do rozkładu.']]),
- ST('side','Cena pomidora w górę. Pomidor nie komentuje','GOSPODARKA',[['Prowadząca','Ceny warzyw ciągle idą w górę. Pomidor, który botanicznie jest jagodą, dalej nie komentuje sprawy.'],['Prowadzący','Ekonomiści przypominają, że jagoda to owoc, więc być może pomidor po prostu nie lubi pytań o pieniądze.'],['Prowadząca','Na Hali targowej sprzedawcy twierdzą, że klienci wciąż kupują, choć dłużej patrzą na wagę.']]),
- ST('over','Konkurs na najkrótszą kolejkę do okienka','CIEKAWOSTKI',[['Prowadzący','Urząd ogłosił konkurs na najkrótszą kolejkę do okienka. Wyniki zostaną ogłoszone jutro, jeśli kolejka po ich odbiór się skończy.'],['Prowadząca','Faworytem jest okienko numer cztery, do którego od godziny nikt nie stoi, bo nikt go nie widzi.'],['Prowadzący','Organizatorzy zapewniają, że wygrywa najkrótsza kolejka, a nie ta, w której ktoś najkrócej czeka.']]),
- ST('mid','Pogoda na najbliższe godziny','POGODA',[['Prowadząca',ms=>wxText(ms)],['Prowadzący','Dziękujemy. Wracamy za chwilę.']]),
- ST('crane','Dziękujemy za oglądanie','NEWS.TV',[['Prowadząca','To było wydanie główne NEWS.TV. Dziękujemy za uwagę.'],['Prowadzący','Zapraszamy do kolejnych programów i do zobaczenia.']])
-],{overlay:'news'});
-const N_NAUKA=SH('NEWS.TV – Nauka i Technika','Ciekawostki ze świata nauki i techniki w studiu 3D: ośmiornice, Słońce, banany, Wenus i pierwszy SMS.',[
- ST('wide','Nauka i technika: ciekawostki tygodnia','NAUKA',[['Prowadzący','Witamy w magazynie Nauka i Technika. Dziś mamy ciekawostki, które łatwo sprawdzić i trudno zapomnieć.'],['Prowadząca','Zaczynamy od morskiej głębiny.']]),
- ST('cl','Ośmiornica ma trzy serca','NAUKA',[['Prowadząca','Ośmiornica ma trzy serca. Dwa pompują krew przez skrzela, a trzecie rozprowadza ją po reszcie ciała.'],['Prowadzący','To tłumaczy, dlaczego ośmiornice są tak spokojne w kryzysie: mają zapas serc.']]),
- BRL('jellydiver','Pod wodą z kamerą','NAUKA',['Pod powierzchnią życie toczy się wolniej, a każda istota ma własny sposób na przetrwanie.','Ośmiornice potrafią zmieniać kolor skóry, żeby wtopić się w tło, i robią to szybciej niż my zmieniamy zdanie.']),
- ST('mid','Światło ze Słońca leci osiem minut','KOSMOS',[['Prowadzący','Światło ze Słońca dociera do Ziemi w nieco ponad osiem minut. Gdyby Słońce zgasło, przez ten czas nikt by się nie zorientował.'],['Prowadząca','Czyli patrzymy na Słońce takie, jakie było przed chwilą. Z gwiazdami jest jeszcze ciekawiej: często widzimy ich światło sprzed tysięcy lat.']]),
- BRL('nebula','Kosmiczne tło tego wydania','KOSMOS',['Na ekranie mgławica, czyli chmura gazu i pyłu, w której rodzą się nowe gwiazdy.','Kiedy patrzymy w niebo, cofamy się w czasie, bo światło potrzebuje lat, żeby do nas dotrzeć.']),
- ST('cr','Banan to jagoda, truskawka nie','BOTANIKA',[['Prowadząca','Botanicy klasyfikują banana jako jagodę, a truskawki nie. Natura nie zna naszych kategorii kuchennych.'],['Prowadzący','Z kolei wombat wytwarza odchody w kształcie sześcianów. Dzięki temu nie toczą się z kamieni i dobrze znaczą terytorium.'],['Prowadząca','Tak, to naprawdę prawda. Przyroda ma własne poczucie humoru i własną geometrię.']]),
- ST('side','Na Wenus doba trwa dłużej niż rok','PLANETY',[['Prowadzący','Na Wenus doba trwa dłużej niż rok. Planeta obraca się wokół własnej osi wolniej, niż okrąża Słońce.'],['Prowadząca','A rekiny pływają w oceanach dłużej, niż istnieją drzewa. Pierwsze rekiny pojawiły się około czterystu pięćdziesięciu milionów lat temu.']]),
- ST('mid','Pierwszy SMS wysłano w 1992 roku','TECHNIKA',[['Prowadząca','W grudniu tysiąc dziewięćset dziewięćdziesiątego drugiego roku wysłano pierwszego SMS-a. Miał treść: wesołych świąt, po angielsku.'],['Prowadzący','Kod QR wymyślono w tysiąc dziewięćset dziewięćdziesiątym czwartym roku w Japonii, żeby oznaczać części samochodowe.'],['Prowadząca','A pierwsza strona internetowa powstała w CERN na początku lat dziewięćdziesiątych. Dziś to nasze główne okno na świat, choć nadal bywa zatkane reklamami.']]),
- BRL('pcb','Z laboratorium','TECHNIKA',['Płytka drukowana to mapa miedzianych ścieżek, którymi biegnie prąd. W każdym telefonie znajduje się taka mapa, tylko mniejsza niż linie metra.']),
- ST('crane','Do zobaczenia','NEWS.TV',[['Prowadzący','To było wszystko na dziś. Pamiętajcie: ciekawość jest darmowa.'],['Prowadząca','Dziękujemy za oglądanie NEWS.TV.']])
-],{overlay:'news'});
-const N_SPORT=SH('NEWS.TV – Sport, Kultura i Pogoda','Wieczorny serwis: wyniki ligi okręgowej, kultura i prognoza pogody w studiu 3D.',[
- ST('wide','Sport, kultura i pogoda','SERWIS',[['Prowadząca','Dobry wieczór. W serwisie wieczornym: sport, kultura i pogoda.'],['Prowadzący','Zaczynamy od boisk.']]),
- ST('cl','Liga Okręgowa: wyniki','SPORT',[['Prowadzący',ms=>{const d=Math.floor(ms/864e5),r=i=>Math.floor(hr(d*9+i)*5);return 'Liga Okręgowa. '+SPORT_T[0]+' kontra '+SPORT_T[1]+': '+r(0)+' do '+r(50)+'. '+SPORT_T[2]+' kontra '+SPORT_T[3]+': '+r(1)+' do '+r(51)+'.'}],['Prowadząca','Kibice dopingowali, sędzia był, a piłka, według relacji, też.']]),
- BRL('coaster','Adrenalina bez wychodzenia z domu','SPORT',['Ekstremalne sporty mają jedną zaletę: widz wszystko przeżywa wygodnie, z kanapy.','Na ekranie kolejka górska, na którą wsiadłoby wielu zawodników, gdyby ktoś im wyjaśnił, że to sport.']),
- ST('mid','Mistrzostwa w stawianiu kroków','SPORT',[['Prowadząca','W konkurencji stawiania kroków złoto zdobył zawodnik, który zrobił pierwszy krok. Pozostali nadal się rozgrzewają.'],['Prowadzący','Sędziowie przyznali dodatkowe punkty za styl, czyli za to, że ktoś nie nadepnął nikomu na nogę.']]),
- ST('cr','Premiera: film o spóźnionym autobusie','KULTURA',[['Prowadzący','W kinach premiera filmu o autobusie, który spóźnił się na własną premierę. Krytycy piszą, że to komedia o punktualności, ale bez puenty na czas.'],['Prowadząca','Reżyser zapowiada drugą część, o ile pierwsza zdąży dojechać do widzów.']]),
- BRL('climber','Wspinaczka po kulturze','KULTURA',['Kultura jest jak ściana wspinaczkowa: im wyżej, tym więcej widać, ale tym mniej wiadomo, jak zejść.']),
- ST('mid','Prognoza pogody','POGODA',[['Prowadząca',ms=>wxText(ms)],['Prowadzący','Dla porządku: prognozy są generowane lokalnie, więc parasol warto mieć zawsze.']]),
- ST('crane','To był serwis wieczorny','NEWS.TV',[['Prowadząca','To był serwis wieczorny NEWS.TV. Dziękujemy za uwagę.'],['Prowadzący','Dobranoc, i do zobaczenia.']])
-],{overlay:'news'});
 
-/* ───────── więcej filmów 3D ───────── */
-Object.assign(CV,{'Strażnik':[.65,.95],Detektyw:[.6,.9]});
-const LKC={chef:{skin:'#e8b98f',shirt:'#f8fafc',pants:'#334155',hair:'#3b2a1a',hat:'chef'},kas:{skin:'#e8b98f',shirt:'#e66b9a',pants:'#3b4a7a',hair:'#7a4a1b',lh:1},bab:{skin:'#f0c8a0',shirt:'#b5454b',pants:'#6b4c3b',hair:'#d8d8d8',gl:1,lh:1},rng:{skin:'#e8b98f',shirt:'#3f6b3a',pants:'#5a4a2e',hair:'#4a2f1b',hat:'rng',beard:1},hen:{skin:'#e8b98f',shirt:'#2f6f4e',pants:'#2b2f3a',hair:'#3a2a1a',hat:'cap'},det:{skin:'#e8b98f',shirt:'#6b4f2f',pants:'#2b2b2b',hair:'#2b1b0e',hat:'top'},rom:{skin:'#e8b98f',shirt:'#7c2d12',pants:'#1f2937',hair:'#2b1b0e'}};
-const FILM_KUCH=FILM('Szef Roman: Naleśniki w Trzech Krokach (animacja 3D)','Lekcja gotowania w 3D: ciasto, patelnia i nadzienie, czyli jak zrobić naleśniki, które wychodzą.',[
- SCN('3d','interior',[K3('Roman',-1.5,-5.2,.15,LKC.chef),K3('Kasia',1.5,-5.2,-.15,LKC.kas)],[
-  ['Narrator','Karczma Naleśnikarnia. Dziś szef kuchni Roman pokaże, jak zrobić naleśniki w trzech krokach.'],
-  ['Roman','Krok pierwszy: ciasto. Na szklankę mąki bierzemy szklankę mleka, jedno jajko, szczyptę soli i łyżkę oleju.'],
-  ['Kasia','Wiele osób robi z tego gęstą kluchę. Jak tego uniknąć?'],
-  ['Roman','Mieszamy najpierw mąkę z jajkiem, potem powoli dolewamy mleko, żeby nie było grudek. Gotowe ciasto ma być jak gęsta śmietanka.'],
-  ['Kasia','A czy ciasto musi odpocząć?'],
-  ['Roman','Tak. Kwadrans do pół godziny, żeby mąka napęczniała. Naleśniki są wtedy delikatniejsze.']],{title:'Szef Roman',sub:'Naleśniki w trzech krokach · animacja 3D',loc:'Karczma Naleśnikarnia',cam:{c:[0,1.8,-4],d:[8.5,6.5],yaw:[-.3,.2],pitch:.16}}),
- SCN('3d','interior',[K3('Roman',2,-6.3,0,LKC.chef),K3('Kasia',4.4,-6.3,-.2,LKC.kas)],[
-  ['Roman','Krok drugi: patelnia. Musi być dobrze rozgrzana, ale nie dymiąca. Wlewamy cienką warstwę ciasta i obracamy patelnię, żeby rozlało się równo.'],
-  ['Kasia','A kiedy przewracać?'],
-  ['Roman','Gdy brzegi się zetną, a środek przestanie błyszczeć. Zwykle po minucie. Pierwszy naleśnik wychodzi najgorzej, to tradycja.'],
-  ['Kasia','Dlatego pierwszy dostaje kot Filemon.'],
-  ['Roman','Dokładnie tak.']],{cam:{c:[3.2,1.9,-6.4],d:[7.5,5.5],yaw:[.2,-.15],pitch:.1}}),
- SCN('3d','interior',[K3('Roman',-1.5,-5.2,.15,LKC.chef),K3('Kasia',1.5,-5.2,-.15,LKC.kas)],[
-  ['Roman','Krok trzeci: nadzienie. Ser z cukrem, dżem, jabłka z cynamonem albo, dla odważnych, wszystko naraz.'],
-  ['Kasia','Na tablicy w karczmie jest motto miasta po łacinie.'],
-  ['Roman','Plus quam domum laganorum perdere possumus. Nie tylko naleśniki potrafimy spartaczyć. Ale tym razem się udało.'],
-  ['Narrator','I tak powstał naleśnik idealny. Smacznego, Zembaczyn!']],{cam:{c:[0,1.8,-4],d:[6,8],yaw:[.3,-.2],pitch:.15}})
-],{age:0});
-const FILM_LAS=FILM('Straż Leśna: Dzień w Lesie (animacja 3D)','Edukacyjna animacja przyrodnicza: leśny internet, bezpieczne ognisko, orientacja w terenie i nocne zwierzęta.',[
- SCN('3d','forest',[K3('Strażnik',-1.4,0,1.1,LKC.rng),K3('Ola',1.2,.4,-1.1,LK.ola)],[
-  ['Narrator','Las pod Zembaczynem, poranek. Strażnik leśny Borys prowadzi lekcję przyrody dla Oli.'],
-  ['Ola','Panie Borysie, to prawda, że drzewa ze sobą rozmawiają?'],
-  ['Strażnik','Można tak powiedzieć. Pod ziemią drzewa łączy sieć grzybni, nazywana leśnym internetem. Przez nią wymieniają substancje odżywcze.'],
-  ['Ola','Czyli las ma Wi-Fi?'],
-  ['Strażnik','Ma coś lepszego: zasięg bez roamingu.']],{title:'Straż Leśna',sub:'Dzień w Lesie · animacja 3D',loc:'Las pod Zembaczynem',cam:{c:[0,1.4,0],d:[8,6.5],yaw:[-.4,.2],pitch:.2}}),
- SCN('3d','forest',[K3('Strażnik',2.2,-.2,-1.2,LKC.rng),K3('Ola',4.4,.4,-1.8,LK.ola)],[
-  ['Strażnik','Zasada pierwsza: ognisko palimy tylko w wyznaczonym miejscu. Po zakończeniu zalewamy je wodą, aż przestanie syczeć, i mieszamy popiół z ziemią.'],
-  ['Ola','A jak się nie zgubić?'],
-  ['Strażnik','Mech nie rośnie tylko od północy, więc nie jest niezawodnym kompasem. Lepiej mieć mapę i naładowany telefon.'],
-  ['Ola','A śmieci?'],
-  ['Strażnik','Zabieramy ze sobą. Skórka od banana rozkłada się całymi tygodniami, a czasem miesiącami.']],{cam:{c:[3,1.2,-.6],d:[7,5.5],yaw:[.7,.3],pitch:.14}}),
- SCN('3d','forest',[K3('Strażnik',-1.4,0,.9,LKC.rng),K3('Ola',1.2,.4,-1.1,LK.ola)],[
-  ['Ola','A co robią zwierzęta w nocy?'],
-  ['Strażnik','Sowy polują, bo mają doskonały słuch, a ich lot jest prawie bezgłośny. Dzięki temu myszy ich nie słyszą.'],
-  ['Ola','A jeśli spotkam dzika?'],
-  ['Strażnik','Zachowaj spokój, nie krzycz i wycofaj się powoli. Nigdy nie wchodź między lochę a młode.'],
-  ['Narrator','Lekcja się skończyła, a las szumiał dalej. Ola obiecała, że zostawi w nim tylko ślady butów.']],{cam:{c:[0,1.5,0],d:[6,8.5],yaw:[.2,-.5],pitch:.22}})
-],{age:0});
-const FILM_KOSM=FILM('Kosmiczny Autobus ZKM (animacja 3D)','Komedia science fiction: kierowca Heniek prowadzi autobus ZKM na Księżyc i opowiada o odległościach, ciszy w próżni i rozkładzie jazdy w kosmosie.',[
- SCN('3d','space',[K3('Heniek',-1.6,-1.6,.5,LKC.hen,{float:1}),K3('Ola',1.6,-1.6,-.5,LK.ola,{float:1})],[
-  ['Narrator','Linia kosmiczna jeden: Zembaczyn, Księżyc. Kierowca Heniek prowadzi autobus ZKM po orbicie.'],
-  ['Heniek','Szanowni pasażerowie, następny przystanek: Księżyc. Odległość to około trzystu osiemdziesięciu czterech tysięcy kilometrów.'],
-  ['Ola','A ile to potrwa?'],
-  ['Heniek','Według rozkładu pół dnia, według kosmosu około trzech dni. Droga jest dłuższa, niż pokazuje mapa.']],{title:'Kosmiczny Autobus ZKM',sub:'animacja 3D · linia kosmiczna jeden',loc:'Orbita okołoziemska',cam:{c:[0,.8,-2],d:[10,8],yaw:[.35,-.15],pitch:.12}}),
- SCN('3d','space',[K3('Heniek',-1.6,-1.6,.4,LKC.hen,{float:1}),K3('Ola',1.6,-1.6,-.4,LK.ola,{float:1})],[
-  ['Ola','Dlaczego nie słychać silnika?'],
-  ['Heniek','W próżni nie ma powietrza, więc nie ma dźwięku. W kosmosie nikt nie usłyszy, że się spóźniasz.'],
-  ['Ola','A światło z Księżyca?'],
-  ['Heniek','Dociera do Ziemi w nieco ponad sekundę. Autobusowi zajmuje to znacznie dłużej.']],{cam:{c:[0,.6,-2],d:[8,6],yaw:[-.3,.2],pitch:.1}}),
- SCN('3d','space',[K3('Heniek',-1.6,-1.6,.4,LKC.hen,{float:1}),K3('Ola',1.6,-1.6,-.4,LK.ola,{float:1})],[
-  ['Ola','A gdybyśmy jechali na Marsa?'],
-  ['Heniek','To podróż na miesiące, więc rozkład byłby tylko orientacyjny. Za to można by sprawdzić go w E-Sterowniku bez odświeżania danych.'],
-  ['Narrator','Autobus minął pas asteroid i zbliżył się do przystanku na Księżycu.'],
-  ['Heniek','Dziękujemy za wspólną podróż. Pamiętajcie o skasowaniu biletu, nawet w stanie nieważkości.']],{cam:{c:[0,.8,-3],d:[7,11],yaw:[.5,-.4],pitch:.14}})
-],{age:0});
-const FILM_WIG=FILM('Wigilia w Karczmie (animacja 3D)','Świąteczna animacja 3D: pierwsza gwiazdka, opłatek, dwanaście potraw i puste miejsce przy stole.',[
- SCN('3d','interior',[K3('Babcia',-2.4,-5.2,.25,LKC.bab),K3('Kasia',0,-5.2,0,LKC.kas),K3('Roman',2.4,-5.2,-.25,LKC.rom)],[
-  ['Narrator','Wigilia w Karczmie Naleśnikarnia. Za oknem śnieg, na stole biały obrus, a pod nim, według tradycji, odrobina siana.'],
-  ['Babcia','Zanim siądziemy do stołu, wypatrujemy pierwszej gwiazdki.'],
-  ['Kasia','Babciu, widzę! To chyba samolot.'],
-  ['Roman','To na pewno gwiazdka. Samoloty nie mają takiego charakteru.']],{title:'Wigilia w Karczmie',sub:'animacja 3D · świąteczna',loc:'Karczma Naleśnikarnia',cam:{c:[0,1.8,-4],d:[9,7],yaw:[-.25,.25],pitch:.16}}),
- SCN('3d','interior',[K3('Babcia',-2.4,-5.2,.25,LKC.bab),K3('Kasia',0,-5.2,0,LKC.kas),K3('Roman',2.4,-5.2,-.25,LKC.rom)],[
-  ['Babcia','Teraz opłatek. Łamiemy się nim i składamy sobie życzenia.'],
-  ['Kasia','Życzę ci, babciu, żeby w nowym roku autobus przyjeżdżał punktualnie.'],
-  ['Babcia','A ja życzę tobie, żeby naleśniki zawsze wychodziły.'],
-  ['Roman','A ja życzę wszystkim, żeby motto miasta nigdy nie okazało się prawdą.']],{cam:{c:[0,1.9,-5],d:[5.5,4],yaw:[.3,-.3],pitch:.1}}),
- SCN('3d','interior',[K3('Babcia',-2.4,-5.2,.25,LKC.bab),K3('Kasia',0,-5.2,0,LKC.kas),K3('Roman',2.4,-5.2,-.25,LKC.rom)],[
-  ['Babcia','Na stole dwanaście potraw: barszcz z uszkami, pierogi, ryba, kapusta z grzybami i makowiec.'],
-  ['Kasia','A to puste miejsce przy stole?'],
-  ['Babcia','Dla niespodziewanego gościa. Tak nakazuje tradycja.'],
-  ['Roman','Tradycja nie mówi, że gość nie może być kotem.'],
-  ['Narrator','Zaśpiewano kolędy, a w oknie zaświeciła się pierwsza gwiazdka. Wesołych Świąt!']],{cam:{c:[0,1.8,-4],d:[8,10],yaw:[.2,-.35],pitch:.2}})
-],{age:0});
-const FILM_DET=FILM('Detektyw Ratusz: Sprawa Skradzionego Rozkładu (animacja 3D)','Komedia kryminalna 3D: z gabloty przy Ratuszu znika rozkład jazdy, a trop prowadzi na Halę targową.',[
- SCN('3d','town',[K3('Detektyw',-1.4,0,1.1,LKC.det),K3('Dyspozytor',1.4,0,-1.1,LK.dys)],[
-  ['Narrator','Zembaczyn, poranek. Z gabloty przy Ratuszu zniknął rozkład jazdy. Sprawę prowadzi detektyw Ratusz.'],
-  ['Dyspozytor','Detektywie, ktoś zdarł rozkład razem z ramką. Zostały tylko cztery gwoździe.'],
-  ['Detektyw','Cztery gwoździe, jeden ślad i zero rozkładu. To robota kogoś, kto lubi punktualność, ale nie lubi czekać.']],{title:'Detektyw Ratusz',sub:'Sprawa Skradzionego Rozkładu · animacja 3D',loc:'Przy Ratuszu',cam:{c:[0,1.4,0],d:[8,6.5],yaw:[-.35,.3],pitch:.2}}),
- SCN('3d','townNight',[K3('Detektyw',-1.4,0,1.0,LKC.det),K3('Dyspozytor',1.4,.4,-1.0,LK.dys),K3('Pan z mapą',0,-2.6,0,LK.map)],[
-  ['Detektyw','Ślady prowadzą do Hali targowej. Pięćdziesiąt siedem bloków od Ratusza, zgodnie z mapą.'],
-  ['Pan z mapą','Ja nic nie zrobiłem. Chciałem tylko sprawdzić, o której mam autobus.'],
-  ['Dyspozytor','Zabrał pan cały rozkład, żeby sprawdzić jedną godzinę?'],
-  ['Pan z mapą','Na gablocie była kolejka.']],{cam:{c:[0,1.4,-1],d:[8,6],yaw:[.5,-.2],pitch:.18}}),
- SCN('3d','town',[K3('Detektyw',-1.4,0,1.0,LKC.det),K3('Dyspozytor',1.4,0,-1.0,LK.dys)],[
-  ['Detektyw','Sprawa zamknięta. Rozkład wraca na miejsce, a nowe rozkłady obowiązują od ósmego września.'],
-  ['Dyspozytor','Można je też sprawdzić w internecie, według linii albo przystanku.'],
-  ['Detektyw','Szkoda, że nie wpadłem na to wcześniej.'],
-  ['Narrator','Koniec. Detektyw Ratusz wraca do domu autobusem, oczywiście spóźnionym.']],{fx:'confetti',cam:{c:[0,1.4,0],d:[6.5,9],yaw:[.35,-.35],pitch:.2}})
-],{age:12});
-const NEWSTICK=NEWS.concat(['Ośmiornica ma trzy serca','Światło ze Słońca leci do Ziemi ponad osiem minut','Banan to botanicznie jagoda','Na Wenus doba trwa dłużej niż rok','Pierwszy SMS: wesołych świąt, 1992 rok']);
 
-/* ───────── logotypy marek w reklamach ───────── */
-const SHPS={circle:c=>`<circle cx="50" cy="50" r="48" fill="${c}"/>`,round:c=>`<rect x="3" y="3" width="94" height="94" rx="24" fill="${c}"/>`,hex:c=>`<polygon points="50,2 94,26 94,74 50,98 6,74 6,26" fill="${c}"/>`,shield:c=>`<path d="M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z" fill="${c}"/>`,diamond:c=>`<polygon points="50,2 98,50 50,98 2,50" fill="${c}"/>`,tag:c=>`<path d="M6 20Q6 6 20 6H62L96 50 62 94H20Q6 94 6 80Z" fill="${c}"/>`};
-const ICS={
- umbrella:c=>`<path d="M16 54Q50 4 84 54Z" fill="#fff"/><path d="M50 54V78Q50 88 40 86" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
- flower:c=>`<circle cx="50" cy="50" r="9" fill="#fff"/>`+[0,72,144,216,288].map(a=>`<ellipse cx="50" cy="28" rx="9" ry="14" fill="#fff" transform="rotate(${a} 50 50)"/>`).join(''),
- hand:c=>`<path d="M30 70V44Q30 38 36 38T42 44V32Q42 26 48 26T54 32V30Q54 24 60 24T66 30V34Q66 28 72 30T76 38V62Q76 78 60 82H48Q30 80 30 70Z" fill="#fff"/>`,
- palm:c=>`<path d="M50 84V46" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M50 46Q30 30 16 40M50 46Q70 30 84 40M50 46Q38 22 28 20M50 46Q62 22 72 20" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>`,
- cup:c=>`<path d="M24 38H70V58Q70 78 47 78T24 58Z" fill="#fff"/><path d="M70 44H78Q86 44 86 52T76 62H70" stroke="#fff" stroke-width="5" fill="none"/><path d="M38 30Q34 22 40 16M52 30Q48 22 54 16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>`,
- star:c=>`<polygon points="50,14 60,40 88,40 66,57 74,84 50,68 26,84 34,57 12,40 40,40" fill="#fff"/>`,
- rake:c=>`<path d="M50 18V62" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M26 62H74M30 62V84M42 62V84M54 62V84M66 62V84" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
- book:c=>`<path d="M16 28Q34 20 50 30Q66 20 84 28V76Q66 68 50 78Q34 68 16 76Z" fill="#fff"/><path d="M50 30V78" stroke="${c}" stroke-width="3"/>`,
- planet:c=>`<circle cx="50" cy="50" r="22" fill="#fff"/><ellipse cx="50" cy="52" rx="40" ry="11" fill="none" stroke="#fff" stroke-width="5" transform="rotate(-20 50 52)"/>`,
- cat:c=>`<path d="M26 82V44L34 20 46 36H54L66 20 74 44V82Z" fill="#fff"/><circle cx="42" cy="56" r="4" fill="${c}"/><circle cx="58" cy="56" r="4" fill="${c}"/>`,
- leaf:c=>`<path d="M20 78Q16 30 78 20Q84 70 28 80Z" fill="#fff"/><path d="M26 74Q46 50 70 30" stroke="${c}" stroke-width="3" fill="none"/>`,
- lotus:c=>`<path d="M50 80Q30 70 26 46Q42 52 50 70Q58 52 74 46Q70 70 50 80Z" fill="#fff"/><path d="M50 70Q40 50 50 28Q60 50 50 70Z" fill="#fff"/>`,
- pancake:c=>`<ellipse cx="50" cy="68" rx="34" ry="10" fill="#fff"/><ellipse cx="50" cy="55" rx="34" ry="10" fill="#fff" opacity=".85"/><ellipse cx="50" cy="42" rx="34" ry="10" fill="#fff"/><rect x="46" y="22" width="8" height="10" rx="3" fill="#fff"/>`,
- crate:c=>`<rect x="20" y="38" width="60" height="42" rx="4" fill="#fff"/><path d="M20 52H80M20 66H80" stroke="${c}" stroke-width="3"/><circle cx="34" cy="28" r="9" fill="#fff"/><circle cx="52" cy="26" r="9" fill="#fff"/><circle cx="68" cy="29" r="8" fill="#fff"/>`,
- carpet:c=>`<rect x="18" y="26" width="64" height="44" fill="#fff"/><rect x="26" y="34" width="48" height="28" fill="none" stroke="${c}" stroke-width="3"/><path d="M18 70V82M30 70V82M42 70V82M54 70V82M66 70V82M78 70V82" stroke="#fff" stroke-width="4"/>`,
- bus:c=>`<rect x="16" y="28" width="68" height="40" rx="8" fill="#fff"/><rect x="24" y="36" width="14" height="12" fill="${c}"/><rect x="43" y="36" width="14" height="12" fill="${c}"/><rect x="62" y="36" width="14" height="12" fill="${c}"/><circle cx="32" cy="72" r="7" fill="#fff"/><circle cx="68" cy="72" r="7" fill="#fff"/>`,
- sun:c=>`<circle cx="50" cy="50" r="16" fill="#fff"/><path d="M50 14V26M50 74V86M14 50H26M74 50H86M24 24L32 32M68 68L76 76M24 76L32 68M68 32L76 24" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
- chip:c=>`<rect x="30" y="30" width="40" height="40" rx="6" fill="#fff"/><rect x="40" y="40" width="20" height="20" fill="${c}"/><path d="M38 22V30M50 22V30M62 22V30M38 70V78M50 70V78M62 70V78M22 38H30M22 50H30M22 62H30M70 38H78M70 50H78M70 62H78" stroke="#fff" stroke-width="4"/>`,
- bag:c=>`<path d="M26 40H74L78 84H22Z" fill="#fff"/><path d="M38 40V32Q38 20 50 20T62 32V40" fill="none" stroke="#fff" stroke-width="6"/>`,
- gull:c=>`<path d="M10 52Q28 24 50 50Q72 24 90 52Q72 42 50 62Q28 42 10 52Z" fill="#fff"/>`,
- plane:c=>`<path d="M50 14L58 40 90 58V66L58 56 56 76 66 84V90L50 86 34 90V84L44 76 42 56 10 66V58L42 40Z" fill="#fff"/>`,
- anchor:c=>`<circle cx="50" cy="24" r="8" fill="none" stroke="#fff" stroke-width="6"/><path d="M50 32V82M30 48H70M20 62Q28 82 50 82T80 62" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
- flame:c=>`<path d="M50 14Q70 38 70 58Q70 82 50 84T30 58Q30 44 42 34Q42 48 50 50Q56 38 50 14Z" fill="#fff"/>`,
- pyramid:c=>`<polygon points="50,18 88,80 12,80" fill="#fff"/><path d="M50 18V80" stroke="${c}" stroke-width="3"/>`,
- towers:c=>`<rect x="22" y="34" width="22" height="50" fill="#fff"/><rect x="52" y="22" width="26" height="62" fill="#fff"/><path d="M28 44H38M28 56H38M28 68H38M58 34H72M58 48H72M58 62H72" stroke="${c}" stroke-width="4"/>`,
- parking:c=>`<rect x="24" y="18" width="52" height="64" rx="10" fill="#fff"/><text x="50" y="68" font-family="Arial Black,Arial" font-size="52" text-anchor="middle" fill="${c}">P</text>`,
- cart:c=>`<path d="M14 24H28L38 62H74L82 36H32" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="42" cy="76" r="6" fill="#fff"/><circle cx="68" cy="76" r="6" fill="#fff"/>`,
- building:c=>`<rect x="30" y="16" width="40" height="68" fill="#fff"/><path d="M38 28H46M54 28H62M38 42H46M54 42H62M38 56H46M54 56H62" stroke="${c}" stroke-width="5"/><rect x="44" y="68" width="12" height="16" fill="${c}"/>`,
- bed:c=>`<rect x="14" y="52" width="72" height="16" rx="4" fill="#fff"/><rect x="14" y="36" width="10" height="46" fill="#fff"/><rect x="76" y="48" width="10" height="34" fill="#fff"/><rect x="30" y="42" width="22" height="10" rx="5" fill="#fff"/>`
-};
-let LGID=0;
-const mkLogo=(sp,ic,sh)=>{const id='lg'+(LGID++);return`<svg viewBox="0 0 100 100"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${sp.c[0]}"/><stop offset="1" stop-color="${sp.c[1]}"/></linearGradient></defs>${SHPS[sh]('url(#'+id+')')}${ICS[ic](sp.c[0])}</svg>`};
-const LOGOS={storm:['umbrella','circle'],flowers:['flower','circle'],sandhand:['hand','round'],stones:['palm','hex'],cozy:['cup','round'],xmas:['star','shield'],leaves:['rake','hex'],books:['book','shield'],stars:['planet','circle'],kot:['cat','round'],sal:['leaf','circle'],spa2:['lotus','circle'],
- nal:['pancake','round'],hala:['crate','hex'],dyw:['carpet','round'],zkm:['bus','circle'],plaza:['sun','circle'],ogrod:['flower','hex'],zai:['chip','round'],elytra:['bag','tag'],mewa:['gull','circle'],lot:['plane','hex'],port:['anchor','circle'],huta:['flame','shield'],piram:['pyramid','diamond'],tow:['towers','round'],parkpod:['parking','round'],dix:['cart','tag'],korolin:['building','shield'],cobus:['bed','round']};
-Object.assign(ZSP,{kfc:SPOTS.kfc,mcd:SPOTS.mcd,tesco:SPOTS.tesco,carrefour:SPOTS.carrefour,pip:SPOTS.pip,pp:SPOTS.pip,auchan:SPOTS.auchan,pko:SPOTS.pko});
-for(const[k,v]of Object.entries(LOGOS))for(const M of[SPOTS,ZSP])if(M[k]&&!M[k].logo)M[k].logo=mkLogo(M[k],v[0],v[1]);
 
-const CH=[
- {n:1,name:'TV Jeden',bed:true,voice:{rate:1,pitch:1},logo:L('lg-box','--c:#d9261c','<b>1</b><i>TV JEDEN</i>'),items:[
-  SH('Magazyn Podróżniczy: Świat z Okna','Reportaże z najpiękniejszych zakątków świata. Czyta lektor.',SGs('dubai','banff','alps','lake','mtnsunset')),
-  ADS(['kfc','storm','kot']),IDENT(),PRM(),
-  SH('Dokument: Wielka Woda','Wodospady, rzeki i oceany – filmowa podróż śladem wody.',SGs('waterfall1','waterfall2','ocean','cliffwaves')),
-  ADS(['tesco','cozy','pko']),
-  G_EGIPT,FILM_DET,G_TECH,FILM_KUCH,PRM(),IDENT(),
-  ADS(['mcd','stones','books']),
-  SH('Cztery Pory Roku','Wiosna, lato, jesień i zima w kilku minutach.',SGs('cherry','meadow','leaves','snowforest')),
-  G_KUCH]},
- {n:2,name:'TV Dwa',bed:true,voice:{rate:1,pitch:.9},logo:L('lg-two','','<b>TV</b><span>DWA</span>'),items:[
-  SH('Przyroda Bez Tajemnic','Ptaki, żółwie i konie – natura w kilku obrazach.',SGs('bird','turtle','gull','horses','seabirds')),
-  ADS(['carrefour','books','stars']),IDENT(),PRM(),
-  G_ZWIERZ,G_WIEW,PRM(),IDENT(),
-  ADS(['auchan','xmas','kot']),
-  G_ADR,FILM_LAS,FILM_KOSM,
-  SH('Poranek w Lesie','Od świtu do pełni dnia w lesie.',SGs('sunrise','forest2','mystic','dewfield','oldforest')),
-  ADS(['pip','sal','storm'])]},
- {n:3,name:'Kino Cztery',cls:'cinema',bed:true,moods:['epic','calm'],voice:{rate:.85,pitch:.75},logo:L('lg-kino','','<span>KINO</span><b>4</b>'),items:[
-  SH('Kino Nocne: Zorza','Poetycka opowieść o niebie nocą.',SGs('aurora','stars','fogmtn','mtnsunset'),{age:12}),
-  ADS(['pko','cozy','stones']),IDENT(),PRM(),
-  R_MOON,FILM_DET,
-  PRM(),IDENT(),ADS(['mcd','leaves','spa2']),
-  SH('Kino Wieczorne: Złota Godzina','Seans o ostatnich promieniach dnia.',SGs('sunset','golden','beach','cliffwaves'),{age:12}),
-  ADS(['kfc','kot','xmas'])]},
- {n:4,name:'Relaks 24',bed:true,moods:['calm'],voice:{rate:.8,pitch:.9},logo:L('lg-relax','','<span>RELAKS</span><b>24</b>'),items:[
-  SH('Kominek i Deszcz','Dla tych, którzy potrzebują pięciu minut ciszy.',SGs('cozy','ink','riverleaves','stars')),
-  G_SWIETA,FILM_WIG,
-  SH('Woda i Spokój','Szum wody w trybie slow.',SGs('waterfall1','waterfall3','lake','byron')),
-  ADS(['auchan','cozy','spa2']),IDENT(),PRM(),
-  G_SPA,FILM_LAS,PRM(),IDENT(),ADS(['tesco','kot','sal'])]},
- {n:5,name:'Dobranocka',bed:true,moods:['calm','fun'],voice:{rate:.85,pitch:1.15},logo:L('lg-baj','',baj('DOBRANOC')),items:[
-  SH('Dobranocka: Cichy Las','Opowieść na dobranoc dla małych i dużych.',SLEEP,{age:7}),
-  PRM(),IDENT(),ADS(['mcd','flowers','xmas']),
-  FILM_LEO,
-  ADS(['carrefour','kot','sal']),IDENT(),PRM(),
-  G_DOBR,FILM_KOSM,FILM_WIG,
-  SH('Dobranocka: Wielki Księżyc','Kolejna opowieść, jeszcze spokojniejsza.',[SG('aurora',['Dziś niebo ma zieloną piżamę.','Śpij, a ono będzie tańczyć dla Ciebie.']),SG('lake',['Jezioro już poszło spać.','Cicho, tylko cicho.']),SG('stars',['Dobranoc, gwiazdki.','Do jutra.'])],{age:7})]},
- {n:6,name:'NEWS.TV',bed:true,bedVol:.12,moods:['epic'],voice:{rate:1.1,pitch:1},ticker:NEWSTICK,logo:L('lg-news','','<b>NEWS</b><i>.TV</i>'),items:[N_MAIN,N_NAUKA,N_SPORT]},
- {n:7,name:'Telezakupy Max',bed:true,bedVol:.3,moods:['fun'],voice:{rate:1.2,pitch:1.25},logo:L('lg-shop','','<span>TELEZAKUPY</span><b>MAX</b>'),items:[
-  SH('Cuda do Domu','Okazje dnia, których nikt nie planował kupować.',mkShop(0),{overlay:'shop'}),
-  SH('Kuchnia Bez Granic','Garnki, patelnie i noże. Wszystko w zestawie.',mkShop(3),{overlay:'shop'}),
-  SH('Sen Idealny','Poduszki, kołdry i inne obietnice.',mkShop(6),{overlay:'shop'})]},
- {n:8,name:'Pogoda 24',bed:true,bedVol:.22,moods:['calm','jazz'],voice:{rate:1.05,pitch:1.1},logo:L('lg-meteo','','<svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#fc3"/><g stroke="#fc3" stroke-width="2"><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2"/></g></svg><span>POGODA</span><b>24</b>'),items:[
-  GEN('weather',1800,'Pogoda na żywo','Prognoza dla największych miast. Czyta lektor.'),
-  GEN('weather',1800,'Pogoda – serwis','Temperatura, zachmurzenie i opady.')]},
- {n:9,name:'Telegazeta',bed:true,bedVol:.2,moods:['jazz','fun'],logo:L('lg-tg','','TELEGAZETA'),items:[GEN('teletext',3600,'Telegazeta','Wiadomości, sport, horoskop i program TV – strony zmieniają się same.')]},
- {n:10,name:'Radio Fala',voice:{rate:1.05,pitch:1.1},logo:L('lg-radio','','<span>RADIO</span><b>FALA</b>'),items:[GEN('radio',3600,'Fala Non-Stop','Muzyka bez przerwy. Zapowiada lektor.')]},
- {n:11,name:'Retro TV',cls:'retro',bed:true,moods:['jazz','fun'],voice:{rate:.9,pitch:.7},logo:L('lg-retro','','RETRO <i>TV</i>'),items:[
-  R_CHEV,
-  ADS(['carrefour','xmas','sandhand']),IDENT(),PRM(),
-  SH('Z archiwum: Kronika Przyrody','Archiwalny zapis z magnetowidu. Jakość jak ze snu.',SGs('meadow','cherry','mystic','seabirds')),
-  PRM(),IDENT(),ADS(['kfc','flowers','kot']),
-  R_DUCK,
-  ADS(['pko','storm','cozy']),
-  SH('Z archiwum: Wielka Woda (1987)','Nostalgiczna powtórka. Kaseta lekko zjedzona.',SGs('waterfall2','gull','turtle'))]},
- {n:12,name:'TV Zembaczyn',cls:'zem',bed:true,voice:{rate:1,pitch:.95},ticker:ZTICK,logo:L('lg-zem','','<i>Z</i><span>TV ZEMBACZYN</span>'),dayparts:[
-  {from:6,to:9,name:'Pasmo poranne',items:[Z_DD,ZADS(['nal','kfc','hala','zkm']),IDENT(),PRM(),Z_KAWA,FILM_LAS,Z_INFO1,PRM(),IDENT(),ZADS(['mcd','plaza','ogrod','cobus']),Z_SWIAT]},
-  {from:9,to:12,name:'Pasmo komunikacyjne ZKM',items:[Z_LINIE,Z_ES,ZADS(['tesco','zkm','parkpod','elytra']),IDENT(),PRM(),Z_HIS,FILM_KOS,PRM(),IDENT(),ZADS(['hala','dyw','pip']),Z_SPAC]},
-  {from:12,to:14,name:'Pasmo obiadowe',items:[Z_NAL,ZADS(['nal','pko','ogrod','huta']),IDENT(),PRM(),Z_ATL,FILM_KUCH,Z_KRAJ,PRM(),IDENT(),ZADS(['carrefour','zai','piram','korolin']),Z_ZAKUPY]},
-  {from:14,to:17,name:'Pasmo serialowe i animacji',items:[Z_NL1,ZADS(['nal','mewa','plaza']),IDENT(),PRM(),Z_DL1,FILM_NIK,PRM(),IDENT(),ZADS(['auchan','elytra','zkm','lot']),Z_NL2,ZADS(['dix','pip','cobus']),FILM_RYS,Z_DL2]},
-  {from:17,to:19,name:'Magazyn miejski',items:[Z_SPAC,Z_KRAJ,ZADS(['dyw','huta','hala']),IDENT(),PRM(),Z_PORT,FILM_BRY,FILM_DET,PRM(),IDENT(),ZADS(['port','lot','zai']),Z_ZAKUPY]},
-  {from:19,to:20,name:'Wiadomości i pogoda',items:[Z_INFO1,ZADS(['kfc','nal','parkpod','piram']),IDENT(),PRM(),Z_INFO2,PRM(),IDENT(),ZADS(['korolin','dix'])]},
-  {from:20,to:23,name:'Prime time: seriale i animacje',items:[FILM_RADNI,ZADS(['nal','hala']),FILM_RADNI2,ZADS(['zkm','pip']),FILM_RADNI3,ZADS(['kfc','dyw']),FILM_RADNI4,ZADS(['nal','zkm']),Z_MZ1,ZADS(['tow','zai','nal']),IDENT(),PRM(),FILM_MZ,Z_MZ2,FILM_KOSM,PRM(),IDENT(),ZADS(['mcd','port','elytra','cobus']),Z_DL2,ZADS(['pko','korolin','nal','pip']),Z_NL2]},
-  {from:23,to:6,name:'Pasmo nocne',items:[Z_NIGHT,Z_PQ,FILM_WIG,PRM(),IDENT(),ZADS(['nal','lot']),Z_SWIAT]}]},
- {n:13,name:'Toon Max',bed:true,moods:['fun'],voice:{rate:1,pitch:1.05},logo:L('lg-toon','','<span>TOON</span><b>MAX</b>'),items:[
-  FILM_LEO,ADS(['mcd','kot','sal']),IDENT(),PRM(),FILM_MZ,FILM_RYS,PRM(),IDENT(),ADS(['auchan','storm','flowers']),FILM_BRY,ADS(['tesco','cozy','xmas']),FILM_NIK,FILM_KOS,FILM_KUCH,FILM_LAS,FILM_KOSM,FILM_WIG,FILM_DET,ADS(['pip','leaves','books'])]}
 
-];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const DYN={pogoda:ms=>wxText(ms),
+liga:ms=>{const d=Math.floor(ms/864e5),r=i=>Math.floor(hr(d*9+i)*5);return 'Liga Okręgowa. '+SPORT_T[0]+' kontra '+SPORT_T[1]+': '+r(0)+' do '+r(50)+'. '+SPORT_T[2]+' kontra '+SPORT_T[3]+': '+r(1)+' do '+r(51)+'.'}};
+const revive=o=>{if(o&&typeof o==='object'){if(o.$fn)return DYN[o.$fn];for(const k in o)o[k]=revive(o[k])}return o};
+revive(DATA.programs);
+const CH=DATA.channels.map(c=>{const get=a=>a.map(id=>DATA.programs[id]).filter(Boolean);return c.dayparts?{...c,dayparts:c.dayparts.map(p=>({...p,items:get(p.items)}))}:{...c,items:get(c.items)}});
+
 const wi=list=>{const o=[];list.forEach((it,i)=>{o.push(it);const nx=list[i+1];if(!it.ad&&!it.promo&&!it.ident&&!(nx&&nx.ident))o.push(IDENT())});return o};
 CH.forEach((c,i)=>{
   c.off=(i+1)*7919+1234;
@@ -1460,7 +706,9 @@ aud.addEventListener('error',()=>{if(audKey){badMusic.add(audKey.split('@')[0]);
 const strH=x=>{let h=2166136261;for(const ch of x)h=Math.imul(h^ch.codePointAt(0),16777619);return h>>>0};
 function trackFor(it,list){const id=cur.n+'|'+(it.title||it.gen||'')+'|';let best=list[0],top=-1;for(const m of list){const v=strH(id+m.u);if(v>top){top=v;best=m}}return best}
 function musicTick(ms,s){
-  const ML=musicList();
+  const own=activeGen?null:s.item.music;
+  if(own==='off'){if(!aud.paused)aud.pause();audKey='';musEl.style.display='none';return}
+  const ML=own?MUSIC.filter(m=>m.u===own):musicList();
   if(!ML.length){if(!aud.paused)aud.pause();audKey='';musEl.style.display='none';if(activeGen==='radio'&&!synthMode)startSynth('radio');return}
   let x,key;
   if(activeGen==='radio'){x=musicPick(ms,ML);key=x.m.u}
