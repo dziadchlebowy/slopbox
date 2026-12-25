@@ -1,0 +1,12 @@
+{
+ "id": "Profesor",
+ "k": "block",
+ "look": {
+  "skin": "#f0c8a0",
+  "shirt": "#6d28d9",
+  "pants": "#374151",
+  "hair": "#d1d5db",
+  "gl": 1,
+  "beard": 1
+ }
+}

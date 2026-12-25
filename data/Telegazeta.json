@@ -1,0 +1,14 @@
+{
+ "n": 9,
+ "name": "Telegazeta",
+ "bed": true,
+ "bedVol": 0.2,
+ "moods": [
+  "jazz",
+  "fun"
+ ],
+ "logo": "<div class=\"lg lg-tg\" >TELEGAZETA</div>",
+ "items": [
+  "Telegazeta"
+ ]
+}

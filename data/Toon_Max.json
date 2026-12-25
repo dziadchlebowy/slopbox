@@ -1,0 +1,744 @@
+{
+ "n": 13,
+ "name": "Toon Max",
+ "bed": true,
+ "moods": [
+  "fun"
+ ],
+ "voice": {
+  "rate": 1,
+  "pitch": 1.05
+ },
+ "logo": "<div class=\"lg lg-toon\" ><span>TOON</span><b>MAX</b></div>",
+ "items": [
+  "Lis_Leon_I_Zagubiony_Autobus",
+  "Toon_Max_Reklamy_1",
+  "Ident_Stacji",
+  "Zapowiedzi",
+  "Metro_Zero_3D_Blokowa_Zagadka",
+  "Robot_Rysio_I_Mapa_Blokow",
+  "Zapowiedzi",
+  "Ident_Stacji",
+  "Toon_Max_Reklamy_2",
+  "Wielki_Dzien_W_Porcie_Bryza",
+  "Toon_Max_Reklamy_3",
+  "Nalesnik_Nikodem_I_Wielka_Patelnia",
+  "Profesor_Kostka_Jak_Znalezc_Linie",
+  "Szef_Roman_Nalesniki_W_Trzech_Krokach",
+  "Straz_Lesna_Dzien_W_Lesie",
+  "Kosmiczny_Autobus_ZKM",
+  "Wigilia_W_Karczmie",
+  "Detektyw_Ratusz_Sprawa_Skradzionego_Rozkladu",
+  "Toon_Max_Reklamy_4"
+ ],
+ "adBlocks": {
+  "Toon_Max_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pedestrians",
+     "dur": 17.13501552795031,
+     "spot": "McDonald’s",
+     "ad": {
+      "v": "pedestrians",
+      "n": "McDonald’s",
+      "tag": "Zestaw, który zna każdy",
+      "cta": "Wpadnij na zestaw",
+      "c": [
+       "#a81f15",
+       "#DA291C"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"22\" fill=\"#DA291C\"/><path d=\"M20 78V42Q20 20 33 20Q46 20 50 44Q54 20 67 20Q80 20 80 42V78\" fill=\"none\" stroke=\"#FFC72C\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ja chcę zestaw z zabawką!"
+       ],
+       [
+        "Lektor",
+        "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży."
+       ],
+       [
+        "Lektor",
+        "McDonald’s. Wpadnij na zestaw."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mamo, ja chcę zestaw z zabawką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży.",
+       "at": 4.026086956521739,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "McDonald’s. Wpadnij na zestaw.",
+       "at": 13.424301242236025,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cat1",
+     "dur": 14.23167701863354,
+     "spot": "Karma Mruczek",
+     "ad": {
+      "v": "cat1",
+      "n": "Karma Mruczek",
+      "tag": "Bo kot ma zawsze rację",
+      "cta": "W dobrych sklepach",
+      "c": [
+       "#9a3412",
+       "#fb923c"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, kot patrzy na mnie z wyrzutem!"
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek."
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek. Bo kot ma zawsze rację."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg9\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9a3412\"/><stop offset=\"1\" stop-color=\"#fb923c\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg9)\"/><path d=\"M26 82V44L34 20 46 36H54L66 20 74 44V82Z\" fill=\"#fff\"/><circle cx=\"42\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/><circle cx=\"58\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, kot patrzy na mnie z wyrzutem!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek.",
+       "at": 4.417391304347826,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Karma Mruczek. Bo kot ma zawsze rację.",
+       "at": 9.87810559006211,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "salad",
+     "dur": 15.162142857142854,
+     "spot": "Sałatka Zdrówko",
+     "ad": {
+      "v": "salad",
+      "n": "Sałatka Zdrówko",
+      "tag": "Zielone na talerzu, spokój w głowie",
+      "cta": "Zamów dziś",
+      "c": [
+       "#166534",
+       "#4ade80"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pan",
+        "Czy to na pewno obiad?"
+       ],
+       [
+        "Lektor",
+        "Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia."
+       ],
+       [
+        "Lektor",
+        "Sałatka Zdrówko. Zielone na talerzu, spokój w głowie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg10\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#4ade80\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg10)\"/><path d=\"M20 78Q16 30 78 20Q84 70 28 80Z\" fill=\"#fff\"/><path d=\"M26 74Q46 50 70 30\" stroke=\"#166534\" stroke-width=\"3\" fill=\"none\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy to na pewno obiad?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia.",
+       "at": 3.58,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Sałatka Zdrówko. Zielone na talerzu, spokój w głowie.",
+       "at": 9.603214285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 55.5288354037267,
+   "age": 0,
+   "ad": true
+  },
+  "Toon_Max_Reklamy_2": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "meadow",
+     "dur": 14.496785714285714,
+     "spot": "Auchan",
+     "ad": {
+      "v": "meadow",
+      "n": "Auchan",
+      "tag": "Zakupy bez pośpiechu",
+      "cta": "Wybierz się całą rodziną",
+      "c": [
+       "#b0001a",
+       "#E2001A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#E2001A\"/><text x=\"50\" y=\"72\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"64\" text-anchor=\"middle\" fill=\"#fff\">A</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Idziemy na zakupy rodzinnie."
+       ],
+       [
+        "Lektor",
+        "Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu."
+       ],
+       [
+        "Lektor",
+        "Auchan. Zakupy bez pośpiechu."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Idziemy na zakupy rodzinnie.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu.",
+       "at": 4.12,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Auchan. Zakupy bez pośpiechu.",
+       "at": 10.866428571428571,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "storm",
+     "dur": 17.703571428571426,
+     "spot": "Parasol Sztorm",
+     "ad": {
+      "n": "Parasol Sztorm",
+      "tag": "Bo deszcz nie pyta o plany",
+      "cta": "Kup przed chmurami",
+      "c": [
+       "#17358f",
+       "#3b82f6"
+      ],
+      "off": "-30%",
+      "d": 12,
+      "lines": [
+       [
+        "Pani",
+        "Znowu pada? Ja mam Parasol Sztorm!"
+       ],
+       [
+        "Lektor",
+        "Wytrzyma wiatr, grad i teściową. Dostępny w pięciu kolorach i jednym rozmiarze: wystarczającym."
+       ],
+       [
+        "Lektor",
+        "Parasol Sztorm. Bo deszcz nie pyta o plany."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg0\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#17358f\"/><stop offset=\"1\" stop-color=\"#3b82f6\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg0)\"/><path d=\"M16 54Q50 4 84 54Z\" fill=\"#fff\"/><path d=\"M50 54V78Q50 88 40 86\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Znowu pada? Ja mam Parasol Sztorm!",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Wytrzyma wiatr, grad i teściową. Dostępny w pięciu kolorach i jednym rozmiarze: wystarczającym.",
+       "at": 4.514285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Parasol Sztorm. Bo deszcz nie pyta o plany.",
+       "at": 12.948214285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "flowers",
+     "dur": 12.247903726708074,
+     "spot": "Mydło Łąkowe",
+     "ad": {
+      "n": "Mydło Łąkowe",
+      "tag": "Pachnie jak pole, bez komarów",
+      "cta": "Powąchaj w sklepie",
+      "c": [
+       "#14532d",
+       "#84cc16"
+      ],
+      "d": 11,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ty pachniesz łąką!"
+       ],
+       [
+        "Lektor",
+        "Mydło Łąkowe: trzydzieści ziół i ani jednego komara."
+       ],
+       [
+        "Lektor",
+        "Mydło Łąkowe. Pachnie jak pole."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#14532d\"/><stop offset=\"1\" stop-color=\"#84cc16\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg1)\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(288 50 50)\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, ty pachniesz łąką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Mydło Łąkowe: trzydzieści ziół i ani jednego komara.",
+       "at": 3.4782608695652177,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Mydło Łąkowe. Pachnie jak pole.",
+       "at": 8.456832298136646,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 53.44826086956522,
+   "age": 0,
+   "ad": true
+  },
+  "Toon_Max_Reklamy_3": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "salad",
+     "dur": 16.294642857142854,
+     "spot": "Tesco",
+     "ad": {
+      "v": "salad",
+      "n": "Tesco",
+      "tag": "Zakupy do koszyka",
+      "cta": "Zrób zakupy",
+      "c": [
+       "#00539F",
+       "#1d7fd8"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#fff\" stroke=\"#00539F\" stroke-width=\"3\"/><path d=\"M12 26H88\" stroke=\"#00539F\" stroke-width=\"6\"/><path d=\"M12 35H88\" stroke=\"#EE1C2E\" stroke-width=\"6\"/><text x=\"50\" y=\"66\" font-family=\"Arial Black,Arial\" font-style=\"italic\" font-weight=\"900\" font-size=\"25\" text-anchor=\"middle\" fill=\"#00539F\">TESCO</text><path d=\"M12 74H88\" stroke=\"#EE1C2E\" stroke-width=\"6\"/><path d=\"M12 83H88\" stroke=\"#00539F\" stroke-width=\"6\"/></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Mam listę zakupów, ale zgubiłam długopis."
+       ],
+       [
+        "Lektor",
+        "W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór."
+       ],
+       [
+        "Lektor",
+        "Tesco. Zakupy bez zbędnego chodzenia."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mam listę zakupów, ale zgubiłam długopis.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Tesco. Zakupy bez zbędnego chodzenia.",
+       "at": 12.02142857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cozy",
+     "dur": 15.569222689075628,
+     "spot": "Herbata Kominek",
+     "ad": {
+      "n": "Herbata Kominek",
+      "tag": "Gorąca nawet po godzinie",
+      "cta": "Zaparz sobie spokój",
+      "c": [
+       "#7c2d12",
+       "#f97316"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Babcia",
+        "Wnusiu, herbatę zaparzyłam godzinę temu."
+       ],
+       [
+        "Lektor",
+        "Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz."
+       ],
+       [
+        "Lektor",
+        "Herbata Kominek. Zaparz sobie spokój."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7c2d12\"/><stop offset=\"1\" stop-color=\"#f97316\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg4)\"/><path d=\"M24 38H70V58Q70 78 47 78T24 58Z\" fill=\"#fff\"/><path d=\"M70 44H78Q86 44 86 52T76 62H70\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\"/><path d=\"M38 30Q34 22 40 16M52 30Q48 22 54 16\" stroke=\"#fff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Wnusiu, herbatę zaparzyłam godzinę temu.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz.",
+       "at": 5.8352941176470585,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Herbata Kominek. Zaparz sobie spokój.",
+       "at": 11.296008403361343,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 18.44392857142857,
+     "spot": "Pożyczka Gwiazdka",
+     "ad": {
+      "n": "Pożyczka Gwiazdka",
+      "tag": "Święta raz w roku, rata co miesiąc",
+      "cta": "Zapytaj doradcę",
+      "c": [
+       "#7f1d1d",
+       "#ef4444"
+      ],
+      "off": "Tylko dziś!",
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Czy mogę pożyczyć na choinkę?"
+       ],
+       [
+        "Lektor",
+        "Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku."
+       ],
+       [
+        "Lektor",
+        "Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#ef4444\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg5)\"/><polygon points=\"50,14 60,40 88,40 66,57 74,84 50,68 26,84 34,57 12,40 40,40\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy mogę pożyczyć na choinkę?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem.",
+       "at": 10.313571428571429,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 59.307794117647056,
+   "age": 0,
+   "ad": true
+  },
+  "Toon_Max_Reklamy_4": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pedestrians",
+     "dur": 16.053571428571427,
+     "spot": "Piotr i Paweł",
+     "ad": {
+      "v": "pedestrians",
+      "n": "Piotr i Paweł",
+      "tag": "Wejdź po jedno, wyjdź z koszykiem",
+      "cta": "Wpadnij po zakupy",
+      "c": [
+       "#a8161c",
+       "#D2232A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"18\" fill=\"#D2232A\"/><text x=\"50\" y=\"62\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">PiP</text></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Chcę kupić jedną rzecz, a wracam z torbą."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł. Wpadnij po zakupy."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chcę kupić jedną rzecz, a wracam z torbą.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piotr i Paweł. Wpadnij po zakupy.",
+       "at": 12.101785714285713,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "leaves",
+     "dur": 15.753571428571426,
+     "spot": "Grabie Jesienne Max",
+     "ad": {
+      "n": "Grabie Jesienne Max",
+      "tag": "Liście same się nie zbiorą",
+      "cta": "Do kupienia na bazarku",
+      "c": [
+       "#78350f",
+       "#d97706"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Znowu liście na trawniku."
+       ],
+       [
+        "Lektor",
+        "Grabie Jesienne Max: szerokie, lekkie i odporne na narzekanie sąsiadów."
+       ],
+       [
+        "Lektor",
+        "Grabie Jesienne Max. Bo liście same się nie zbiorą."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg6\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#78350f\"/><stop offset=\"1\" stop-color=\"#d97706\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg6)\"/><path d=\"M50 18V62\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M26 62H74M30 62V84M42 62V84M54 62V84M66 62V84\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Znowu liście na trawniku.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Grabie Jesienne Max: szerokie, lekkie i odporne na narzekanie sąsiadów.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Grabie Jesienne Max. Bo liście same się nie zbiorą.",
+       "at": 10.355357142857141,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "books",
+     "dur": 15.078571428571426,
+     "spot": "Księgarnia Falochron",
+     "ad": {
+      "n": "Księgarnia Falochron",
+      "tag": "Książki suche i bezpieczne",
+      "cta": "Zajrzyj po fali",
+      "c": [
+       "#1e3a8a",
+       "#38bdf8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Szukam książki na plażę."
+       ],
+       [
+        "Lektor",
+        "W Księgarni Falochron każda książka jest sucha, bezpieczna i gotowa na sztorm."
+       ],
+       [
+        "Lektor",
+        "Księgarnia Falochron. Czytaj z brzegu."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg7\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e3a8a\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg7)\"/><path d=\"M16 28Q34 20 50 30Q66 20 84 28V76Q66 68 50 78Q34 68 16 76Z\" fill=\"#fff\"/><path d=\"M50 30V78\" stroke=\"#1e3a8a\" stroke-width=\"3\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukam książki na plażę.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Księgarni Falochron każda książka jest sucha, bezpieczna i gotowa na sztorm.",
+       "at": 3.6571428571428575,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Księgarnia Falochron. Czytaj z brzegu.",
+       "at": 10.724999999999998,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 55.88571428571427,
+   "age": 0,
+   "ad": true
+  }
+ }
+}

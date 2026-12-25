@@ -1,0 +1,10 @@
+{
+ "id": "Sardyński",
+ "k": "human",
+ "look": {
+  "shirt": "#3f7a5a",
+  "pants": "#2b3a5a",
+  "hair": "#999",
+  "hs": "bald"
+ }
+}

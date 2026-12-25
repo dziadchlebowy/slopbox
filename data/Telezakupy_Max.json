@@ -1,0 +1,19 @@
+{
+ "n": 7,
+ "name": "Telezakupy Max",
+ "bed": true,
+ "bedVol": 0.3,
+ "moods": [
+  "fun"
+ ],
+ "voice": {
+  "rate": 1.2,
+  "pitch": 1.25
+ },
+ "logo": "<div class=\"lg lg-shop\" ><span>TELEZAKUPY</span><b>MAX</b></div>",
+ "items": [
+  "Cuda_Do_Domu",
+  "Kuchnia_Bez_Granic",
+  "Sen_Idealny"
+ ]
+}

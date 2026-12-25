@@ -1,0 +1,11 @@
+{
+ "id": "Burmistrz",
+ "k": "block",
+ "look": {
+  "skin": "#f0c8a0",
+  "shirt": "#111827",
+  "pants": "#111827",
+  "hair": "#6b7280",
+  "hat": "top"
+ }
+}

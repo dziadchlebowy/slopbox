@@ -1,0 +1,10 @@
+{
+ "id": "Ksiądz Gniewomir",
+ "k": "human",
+ "look": {
+  "shirt": "#16161a",
+  "pants": "#16161a",
+  "hair": "#555",
+  "priest": 1
+ }
+}

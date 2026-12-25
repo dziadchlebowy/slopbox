@@ -1,0 +1,384 @@
+{
+ "n": 4,
+ "name": "Relaks 24",
+ "bed": true,
+ "moods": [
+  "calm"
+ ],
+ "voice": {
+  "rate": 0.8,
+  "pitch": 0.9
+ },
+ "logo": "<div class=\"lg lg-relax\" ><span>RELAKS</span><b>24</b></div>",
+ "items": [
+  "Kominek_I_Deszcz",
+  "Swieta_W_Domu",
+  "Wigilia_W_Karczmie",
+  "Woda_I_Spokoj",
+  "Relaks_24_Reklamy_1",
+  "Ident_Stacji",
+  "Zapowiedzi",
+  "Piec_Minut_Spokoju",
+  "Straz_Lesna_Dzien_W_Lesie",
+  "Zapowiedzi",
+  "Ident_Stacji",
+  "Relaks_24_Reklamy_2"
+ ],
+ "adBlocks": {
+  "Relaks_24_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "meadow",
+     "dur": 14.496785714285714,
+     "spot": "Auchan",
+     "ad": {
+      "v": "meadow",
+      "n": "Auchan",
+      "tag": "Zakupy bez pośpiechu",
+      "cta": "Wybierz się całą rodziną",
+      "c": [
+       "#b0001a",
+       "#E2001A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#E2001A\"/><text x=\"50\" y=\"72\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"64\" text-anchor=\"middle\" fill=\"#fff\">A</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Idziemy na zakupy rodzinnie."
+       ],
+       [
+        "Lektor",
+        "Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu."
+       ],
+       [
+        "Lektor",
+        "Auchan. Zakupy bez pośpiechu."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Idziemy na zakupy rodzinnie.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu.",
+       "at": 4.12,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Auchan. Zakupy bez pośpiechu.",
+       "at": 10.866428571428571,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cozy",
+     "dur": 15.569222689075628,
+     "spot": "Herbata Kominek",
+     "ad": {
+      "n": "Herbata Kominek",
+      "tag": "Gorąca nawet po godzinie",
+      "cta": "Zaparz sobie spokój",
+      "c": [
+       "#7c2d12",
+       "#f97316"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Babcia",
+        "Wnusiu, herbatę zaparzyłam godzinę temu."
+       ],
+       [
+        "Lektor",
+        "Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz."
+       ],
+       [
+        "Lektor",
+        "Herbata Kominek. Zaparz sobie spokój."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7c2d12\"/><stop offset=\"1\" stop-color=\"#f97316\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg4)\"/><path d=\"M24 38H70V58Q70 78 47 78T24 58Z\" fill=\"#fff\"/><path d=\"M70 44H78Q86 44 86 52T76 62H70\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\"/><path d=\"M38 30Q34 22 40 16M52 30Q48 22 54 16\" stroke=\"#fff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Wnusiu, herbatę zaparzyłam godzinę temu.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz.",
+       "at": 5.8352941176470585,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Herbata Kominek. Zaparz sobie spokój.",
+       "at": 11.296008403361343,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "spa",
+     "dur": 15.935714285714283,
+     "spot": "Salon Spokojna Dłoń",
+     "ad": {
+      "v": "spa",
+      "n": "Salon Spokojna Dłoń",
+      "tag": "Pięć minut relaksu, trzydzieści minut spokoju",
+      "cta": "Umów wizytę",
+      "c": [
+       "#831843",
+       "#f472b6"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pani",
+        "Potrzebuję oddechu."
+       ],
+       [
+        "Lektor",
+        "Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli."
+       ],
+       [
+        "Lektor",
+        "Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg11\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#831843\"/><stop offset=\"1\" stop-color=\"#f472b6\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg11)\"/><path d=\"M50 80Q30 70 26 46Q42 52 50 70Q58 52 74 46Q70 70 50 80Z\" fill=\"#fff\"/><path d=\"M50 70Q40 50 50 28Q60 50 50 70Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Potrzebuję oddechu.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli.",
+       "at": 3.2285714285714286,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej.",
+       "at": 10.055357142857142,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 55.00172268907563,
+   "age": 0,
+   "ad": true
+  },
+  "Relaks_24_Reklamy_2": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "salad",
+     "dur": 16.294642857142854,
+     "spot": "Tesco",
+     "ad": {
+      "v": "salad",
+      "n": "Tesco",
+      "tag": "Zakupy do koszyka",
+      "cta": "Zrób zakupy",
+      "c": [
+       "#00539F",
+       "#1d7fd8"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#fff\" stroke=\"#00539F\" stroke-width=\"3\"/><path d=\"M12 26H88\" stroke=\"#00539F\" stroke-width=\"6\"/><path d=\"M12 35H88\" stroke=\"#EE1C2E\" stroke-width=\"6\"/><text x=\"50\" y=\"66\" font-family=\"Arial Black,Arial\" font-style=\"italic\" font-weight=\"900\" font-size=\"25\" text-anchor=\"middle\" fill=\"#00539F\">TESCO</text><path d=\"M12 74H88\" stroke=\"#EE1C2E\" stroke-width=\"6\"/><path d=\"M12 83H88\" stroke=\"#00539F\" stroke-width=\"6\"/></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Mam listę zakupów, ale zgubiłam długopis."
+       ],
+       [
+        "Lektor",
+        "W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór."
+       ],
+       [
+        "Lektor",
+        "Tesco. Zakupy bez zbędnego chodzenia."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mam listę zakupów, ale zgubiłam długopis.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Tesco. Zakupy bez zbędnego chodzenia.",
+       "at": 12.02142857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cat1",
+     "dur": 14.23167701863354,
+     "spot": "Karma Mruczek",
+     "ad": {
+      "v": "cat1",
+      "n": "Karma Mruczek",
+      "tag": "Bo kot ma zawsze rację",
+      "cta": "W dobrych sklepach",
+      "c": [
+       "#9a3412",
+       "#fb923c"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, kot patrzy na mnie z wyrzutem!"
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek."
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek. Bo kot ma zawsze rację."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg9\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9a3412\"/><stop offset=\"1\" stop-color=\"#fb923c\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg9)\"/><path d=\"M26 82V44L34 20 46 36H54L66 20 74 44V82Z\" fill=\"#fff\"/><circle cx=\"42\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/><circle cx=\"58\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, kot patrzy na mnie z wyrzutem!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek.",
+       "at": 4.417391304347826,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Karma Mruczek. Bo kot ma zawsze rację.",
+       "at": 9.87810559006211,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "salad",
+     "dur": 15.162142857142854,
+     "spot": "Sałatka Zdrówko",
+     "ad": {
+      "v": "salad",
+      "n": "Sałatka Zdrówko",
+      "tag": "Zielone na talerzu, spokój w głowie",
+      "cta": "Zamów dziś",
+      "c": [
+       "#166534",
+       "#4ade80"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pan",
+        "Czy to na pewno obiad?"
+       ],
+       [
+        "Lektor",
+        "Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia."
+       ],
+       [
+        "Lektor",
+        "Sałatka Zdrówko. Zielone na talerzu, spokój w głowie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg10\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#4ade80\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg10)\"/><path d=\"M20 78Q16 30 78 20Q84 70 28 80Z\" fill=\"#fff\"/><path d=\"M26 74Q46 50 70 30\" stroke=\"#166534\" stroke-width=\"3\" fill=\"none\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy to na pewno obiad?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia.",
+       "at": 3.58,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Sałatka Zdrówko. Zielone na talerzu, spokój w głowie.",
+       "at": 9.603214285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 54.68846273291925,
+   "age": 0,
+   "ad": true
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "id": "Dyspozytor",
+ "k": "block",
+ "look": {
+  "skin": "#d9a37a",
+  "shirt": "#c2410c",
+  "pants": "#1e293b",
+  "hair": "#111111"
+ }
+}

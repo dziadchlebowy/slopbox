@@ -1,0 +1,10 @@
+{
+ "id": "Szlug",
+ "k": "human",
+ "look": {
+  "shirt": "#4a4a55",
+  "pants": "#2b2f3a",
+  "hair": "#2a1a10",
+  "hs": "cap"
+ }
+}

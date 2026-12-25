@@ -1,0 +1,11 @@
+{
+ "id": "Roman",
+ "k": "block",
+ "look": {
+  "skin": "#e8b98f",
+  "shirt": "#f8fafc",
+  "pants": "#334155",
+  "hair": "#3b2a1a",
+  "hat": "chef"
+ }
+}

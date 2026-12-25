@@ -1,0 +1,12 @@
+{
+ "id": "Strażnik",
+ "k": "block",
+ "look": {
+  "skin": "#e8b98f",
+  "shirt": "#3f6b3a",
+  "pants": "#5a4a2e",
+  "hair": "#4a2f1b",
+  "hat": "rng",
+  "beard": 1
+ }
+}

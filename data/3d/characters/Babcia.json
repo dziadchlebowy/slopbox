@@ -1,0 +1,12 @@
+{
+ "id": "Babcia",
+ "k": "block",
+ "look": {
+  "skin": "#f0c8a0",
+  "shirt": "#b5454b",
+  "pants": "#6b4c3b",
+  "hair": "#d8d8d8",
+  "gl": 1,
+  "lh": 1
+ }
+}

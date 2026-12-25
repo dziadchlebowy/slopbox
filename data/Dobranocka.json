@@ -1,0 +1,385 @@
+{
+ "n": 5,
+ "name": "Dobranocka",
+ "bed": true,
+ "moods": [
+  "calm",
+  "fun"
+ ],
+ "voice": {
+  "rate": 0.85,
+  "pitch": 1.15
+ },
+ "logo": "<div class=\"lg lg-baj\" ><span style=\"--r:-6deg;color:#ff4d6d\">D</span><span style=\"--r:4deg;color:#ffd23f\">O</span><span style=\"--r:-3deg;color:#3bceac\">B</span><span style=\"--r:6deg;color:#4ea8ff\">R</span><span style=\"--r:-5deg;color:#ff9f1c\">A</span><span style=\"--r:3deg;color:#b36bff\">N</span><span style=\"--r:-4deg;color:#7bd88f\">O</span><span style=\"--r:5deg;color:#ff4d6d\">C</span></div>",
+ "items": [
+  "Dobranocka_Cichy_Las",
+  "Zapowiedzi",
+  "Ident_Stacji",
+  "Dobranocka_Reklamy_1",
+  "Lis_Leon_I_Zagubiony_Autobus",
+  "Dobranocka_Reklamy_2",
+  "Ident_Stacji",
+  "Zapowiedzi",
+  "Dobranocka_Swiateczna",
+  "Kosmiczny_Autobus_ZKM",
+  "Wigilia_W_Karczmie",
+  "Dobranocka_Wielki_Ksiezyc"
+ ],
+ "adBlocks": {
+  "Dobranocka_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pedestrians",
+     "dur": 17.13501552795031,
+     "spot": "McDonald’s",
+     "ad": {
+      "v": "pedestrians",
+      "n": "McDonald’s",
+      "tag": "Zestaw, który zna każdy",
+      "cta": "Wpadnij na zestaw",
+      "c": [
+       "#a81f15",
+       "#DA291C"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"22\" fill=\"#DA291C\"/><path d=\"M20 78V42Q20 20 33 20Q46 20 50 44Q54 20 67 20Q80 20 80 42V78\" fill=\"none\" stroke=\"#FFC72C\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ja chcę zestaw z zabawką!"
+       ],
+       [
+        "Lektor",
+        "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży."
+       ],
+       [
+        "Lektor",
+        "McDonald’s. Wpadnij na zestaw."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mamo, ja chcę zestaw z zabawką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży.",
+       "at": 4.026086956521739,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "McDonald’s. Wpadnij na zestaw.",
+       "at": 13.424301242236025,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "flowers",
+     "dur": 12.247903726708074,
+     "spot": "Mydło Łąkowe",
+     "ad": {
+      "n": "Mydło Łąkowe",
+      "tag": "Pachnie jak pole, bez komarów",
+      "cta": "Powąchaj w sklepie",
+      "c": [
+       "#14532d",
+       "#84cc16"
+      ],
+      "d": 11,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ty pachniesz łąką!"
+       ],
+       [
+        "Lektor",
+        "Mydło Łąkowe: trzydzieści ziół i ani jednego komara."
+       ],
+       [
+        "Lektor",
+        "Mydło Łąkowe. Pachnie jak pole."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#14532d\"/><stop offset=\"1\" stop-color=\"#84cc16\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg1)\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(288 50 50)\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, ty pachniesz łąką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Mydło Łąkowe: trzydzieści ziół i ani jednego komara.",
+       "at": 3.4782608695652177,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Mydło Łąkowe. Pachnie jak pole.",
+       "at": 8.456832298136646,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 18.44392857142857,
+     "spot": "Pożyczka Gwiazdka",
+     "ad": {
+      "n": "Pożyczka Gwiazdka",
+      "tag": "Święta raz w roku, rata co miesiąc",
+      "cta": "Zapytaj doradcę",
+      "c": [
+       "#7f1d1d",
+       "#ef4444"
+      ],
+      "off": "Tylko dziś!",
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Czy mogę pożyczyć na choinkę?"
+       ],
+       [
+        "Lektor",
+        "Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku."
+       ],
+       [
+        "Lektor",
+        "Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#ef4444\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg5)\"/><polygon points=\"50,14 60,40 88,40 66,57 74,84 50,68 26,84 34,57 12,40 40,40\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy mogę pożyczyć na choinkę?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem.",
+       "at": 10.313571428571429,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 56.826847826086954,
+   "age": 0,
+   "ad": true
+  },
+  "Dobranocka_Reklamy_2": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "wheat",
+     "dur": 14.0275,
+     "spot": "Carrefour",
+     "ad": {
+      "v": "wheat",
+      "n": "Carrefour",
+      "tag": "Znajdź swój koszyk",
+      "cta": "Zajrzyj do sklepu",
+      "c": [
+       "#004E9F",
+       "#E4032E"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"12\" fill=\"#fff\" stroke=\"#004E9F\" stroke-width=\"3\"/><polygon points=\"14,50 45,18 45,82\" fill=\"#E4032E\"/><polygon points=\"86,50 55,18 55,82\" fill=\"#004E9F\"/><circle cx=\"50\" cy=\"50\" r=\"7\" fill=\"#fff\"/></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Gdzie tu są makarony?"
+       ],
+       [
+        "Lektor",
+        "Carrefour: szeroki wybór produktów, od świeżych warzyw po artykuły do domu."
+       ],
+       [
+        "Lektor",
+        "Carrefour. Znajdź swój koszyk."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Gdzie tu są makarony?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Carrefour: szeroki wybór produktów, od świeżych warzyw po artykuły do domu.",
+       "at": 3.49,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Carrefour. Znajdź swój koszyk.",
+       "at": 10.316785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cat1",
+     "dur": 14.23167701863354,
+     "spot": "Karma Mruczek",
+     "ad": {
+      "v": "cat1",
+      "n": "Karma Mruczek",
+      "tag": "Bo kot ma zawsze rację",
+      "cta": "W dobrych sklepach",
+      "c": [
+       "#9a3412",
+       "#fb923c"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, kot patrzy na mnie z wyrzutem!"
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek."
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek. Bo kot ma zawsze rację."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg9\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9a3412\"/><stop offset=\"1\" stop-color=\"#fb923c\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg9)\"/><path d=\"M26 82V44L34 20 46 36H54L66 20 74 44V82Z\" fill=\"#fff\"/><circle cx=\"42\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/><circle cx=\"58\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, kot patrzy na mnie z wyrzutem!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek.",
+       "at": 4.417391304347826,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Karma Mruczek. Bo kot ma zawsze rację.",
+       "at": 9.87810559006211,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "salad",
+     "dur": 15.162142857142854,
+     "spot": "Sałatka Zdrówko",
+     "ad": {
+      "v": "salad",
+      "n": "Sałatka Zdrówko",
+      "tag": "Zielone na talerzu, spokój w głowie",
+      "cta": "Zamów dziś",
+      "c": [
+       "#166534",
+       "#4ade80"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pan",
+        "Czy to na pewno obiad?"
+       ],
+       [
+        "Lektor",
+        "Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia."
+       ],
+       [
+        "Lektor",
+        "Sałatka Zdrówko. Zielone na talerzu, spokój w głowie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg10\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#4ade80\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg10)\"/><path d=\"M20 78Q16 30 78 20Q84 70 28 80Z\" fill=\"#fff\"/><path d=\"M26 74Q46 50 70 30\" stroke=\"#166534\" stroke-width=\"3\" fill=\"none\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy to na pewno obiad?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Sałatka Zdrówko: pięć warzyw, jeden sos i zero wyrzutów sumienia.",
+       "at": 3.58,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Sałatka Zdrówko. Zielone na talerzu, spokój w głowie.",
+       "at": 9.603214285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 52.42131987577639,
+   "age": 0,
+   "ad": true
+  }
+ }
+}

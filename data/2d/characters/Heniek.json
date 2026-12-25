@@ -1,0 +1,11 @@
+{
+ "id": "Heniek",
+ "k": "human",
+ "look": {
+  "shirt": "#2f6f4e",
+  "pants": "#2b2f3a",
+  "hair": "#3a2a1a",
+  "hs": "cap",
+  "mu": 1
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "n": 6,
+ "name": "NEWS.TV",
+ "bed": true,
+ "bedVol": 0.12,
+ "moods": [
+  "epic"
+ ],
+ "voice": {
+  "rate": 1.1,
+  "pitch": 1
+ },
+ "ticker": [
+  "Autobus linii 7 przyjechał przed czasem; kierowca dostał medal",
+  "Gołębie w Pcimiu zakładają związek zawodowy",
+  "Naukowcy: kawa jest zdrowa, ale tylko w poniedziałki",
+  "Rondo w Wąchocku nareszcie ma rondo",
+  "Burmistrz zapowiada: ławki będą cieplejsze od jutra",
+  "Pierwszy w kraju kebab z dostawą dronem – na dach",
+  "Kot z Zakopanego zdał teorię na prawo jazdy",
+  "Remont drogi zakończony tydzień przed rozpoczęciem",
+  "Pogoda na weekend: będzie. Szczegóły niebawem",
+  "Konkurs na najkrótszą kolejkę do okienka. Wyniki jutro",
+  "Cena pomidora w górę. Pomidor nie komentuje",
+  "Rower miejski z koszykiem znaleziony na drzewie",
+  "Ośmiornica ma trzy serca",
+  "Światło ze Słońca leci do Ziemi ponad osiem minut",
+  "Banan to botanicznie jagoda",
+  "Na Wenus doba trwa dłużej niż rok",
+  "Pierwszy SMS: wesołych świąt, 1992 rok"
+ ],
+ "logo": "<div class=\"lg lg-news\" ><b>NEWS</b><i>.TV</i></div>",
+ "items": [
+  "NEWS_TV_Wydanie_Glowne",
+  "NEWS_TV_Nauka_I_Technika",
+  "NEWS_TV_Sport_Kultura_I_Pogoda"
+ ]
+}

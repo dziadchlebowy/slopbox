@@ -1,0 +1,10 @@
+{
+ "id": "Szczotka",
+ "k": "human",
+ "look": {
+  "shirt": "#7a3f7a",
+  "pants": "#333",
+  "hair": "#b5651d",
+  "hs": "bun"
+ }
+}

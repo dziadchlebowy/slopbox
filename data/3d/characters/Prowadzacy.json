@@ -1,0 +1,10 @@
+{
+ "id": "Prowadzący",
+ "k": "block",
+ "look": {
+  "skin": "#e8b98f",
+  "shirt": "#0f2a5c",
+  "pants": "#111827",
+  "hair": "#2b1b0e"
+ }
+}

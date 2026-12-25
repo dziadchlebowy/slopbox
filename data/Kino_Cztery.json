@@ -1,0 +1,562 @@
+{
+ "n": 3,
+ "name": "Kino Cztery",
+ "cls": "cinema",
+ "bed": true,
+ "moods": [
+  "epic",
+  "calm"
+ ],
+ "voice": {
+  "rate": 0.85,
+  "pitch": 0.75
+ },
+ "logo": "<div class=\"lg lg-kino\" ><span>KINO</span><b>4</b></div>",
+ "items": [
+  "Kino_Nocne_Zorza",
+  "Kino_Cztery_Reklamy_1",
+  "Ident_Stacji",
+  "Zapowiedzi",
+  "Seans_Niemy_Podroz_Na_Ksiezyc_1902",
+  "Detektyw_Ratusz_Sprawa_Skradzionego_Rozkladu",
+  "Zapowiedzi",
+  "Ident_Stacji",
+  "Kino_Cztery_Reklamy_2",
+  "Kino_Wieczorne_Zlota_Godzina",
+  "Kino_Cztery_Reklamy_3"
+ ],
+ "adBlocks": {
+  "Kino_Cztery_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "dubai",
+     "dur": 17.16785714285714,
+     "spot": "PKO Bank Polski",
+     "ad": {
+      "v": "dubai",
+      "n": "PKO Bank Polski",
+      "tag": "Zadbaj o swoje finanse",
+      "cta": "Zobacz ofertę",
+      "c": [
+       "#002250",
+       "#003574"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"12\" fill=\"#003574\"/><text x=\"50\" y=\"56\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"30\" text-anchor=\"middle\" fill=\"#fff\">PKO</text><text x=\"50\" y=\"76\" font-family=\"Arial,sans-serif\" font-weight=\"700\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\">BANK POLSKI</text></svg>",
+      "lines": [
+       [
+        "Klient",
+        "Chciałbym założyć konto."
+       ],
+       [
+        "Lektor",
+        "PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku."
+       ],
+       [
+        "Lektor",
+        "PKO Bank Polski. Zadbaj o swoje finanse."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chciałbym założyć konto.",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku.",
+       "at": 3.6571428571428575,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "PKO Bank Polski. Zadbaj o swoje finanse.",
+       "at": 12.653571428571428,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cozy",
+     "dur": 15.569222689075628,
+     "spot": "Herbata Kominek",
+     "ad": {
+      "n": "Herbata Kominek",
+      "tag": "Gorąca nawet po godzinie",
+      "cta": "Zaparz sobie spokój",
+      "c": [
+       "#7c2d12",
+       "#f97316"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Babcia",
+        "Wnusiu, herbatę zaparzyłam godzinę temu."
+       ],
+       [
+        "Lektor",
+        "Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz."
+       ],
+       [
+        "Lektor",
+        "Herbata Kominek. Zaparz sobie spokój."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7c2d12\"/><stop offset=\"1\" stop-color=\"#f97316\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg4)\"/><path d=\"M24 38H70V58Q70 78 47 78T24 58Z\" fill=\"#fff\"/><path d=\"M70 44H78Q86 44 86 52T76 62H70\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\"/><path d=\"M38 30Q34 22 40 16M52 30Q48 22 54 16\" stroke=\"#fff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Wnusiu, herbatę zaparzyłam godzinę temu.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Herbata Kominek: ciepła nawet wtedy, gdy o niej zapomnisz.",
+       "at": 5.8352941176470585,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Herbata Kominek. Zaparz sobie spokój.",
+       "at": 11.296008403361343,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stones",
+     "dur": 16.857142857142854,
+     "spot": "Bank Pod Palmą",
+     "ad": {
+      "n": "Bank Pod Palmą",
+      "tag": "Kredyt na wszystko, a przynajmniej na kokosy",
+      "cta": "Zapytaj o ofertę",
+      "c": [
+       "#0f766e",
+       "#2dd4bf"
+      ],
+      "off": "0% prowizji",
+      "d": 12,
+      "lines": [
+       [
+        "Klient",
+        "Chciałbym kredyt na wyspę."
+       ],
+       [
+        "Lektor",
+        "W Banku Pod Palmą oprocentowanie jest jak fala: niskie, a czasem spienione."
+       ],
+       [
+        "Lektor",
+        "Bank Pod Palmą. Kredyt na wszystko, a przynajmniej na kokosy."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0f766e\"/><stop offset=\"1\" stop-color=\"#2dd4bf\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg3)\"/><path d=\"M50 84V46\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 46Q30 30 16 40M50 46Q70 30 84 40M50 46Q38 22 28 20M50 46Q62 22 72 20\" stroke=\"#fff\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Chciałbym kredyt na wyspę.",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "W Banku Pod Palmą oprocentowanie jest jak fala: niskie, a czasem spienione.",
+       "at": 3.8285714285714283,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Bank Pod Palmą. Kredyt na wszystko, a przynajmniej na kokosy.",
+       "at": 10.655357142857142,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 58.59422268907562,
+   "age": 0,
+   "ad": true
+  },
+  "Kino_Cztery_Reklamy_2": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pedestrians",
+     "dur": 17.13501552795031,
+     "spot": "McDonald’s",
+     "ad": {
+      "v": "pedestrians",
+      "n": "McDonald’s",
+      "tag": "Zestaw, który zna każdy",
+      "cta": "Wpadnij na zestaw",
+      "c": [
+       "#a81f15",
+       "#DA291C"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"22\" fill=\"#DA291C\"/><path d=\"M20 78V42Q20 20 33 20Q46 20 50 44Q54 20 67 20Q80 20 80 42V78\" fill=\"none\" stroke=\"#FFC72C\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ja chcę zestaw z zabawką!"
+       ],
+       [
+        "Lektor",
+        "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży."
+       ],
+       [
+        "Lektor",
+        "McDonald’s. Wpadnij na zestaw."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mamo, ja chcę zestaw z zabawką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży.",
+       "at": 4.026086956521739,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "McDonald’s. Wpadnij na zestaw.",
+       "at": 13.424301242236025,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "leaves",
+     "dur": 15.753571428571426,
+     "spot": "Grabie Jesienne Max",
+     "ad": {
+      "n": "Grabie Jesienne Max",
+      "tag": "Liście same się nie zbiorą",
+      "cta": "Do kupienia na bazarku",
+      "c": [
+       "#78350f",
+       "#d97706"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Znowu liście na trawniku."
+       ],
+       [
+        "Lektor",
+        "Grabie Jesienne Max: szerokie, lekkie i odporne na narzekanie sąsiadów."
+       ],
+       [
+        "Lektor",
+        "Grabie Jesienne Max. Bo liście same się nie zbiorą."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg6\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#78350f\"/><stop offset=\"1\" stop-color=\"#d97706\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg6)\"/><path d=\"M50 18V62\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M26 62H74M30 62V84M42 62V84M54 62V84M66 62V84\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Znowu liście na trawniku.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Grabie Jesienne Max: szerokie, lekkie i odporne na narzekanie sąsiadów.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Grabie Jesienne Max. Bo liście same się nie zbiorą.",
+       "at": 10.355357142857141,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "spa",
+     "dur": 15.935714285714283,
+     "spot": "Salon Spokojna Dłoń",
+     "ad": {
+      "v": "spa",
+      "n": "Salon Spokojna Dłoń",
+      "tag": "Pięć minut relaksu, trzydzieści minut spokoju",
+      "cta": "Umów wizytę",
+      "c": [
+       "#831843",
+       "#f472b6"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pani",
+        "Potrzebuję oddechu."
+       ],
+       [
+        "Lektor",
+        "Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli."
+       ],
+       [
+        "Lektor",
+        "Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg11\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#831843\"/><stop offset=\"1\" stop-color=\"#f472b6\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg11)\"/><path d=\"M50 80Q30 70 26 46Q42 52 50 70Q58 52 74 46Q70 70 50 80Z\" fill=\"#fff\"/><path d=\"M50 70Q40 50 50 28Q60 50 50 70Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Potrzebuję oddechu.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli.",
+       "at": 3.2285714285714286,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej.",
+       "at": 10.055357142857142,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 57.82430124223602,
+   "age": 0,
+   "ad": true
+  },
+  "Kino_Cztery_Reklamy_3": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "turkey",
+     "dur": 16.47678571428571,
+     "spot": "KFC",
+     "ad": {
+      "v": "turkey",
+      "n": "KFC",
+      "tag": "Coś chrupiącego na dziś",
+      "cta": "Zamów wiaderko",
+      "c": [
+       "#8f0018",
+       "#E4002B"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"14\" fill=\"#E4002B\"/><g fill=\"#fff\"><rect x=\"14\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"30\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"46\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"62\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"78\" y=\"68\" width=\"8\" height=\"24\"/></g><text x=\"50\" y=\"58\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">KFC</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Poproszę coś chrupiącego."
+       ],
+       [
+        "Lektor",
+        "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy."
+       ],
+       [
+        "Lektor",
+        "KFC. Zjedz coś chrupiącego."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Poproszę coś chrupiącego.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "KFC. Zjedz coś chrupiącego.",
+       "at": 13.007142857142856,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cat1",
+     "dur": 14.23167701863354,
+     "spot": "Karma Mruczek",
+     "ad": {
+      "v": "cat1",
+      "n": "Karma Mruczek",
+      "tag": "Bo kot ma zawsze rację",
+      "cta": "W dobrych sklepach",
+      "c": [
+       "#9a3412",
+       "#fb923c"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, kot patrzy na mnie z wyrzutem!"
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek."
+       ],
+       [
+        "Lektor",
+        "Karma Mruczek. Bo kot ma zawsze rację."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg9\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9a3412\"/><stop offset=\"1\" stop-color=\"#fb923c\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg9)\"/><path d=\"M26 82V44L34 20 46 36H54L66 20 74 44V82Z\" fill=\"#fff\"/><circle cx=\"42\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/><circle cx=\"58\" cy=\"56\" r=\"4\" fill=\"#9a3412\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, kot patrzy na mnie z wyrzutem!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Karma Mruczek: pełna mięsa, bez kompromisów i bez wymówek.",
+       "at": 4.417391304347826,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Karma Mruczek. Bo kot ma zawsze rację.",
+       "at": 9.87810559006211,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 18.44392857142857,
+     "spot": "Pożyczka Gwiazdka",
+     "ad": {
+      "n": "Pożyczka Gwiazdka",
+      "tag": "Święta raz w roku, rata co miesiąc",
+      "cta": "Zapytaj doradcę",
+      "c": [
+       "#7f1d1d",
+       "#ef4444"
+      ],
+      "off": "Tylko dziś!",
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Czy mogę pożyczyć na choinkę?"
+       ],
+       [
+        "Lektor",
+        "Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku."
+       ],
+       [
+        "Lektor",
+        "Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#ef4444\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg5)\"/><polygon points=\"50,14 60,40 88,40 66,57 74,84 50,68 26,84 34,57 12,40 40,40\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy mogę pożyczyć na choinkę?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Pożyczka Gwiazdka: bez zbędnych pytań i prawie bez drobnego druku.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Święta raz w roku, rata co miesiąc. Przed zawarciem umowy zapoznaj się z regulaminem.",
+       "at": 10.313571428571429,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 58.15239130434782,
+   "age": 0,
+   "ad": true
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "n": 10,
+ "name": "Radio Fala",
+ "voice": {
+  "rate": 1.05,
+  "pitch": 1.1
+ },
+ "logo": "<div class=\"lg lg-radio\" ><span>RADIO</span><b>FALA</b></div>",
+ "items": [
+  "Fala_Non_Stop"
+ ]
+}

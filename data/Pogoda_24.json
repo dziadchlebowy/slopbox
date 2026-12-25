@@ -1,0 +1,19 @@
+{
+ "n": 8,
+ "name": "Pogoda 24",
+ "bed": true,
+ "bedVol": 0.22,
+ "moods": [
+  "calm",
+  "jazz"
+ ],
+ "voice": {
+  "rate": 1.05,
+  "pitch": 1.1
+ },
+ "logo": "<div class=\"lg lg-meteo\" ><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\"/><g stroke=\"#fc3\" stroke-width=\"2\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\"/></g></svg><span>POGODA</span><b>24</b></div>",
+ "items": [
+  "Pogoda_Na_Zywo",
+  "Pogoda_Serwis"
+ ]
+}

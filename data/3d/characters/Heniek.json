@@ -1,0 +1,11 @@
+{
+ "id": "Heniek",
+ "k": "block",
+ "look": {
+  "skin": "#e8b98f",
+  "shirt": "#2f6f4e",
+  "pants": "#2b2f3a",
+  "hair": "#3a2a1a",
+  "hat": "cap"
+ }
+}

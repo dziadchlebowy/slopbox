@@ -1,0 +1,11 @@
+{
+ "id": "Kapitan",
+ "k": "block",
+ "look": {
+  "skin": "#e8b98f",
+  "shirt": "#1e3a8a",
+  "pants": "#e2e8f0",
+  "hair": "#6b7280",
+  "hat": "cap"
+ }
+}

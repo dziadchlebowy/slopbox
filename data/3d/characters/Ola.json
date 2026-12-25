@@ -1,0 +1,12 @@
+{
+ "id": "Ola",
+ "k": "block",
+ "look": {
+  "skin": "#e8b98f",
+  "shirt": "#db2777",
+  "pants": "#1d4ed8",
+  "hair": "#7c2d12",
+  "pig": 1,
+  "s": 0.85
+ }
+}

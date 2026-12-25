@@ -1,0 +1,4077 @@
+{
+ "n": 12,
+ "name": "TV Zembaczyn",
+ "cls": "zem",
+ "bed": true,
+ "voice": {
+  "rate": 1,
+  "pitch": 0.95
+ },
+ "ticker": [
+  "ZKM Zembaczyn · ul. Zamkowa 35 · 24-150 Zembaczyn",
+  "Rozkłady jazdy od 8.09.2026 – szukaj według linii lub przystanku",
+  "Karczma Naleśnikarnia: specjał Zembaczyna",
+  "Pobierz E-STEROWNIK i aktualne dane rozkładowe",
+  "Plus quam domum laganorum perdere possumus – nie tylko naleśniki potrafimy spartaczyć",
+  "Spacer: Zamek Ruperta, Ratusz, Hala targowa, Plaża Zagaje",
+  "TV Zembaczyn – program fikcyjny, miasto prawie prawdziwe"
+ ],
+ "logo": "<div class=\"lg lg-zem\" ><i>Z</i><span>TV ZEMBACZYN</span></div>",
+ "dayparts": [
+  {
+   "from": 6,
+   "to": 9,
+   "name": "Pasmo poranne",
+   "items": [
+    "Dzien_Dobry_Zembaczyn",
+    "TV_Zembaczyn_Reklamy_1",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Kawa_Z_ZKM",
+    "Straz_Lesna_Dzien_W_Lesie",
+    "Zembaczyn_Info",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_2",
+    "Zembaczyn_Swiateczny"
+   ]
+  },
+  {
+   "from": 9,
+   "to": 12,
+   "name": "Pasmo komunikacyjne ZKM",
+   "items": [
+    "Linie_Na_Zywo",
+    "E_Sterownik_Szkola_Kierowcy",
+    "TV_Zembaczyn_Reklamy_3",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Historia_Komunikacji_Miejskiej",
+    "Profesor_Kostka_Jak_Znalezc_Linie",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_4",
+    "Spacerownik_Stare_Miasto"
+   ]
+  },
+  {
+   "from": 12,
+   "to": 14,
+   "name": "Pasmo obiadowe",
+   "items": [
+    "Kuchnia_Nalesnikowa",
+    "TV_Zembaczyn_Reklamy_5",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Atlas_Zembaczyna",
+    "Szef_Roman_Nalesniki_W_Trzech_Krokach",
+    "Zembaczyn_Gospodarczy",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_6",
+    "Zembaczyn_Na_Zakupach_I_W_Biurze"
+   ]
+  },
+  {
+   "from": 14,
+   "to": 17,
+   "name": "Pasmo serialowe i animacji",
+   "items": [
+    "Na_Linii_Odc_1_Spozniony_Autobus",
+    "TV_Zembaczyn_Reklamy_7",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Dom_Nalesnika_Odc_1_Przepis_Na_Szczescie",
+    "Nalesnik_Nikodem_I_Wielka_Patelnia",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_8",
+    "Na_Linii_Odc_2_Kontrola_Biletow",
+    "TV_Zembaczyn_Reklamy_9",
+    "Robot_Rysio_I_Mapa_Blokow",
+    "Dom_Nalesnika_Odc_2_Gosc_Z_Metra"
+   ]
+  },
+  {
+   "from": 17,
+   "to": 19,
+   "name": "Magazyn miejski",
+   "items": [
+    "Spacerownik_Stare_Miasto",
+    "Zembaczyn_Gospodarczy",
+    "TV_Zembaczyn_Reklamy_10",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Porty_I_Przestworza",
+    "Wielki_Dzien_W_Porcie_Bryza",
+    "Detektyw_Ratusz_Sprawa_Skradzionego_Rozkladu",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_11",
+    "Zembaczyn_Na_Zakupach_I_W_Biurze"
+   ]
+  },
+  {
+   "from": 19,
+   "to": 20,
+   "name": "Wiadomości i pogoda",
+   "items": [
+    "Zembaczyn_Info",
+    "TV_Zembaczyn_Reklamy_12",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Zembaczyn_Info_Wydanie_Wieczorne",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_13"
+   ]
+  },
+  {
+   "from": 20,
+   "to": 23,
+   "name": "Prime time: seriale i animacje",
+   "items": [
+    "Radni_Spod_Biedry_Odc_1_Nos_Parowka_I_Apteczny_Milion",
+    "TV_Zembaczyn_Reklamy_14",
+    "Radni_Spod_Biedry_Odc_2_Teleki_Kontra_Paragon_Grozy",
+    "TV_Zembaczyn_Reklamy_15",
+    "Radni_Spod_Biedry_Odc_3_Bigos_Z_Lodow_I_Kryzys_Na_Malborskiej",
+    "TV_Zembaczyn_Reklamy_16",
+    "Radni_Spod_Biedry_Odc_4_Radni_Na_Zamku_Nafaso_Spotyka_Ksiecia_Ruperta",
+    "TV_Zembaczyn_Reklamy_17",
+    "Metro_Zero_Odc_1_Zaginiony_Sklad",
+    "TV_Zembaczyn_Reklamy_18",
+    "Ident_Stacji",
+    "Zapowiedzi",
+    "Metro_Zero_3D_Blokowa_Zagadka",
+    "Metro_Zero_Odc_2_Stacja_Ktorej_Nie_Ma",
+    "Kosmiczny_Autobus_ZKM",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_19",
+    "Dom_Nalesnika_Odc_2_Gosc_Z_Metra",
+    "TV_Zembaczyn_Reklamy_20",
+    "Na_Linii_Odc_2_Kontrola_Biletow"
+   ]
+  },
+  {
+   "from": 23,
+   "to": 6,
+   "name": "Pasmo nocne",
+   "items": [
+    "Metro_Po_Polnocy",
+    "Plus_Quam",
+    "Wigilia_W_Karczmie",
+    "Zapowiedzi",
+    "Ident_Stacji",
+    "TV_Zembaczyn_Reklamy_21",
+    "Zembaczyn_Swiateczny"
+   ]
+  }
+ ],
+ "adBlocks": {
+  "TV_Zembaczyn_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "turkey",
+     "dur": 16.47678571428571,
+     "spot": "KFC",
+     "ad": {
+      "v": "turkey",
+      "n": "KFC",
+      "tag": "Coś chrupiącego na dziś",
+      "cta": "Zamów wiaderko",
+      "c": [
+       "#8f0018",
+       "#E4002B"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"14\" fill=\"#E4002B\"/><g fill=\"#fff\"><rect x=\"14\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"30\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"46\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"62\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"78\" y=\"68\" width=\"8\" height=\"24\"/></g><text x=\"50\" y=\"58\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">KFC</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Poproszę coś chrupiącego."
+       ],
+       [
+        "Lektor",
+        "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy."
+       ],
+       [
+        "Lektor",
+        "KFC. Zjedz coś chrupiącego."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Poproszę coś chrupiącego.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "KFC. Zjedz coś chrupiącego.",
+       "at": 13.007142857142856,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "meadow",
+     "dur": 16.17142857142857,
+     "spot": "Hala targowa",
+     "ad": {
+      "v": "meadow",
+      "n": "Hala targowa",
+      "tag": "Świeże warzywa, stare plotki",
+      "cta": "Ceny jak na hali",
+      "c": [
+       "#166534",
+       "#84cc16"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Pomidory po dwa złote? To prawda?"
+       ],
+       [
+        "Lektor",
+        "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe."
+       ],
+       [
+        "Lektor",
+        "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg13\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#84cc16\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg13)\"/><rect x=\"20\" y=\"38\" width=\"60\" height=\"42\" rx=\"4\" fill=\"#fff\"/><path d=\"M20 52H80M20 66H80\" stroke=\"#166534\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"28\" r=\"9\" fill=\"#fff\"/><circle cx=\"52\" cy=\"26\" r=\"9\" fill=\"#fff\"/><circle cx=\"68\" cy=\"29\" r=\"8\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Pomidory po dwa złote? To prawda?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe.",
+       "at": 4.428571428571428,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza.",
+       "at": 10.210714285714285,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 19.0675,
+     "spot": "ZKM Zembaczyn",
+     "ad": {
+      "v": "xmas",
+      "n": "ZKM Zembaczyn",
+      "tag": "Jedź i nie licz przystanków",
+      "cta": "Szukaj linii lub przystanku",
+      "c": [
+       "#0c4a6e",
+       "#0ea5e9"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Ile przystanków do Ratusza?"
+       ],
+       [
+        "Lektor",
+        "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września."
+       ],
+       [
+        "Lektor",
+        "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg15\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0c4a6e\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg15)\"/><rect x=\"16\" y=\"28\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#fff\"/><rect x=\"24\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"43\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"62\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><circle cx=\"32\" cy=\"72\" r=\"7\" fill=\"#fff\"/><circle cx=\"68\" cy=\"72\" r=\"7\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Ile przystanków do Ratusza?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września.",
+       "at": 4.029999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz.",
+       "at": 11.981785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 83.53882352941176,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_2": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pedestrians",
+     "dur": 17.13501552795031,
+     "spot": "McDonald’s",
+     "ad": {
+      "v": "pedestrians",
+      "n": "McDonald’s",
+      "tag": "Zestaw, który zna każdy",
+      "cta": "Wpadnij na zestaw",
+      "c": [
+       "#a81f15",
+       "#DA291C"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"22\" fill=\"#DA291C\"/><path d=\"M20 78V42Q20 20 33 20Q46 20 50 44Q54 20 67 20Q80 20 80 42V78\" fill=\"none\" stroke=\"#FFC72C\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ja chcę zestaw z zabawką!"
+       ],
+       [
+        "Lektor",
+        "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży."
+       ],
+       [
+        "Lektor",
+        "McDonald’s. Wpadnij na zestaw."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mamo, ja chcę zestaw z zabawką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży.",
+       "at": 4.026086956521739,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "McDonald’s. Wpadnij na zestaw.",
+       "at": 13.424301242236025,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "beach",
+     "dur": 14.019953416149068,
+     "spot": "Plaża Zagaje",
+     "ad": {
+      "v": "beach",
+      "n": "Plaża Zagaje",
+      "tag": "Piasek z kostek, woda z wyobraźni",
+      "cta": "Przyjdź z ręcznikiem",
+      "c": [
+       "#0369a1",
+       "#f59e0b"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, a tu jest morze?"
+       ],
+       [
+        "Lektor",
+        "Plaża Zagaje: piasek z kostek, woda z wyobraźni i widok bez ceny."
+       ],
+       [
+        "Lektor",
+        "Plaża Zagaje. Weź ręcznik, zostaw rozkład."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg16\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0369a1\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg16)\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#fff\"/><path d=\"M50 14V26M50 74V86M14 50H26M74 50H86M24 24L32 32M68 68L76 76M24 76L32 68M68 32L76 24\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, a tu jest morze?",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Plaża Zagaje: piasek z kostek, woda z wyobraźni i widok bez ceny.",
+       "at": 3.321739130434783,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Plaża Zagaje. Weź ręcznik, zostaw rozkład.",
+       "at": 9.344953416149067,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "flowers",
+     "dur": 13.664285714285713,
+     "spot": "Ogród Botaniczny",
+     "ad": {
+      "v": "flowers",
+      "n": "Ogród Botaniczny",
+      "tag": "Rośliny, które widziały więcej niż Ty",
+      "cta": "Bilety w kasie",
+      "c": [
+       "#14532d",
+       "#22c55e"
+      ],
+      "d": 11,
+      "lines": [
+       [
+        "Pani",
+        "Co to za kwiat?"
+       ],
+       [
+        "Lektor",
+        "W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem."
+       ],
+       [
+        "Lektor",
+        "Ogród Botaniczny. Tu się zakwita."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg17\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#14532d\"/><stop offset=\"1\" stop-color=\"#22c55e\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg17)\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(288 50 50)\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Co to za kwiat?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem.",
+       "at": 2.8857142857142852,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Ogród Botaniczny. Tu się zakwita.",
+       "at": 9.712499999999999,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cabin",
+     "dur": 18.737499999999997,
+     "spot": "Hotel Cobus",
+     "ad": {
+      "v": "cabin",
+      "n": "Hotel Cobus",
+      "tag": "Nocleg w sercu Kobylina",
+      "cta": "Zarezerwuj pokój",
+      "c": [
+       "#1e3a8a",
+       "#fbbf24"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Pani",
+        "Gdzie w Zembaczynie można się porządnie wyspać?"
+       ],
+       [
+        "Lektor",
+        "Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower."
+       ],
+       [
+        "Lektor",
+        "Hotel Cobus. Zamelduj się po swojemu."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg29\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e3a8a\"/><stop offset=\"1\" stop-color=\"#fbbf24\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg29)\"/><rect x=\"14\" y=\"52\" width=\"72\" height=\"16\" rx=\"4\" fill=\"#fff\"/><rect x=\"14\" y=\"36\" width=\"10\" height=\"46\" fill=\"#fff\"/><rect x=\"76\" y=\"48\" width=\"10\" height=\"34\" fill=\"#fff\"/><rect x=\"30\" y=\"42\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Gdzie w Zembaczynie można się porządnie wyspać?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower.",
+       "at": 5.628571428571427,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hotel Cobus. Zamelduj się po swojemu.",
+       "at": 14.464285714285712,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 72.55675465838509,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_3": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "salad",
+     "dur": 16.294642857142854,
+     "spot": "Tesco",
+     "ad": {
+      "v": "salad",
+      "n": "Tesco",
+      "tag": "Zakupy do koszyka",
+      "cta": "Zrób zakupy",
+      "c": [
+       "#00539F",
+       "#1d7fd8"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#fff\" stroke=\"#00539F\" stroke-width=\"3\"/><path d=\"M12 26H88\" stroke=\"#00539F\" stroke-width=\"6\"/><path d=\"M12 35H88\" stroke=\"#EE1C2E\" stroke-width=\"6\"/><text x=\"50\" y=\"66\" font-family=\"Arial Black,Arial\" font-style=\"italic\" font-weight=\"900\" font-size=\"25\" text-anchor=\"middle\" fill=\"#00539F\">TESCO</text><path d=\"M12 74H88\" stroke=\"#EE1C2E\" stroke-width=\"6\"/><path d=\"M12 83H88\" stroke=\"#00539F\" stroke-width=\"6\"/></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Mam listę zakupów, ale zgubiłam długopis."
+       ],
+       [
+        "Lektor",
+        "W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór."
+       ],
+       [
+        "Lektor",
+        "Tesco. Zakupy bez zbędnego chodzenia."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mam listę zakupów, ale zgubiłam długopis.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Tesco znajdziesz wszystko do koszyka: od pieczywa po przekąski na wieczór.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Tesco. Zakupy bez zbędnego chodzenia.",
+       "at": 12.02142857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 19.0675,
+     "spot": "ZKM Zembaczyn",
+     "ad": {
+      "v": "xmas",
+      "n": "ZKM Zembaczyn",
+      "tag": "Jedź i nie licz przystanków",
+      "cta": "Szukaj linii lub przystanku",
+      "c": [
+       "#0c4a6e",
+       "#0ea5e9"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Ile przystanków do Ratusza?"
+       ],
+       [
+        "Lektor",
+        "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września."
+       ],
+       [
+        "Lektor",
+        "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg15\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0c4a6e\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg15)\"/><rect x=\"16\" y=\"28\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#fff\"/><rect x=\"24\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"43\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"62\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><circle cx=\"32\" cy=\"72\" r=\"7\" fill=\"#fff\"/><circle cx=\"68\" cy=\"72\" r=\"7\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Ile przystanków do Ratusza?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września.",
+       "at": 4.029999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz.",
+       "at": 11.981785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stones",
+     "dur": 14.017857142857139,
+     "spot": "Parking Podzamcze",
+     "ad": {
+      "v": "stones",
+      "n": "Parking Podzamcze",
+      "tag": "Miejsca są, tylko trzeba je znaleźć",
+      "cta": "Wjazd od strony zamku",
+      "c": [
+       "#374151",
+       "#9ca3af"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pan",
+        "Krążę tu od godziny."
+       ],
+       [
+        "Lektor",
+        "Parking Podzamcze: setki miejsc i jedno, które zawsze jest zajęte."
+       ],
+       [
+        "Lektor",
+        "Parking Podzamcze. Zaparkuj pod zamkiem."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg26\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#374151\"/><stop offset=\"1\" stop-color=\"#9ca3af\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg26)\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"64\" rx=\"10\" fill=\"#fff\"/><text x=\"50\" y=\"68\" font-family=\"Arial Black,Arial\" font-size=\"52\" text-anchor=\"middle\" fill=\"#374151\">P</text></svg>"
+     },
+     "say": [
+      {
+       "t": "Krążę tu od godziny.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Parking Podzamcze: setki miejsc i jedno, które zawsze jest zajęte.",
+       "at": 3.3999999999999995,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Parking Podzamcze. Zaparkuj pod zamkiem.",
+       "at": 9.503571428571426,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "dubai",
+     "dur": 16.075,
+     "spot": "CH Elytra",
+     "ad": {
+      "v": "dubai",
+      "n": "CH Elytra",
+      "tag": "Setki sklepów, jeden parking",
+      "cta": "Zrób zakupy",
+      "c": [
+       "#be185d",
+       "#f472b6"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Idę na chwilę, po jedną rzecz."
+       ],
+       [
+        "Lektor",
+        "Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście."
+       ],
+       [
+        "Lektor",
+        "CH Elytra. Wejdź po jedno, wyjdź z siatką."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg19\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#be185d\"/><stop offset=\"1\" stop-color=\"#f472b6\"/></linearGradient></defs><path d=\"M6 20Q6 6 20 6H62L96 50 62 94H20Q6 94 6 80Z\" fill=\"url(#lg19)\"/><path d=\"M26 40H74L78 84H22Z\" fill=\"#fff\"/><path d=\"M38 40V32Q38 20 50 20T62 32V40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Idę na chwilę, po jedną rzecz.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście.",
+       "at": 4.171428571428571,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "CH Elytra. Wejdź po jedno, wyjdź z siatką.",
+       "at": 11.399999999999999,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 74.455,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_4": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "meadow",
+     "dur": 16.17142857142857,
+     "spot": "Hala targowa",
+     "ad": {
+      "v": "meadow",
+      "n": "Hala targowa",
+      "tag": "Świeże warzywa, stare plotki",
+      "cta": "Ceny jak na hali",
+      "c": [
+       "#166534",
+       "#84cc16"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Pomidory po dwa złote? To prawda?"
+       ],
+       [
+        "Lektor",
+        "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe."
+       ],
+       [
+        "Lektor",
+        "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg13\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#84cc16\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg13)\"/><rect x=\"20\" y=\"38\" width=\"60\" height=\"42\" rx=\"4\" fill=\"#fff\"/><path d=\"M20 52H80M20 66H80\" stroke=\"#166534\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"28\" r=\"9\" fill=\"#fff\"/><circle cx=\"52\" cy=\"26\" r=\"9\" fill=\"#fff\"/><circle cx=\"68\" cy=\"29\" r=\"8\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Pomidory po dwa złote? To prawda?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe.",
+       "at": 4.428571428571428,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza.",
+       "at": 10.210714285714285,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "leaves",
+     "dur": 17.264285714285712,
+     "spot": "Fabryka Dywanów",
+     "ad": {
+      "v": "leaves",
+      "n": "Fabryka Dywanów",
+      "tag": "Dywany, po których chodzą miasta",
+      "cta": "Zamów wzór",
+      "c": [
+       "#7f1d1d",
+       "#e11d48"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Szukam dywanu, który wytrzyma moje dzieci."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów. Pod nogami cały Zembaczyn."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg14\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#e11d48\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg14)\"/><rect x=\"18\" y=\"26\" width=\"64\" height=\"44\" fill=\"#fff\"/><rect x=\"26\" y=\"34\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><path d=\"M18 70V82M30 70V82M42 70V82M54 70V82M66 70V82M78 70V82\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukam dywanu, który wytrzyma moje dzieci.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy.",
+       "at": 5.199999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Fabryka Dywanów. Pod nogami cały Zembaczyn.",
+       "at": 12.50892857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "pedestrians",
+     "dur": 16.053571428571427,
+     "spot": "Piotr i Paweł",
+     "ad": {
+      "v": "pedestrians",
+      "n": "Piotr i Paweł",
+      "tag": "Wejdź po jedno, wyjdź z koszykiem",
+      "cta": "Wpadnij po zakupy",
+      "c": [
+       "#a8161c",
+       "#D2232A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"18\" fill=\"#D2232A\"/><text x=\"50\" y=\"62\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">PiP</text></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Chcę kupić jedną rzecz, a wracam z torbą."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł. Wpadnij po zakupy."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chcę kupić jedną rzecz, a wracam z torbą.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piotr i Paweł. Wpadnij po zakupy.",
+       "at": 12.101785714285713,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 58.489285714285714,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_5": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "dubai",
+     "dur": 17.16785714285714,
+     "spot": "PKO Bank Polski",
+     "ad": {
+      "v": "dubai",
+      "n": "PKO Bank Polski",
+      "tag": "Zadbaj o swoje finanse",
+      "cta": "Zobacz ofertę",
+      "c": [
+       "#002250",
+       "#003574"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"12\" fill=\"#003574\"/><text x=\"50\" y=\"56\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"30\" text-anchor=\"middle\" fill=\"#fff\">PKO</text><text x=\"50\" y=\"76\" font-family=\"Arial,sans-serif\" font-weight=\"700\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\">BANK POLSKI</text></svg>",
+      "lines": [
+       [
+        "Klient",
+        "Chciałbym założyć konto."
+       ],
+       [
+        "Lektor",
+        "PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku."
+       ],
+       [
+        "Lektor",
+        "PKO Bank Polski. Zadbaj o swoje finanse."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chciałbym założyć konto.",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku.",
+       "at": 3.6571428571428575,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "PKO Bank Polski. Zadbaj o swoje finanse.",
+       "at": 12.653571428571428,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "flowers",
+     "dur": 13.664285714285713,
+     "spot": "Ogród Botaniczny",
+     "ad": {
+      "v": "flowers",
+      "n": "Ogród Botaniczny",
+      "tag": "Rośliny, które widziały więcej niż Ty",
+      "cta": "Bilety w kasie",
+      "c": [
+       "#14532d",
+       "#22c55e"
+      ],
+      "d": 11,
+      "lines": [
+       [
+        "Pani",
+        "Co to za kwiat?"
+       ],
+       [
+        "Lektor",
+        "W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem."
+       ],
+       [
+        "Lektor",
+        "Ogród Botaniczny. Tu się zakwita."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg17\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#14532d\"/><stop offset=\"1\" stop-color=\"#22c55e\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg17)\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(288 50 50)\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Co to za kwiat?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem.",
+       "at": 2.8857142857142852,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Ogród Botaniczny. Tu się zakwita.",
+       "at": 9.712499999999999,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "golden",
+     "dur": 18.308928571428574,
+     "spot": "Huta Zembaczyn SA",
+     "ad": {
+      "v": "golden",
+      "n": "Huta Zembaczyn SA",
+      "tag": "Stal, z której robimy wszystko",
+      "cta": "Praca na hucie",
+      "c": [
+       "#7c2d12",
+       "#fb923c"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Szef",
+        "Szukamy ludzi z żelazną cierpliwością."
+       ],
+       [
+        "Lektor",
+        "Huta Zembaczyn: stal na mosty, szyny i inne rzeczy, które powinny wytrzymać."
+       ],
+       [
+        "Lektor",
+        "Huta Zembaczyn. Trwałe jak rozkład, którego nikt nie zmienia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg23\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7c2d12\"/><stop offset=\"1\" stop-color=\"#fb923c\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg23)\"/><path d=\"M50 14Q70 38 70 58Q70 82 50 84T30 58Q30 44 42 34Q42 48 50 50Q56 38 50 14Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukamy ludzi z żelazną cierpliwością.",
+       "at": 0.8,
+       "who": "Szef",
+       "p": 0.6,
+       "r": 0.95
+      },
+      {
+       "t": "Huta Zembaczyn: stal na mosty, szyny i inne rzeczy, które powinny wytrzymać.",
+       "at": 5.2,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Huta Zembaczyn. Trwałe jak rozkład, którego nikt nie zmienia.",
+       "at": 12.107142857142858,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 80.9641806722689,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_6": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "wheat",
+     "dur": 14.0275,
+     "spot": "Carrefour",
+     "ad": {
+      "v": "wheat",
+      "n": "Carrefour",
+      "tag": "Znajdź swój koszyk",
+      "cta": "Zajrzyj do sklepu",
+      "c": [
+       "#004E9F",
+       "#E4032E"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"12\" fill=\"#fff\" stroke=\"#004E9F\" stroke-width=\"3\"/><polygon points=\"14,50 45,18 45,82\" fill=\"#E4032E\"/><polygon points=\"86,50 55,18 55,82\" fill=\"#004E9F\"/><circle cx=\"50\" cy=\"50\" r=\"7\" fill=\"#fff\"/></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Gdzie tu są makarony?"
+       ],
+       [
+        "Lektor",
+        "Carrefour: szeroki wybór produktów, od świeżych warzyw po artykuły do domu."
+       ],
+       [
+        "Lektor",
+        "Carrefour. Znajdź swój koszyk."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Gdzie tu są makarony?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Carrefour: szeroki wybór produktów, od świeżych warzyw po artykuły do domu.",
+       "at": 3.49,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Carrefour. Znajdź swój koszyk.",
+       "at": 10.316785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 17.762499999999996,
+     "spot": "ZembAI",
+     "ad": {
+      "v": "stars",
+      "n": "ZembAI",
+      "tag": "Mądrzejsze, niż się wydaje",
+      "cta": "Zapytaj ZembAI",
+      "c": [
+       "#312e81",
+       "#a855f7"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Klient",
+        "Czy sztuczna inteligencja zrobi mi naleśnika?"
+       ],
+       [
+        "Lektor",
+        "ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki."
+       ],
+       [
+        "Lektor",
+        "ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg18\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#312e81\"/><stop offset=\"1\" stop-color=\"#a855f7\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg18)\"/><rect x=\"30\" y=\"30\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fff\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#312e81\"/><path d=\"M38 22V30M50 22V30M62 22V30M38 70V78M50 70V78M62 70V78M22 38H30M22 50H30M22 62H30M70 38H78M70 50H78M70 62H78\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy sztuczna inteligencja zrobi mi naleśnika?",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki.",
+       "at": 5.457142857142856,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy.",
+       "at": 11.72142857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "dubai",
+     "dur": 14.676785714285712,
+     "spot": "Piramida – apartamenty",
+     "ad": {
+      "v": "dubai",
+      "n": "Piramida – apartamenty",
+      "tag": "Widok na wieczność",
+      "cta": "Umów oglądanie",
+      "c": [
+       "#854d0e",
+       "#eab308"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Czy z okna widać Ratusz?"
+       ],
+       [
+        "Lektor",
+        "Apartamenty w Piramidzie: trójkątne okna, kwadratowe ceny, widok na wieczność."
+       ],
+       [
+        "Lektor",
+        "Piramida. Zamieszkaj na szczycie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg24\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#854d0e\"/><stop offset=\"1\" stop-color=\"#eab308\"/></linearGradient></defs><polygon points=\"50,2 98,50 50,98 2,50\" fill=\"url(#lg24)\"/><polygon points=\"50,18 88,80 12,80\" fill=\"#fff\"/><path d=\"M50 18V80\" stroke=\"#854d0e\" stroke-width=\"3\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy z okna widać Ratusz?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Apartamenty w Piramidzie: trójkątne okna, kwadratowe ceny, widok na wieczność.",
+       "at": 3.6571428571428575,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piramida. Zamieszkaj na szczycie.",
+       "at": 10.724999999999998,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "pcb",
+     "dur": 17.270206766917294,
+     "spot": "Korolin Plaza",
+     "ad": {
+      "v": "pcb",
+      "n": "Korolin Plaza",
+      "tag": "Biura, w których spotkania zaczynają się o czasie",
+      "cta": "Wynajmij biuro",
+      "c": [
+       "#334155",
+       "#94a3b8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Szef",
+        "Spotkanie o dziewiątej? Będzie o dziewiątej."
+       ],
+       [
+        "Lektor",
+        "Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech."
+       ],
+       [
+        "Lektor",
+        "Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg28\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#334155\"/><stop offset=\"1\" stop-color=\"#94a3b8\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg28)\"/><rect x=\"30\" y=\"16\" width=\"40\" height=\"68\" fill=\"#fff\"/><path d=\"M38 28H46M54 28H62M38 42H46M54 42H62M38 56H46M54 56H62\" stroke=\"#334155\" stroke-width=\"5\"/><rect x=\"44\" y=\"68\" width=\"12\" height=\"16\" fill=\"#334155\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Spotkanie o dziewiątej? Będzie o dziewiątej.",
+       "at": 0.8,
+       "who": "Szef",
+       "p": 0.6,
+       "r": 0.95
+      },
+      {
+       "t": "Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech.",
+       "at": 5.768421052631579,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie.",
+       "at": 12.032706766917293,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 72.736992481203,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_7": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "gull",
+     "dur": 12.581071428571427,
+     "spot": "Sklep firmowy G. Mewa",
+     "ad": {
+      "v": "gull",
+      "n": "Sklep firmowy G. Mewa",
+      "tag": "Zajrzyj, zanim zajrzy konkurencja",
+      "cta": "Zapraszamy",
+      "c": [
+       "#075985",
+       "#38bdf8"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pan",
+        "Czy macie coś z mewą?"
+       ],
+       [
+        "Lektor",
+        "Sklep firmowy G. Mewa: tu wszystko ma charakter i trochę pierza."
+       ],
+       [
+        "Lektor",
+        "G. Mewa. Lot na zakupy."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg20\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#075985\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg20)\"/><path d=\"M10 52Q28 24 50 50Q72 24 90 52Q72 42 50 62Q28 42 10 52Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy macie coś z mewą?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Sklep firmowy G. Mewa: tu wszystko ma charakter i trochę pierza.",
+       "at": 3.49,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "G. Mewa. Lot na zakupy.",
+       "at": 9.432857142857141,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "beach",
+     "dur": 14.019953416149068,
+     "spot": "Plaża Zagaje",
+     "ad": {
+      "v": "beach",
+      "n": "Plaża Zagaje",
+      "tag": "Piasek z kostek, woda z wyobraźni",
+      "cta": "Przyjdź z ręcznikiem",
+      "c": [
+       "#0369a1",
+       "#f59e0b"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, a tu jest morze?"
+       ],
+       [
+        "Lektor",
+        "Plaża Zagaje: piasek z kostek, woda z wyobraźni i widok bez ceny."
+       ],
+       [
+        "Lektor",
+        "Plaża Zagaje. Weź ręcznik, zostaw rozkład."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg16\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0369a1\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg16)\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#fff\"/><path d=\"M50 14V26M50 74V86M14 50H26M74 50H86M24 24L32 32M68 68L76 76M24 76L32 68M68 32L76 24\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Mamo, a tu jest morze?",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "Plaża Zagaje: piasek z kostek, woda z wyobraźni i widok bez ceny.",
+       "at": 3.321739130434783,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Plaża Zagaje. Weź ręcznik, zostaw rozkład.",
+       "at": 9.344953416149067,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 58.42413408841797,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_8": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "meadow",
+     "dur": 14.496785714285714,
+     "spot": "Auchan",
+     "ad": {
+      "v": "meadow",
+      "n": "Auchan",
+      "tag": "Zakupy bez pośpiechu",
+      "cta": "Wybierz się całą rodziną",
+      "c": [
+       "#b0001a",
+       "#E2001A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#E2001A\"/><text x=\"50\" y=\"72\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"64\" text-anchor=\"middle\" fill=\"#fff\">A</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Idziemy na zakupy rodzinnie."
+       ],
+       [
+        "Lektor",
+        "Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu."
+       ],
+       [
+        "Lektor",
+        "Auchan. Zakupy bez pośpiechu."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Idziemy na zakupy rodzinnie.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Auchan: duży sklep, szerokie alejki i wszystko, czego potrzebujesz w domu.",
+       "at": 4.12,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Auchan. Zakupy bez pośpiechu.",
+       "at": 10.866428571428571,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "dubai",
+     "dur": 16.075,
+     "spot": "CH Elytra",
+     "ad": {
+      "v": "dubai",
+      "n": "CH Elytra",
+      "tag": "Setki sklepów, jeden parking",
+      "cta": "Zrób zakupy",
+      "c": [
+       "#be185d",
+       "#f472b6"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Idę na chwilę, po jedną rzecz."
+       ],
+       [
+        "Lektor",
+        "Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście."
+       ],
+       [
+        "Lektor",
+        "CH Elytra. Wejdź po jedno, wyjdź z siatką."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg19\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#be185d\"/><stop offset=\"1\" stop-color=\"#f472b6\"/></linearGradient></defs><path d=\"M6 20Q6 6 20 6H62L96 50 62 94H20Q6 94 6 80Z\" fill=\"url(#lg19)\"/><path d=\"M26 40H74L78 84H22Z\" fill=\"#fff\"/><path d=\"M38 40V32Q38 20 50 20T62 32V40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Idę na chwilę, po jedną rzecz.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście.",
+       "at": 4.171428571428571,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "CH Elytra. Wejdź po jedno, wyjdź z siatką.",
+       "at": 11.399999999999999,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 19.0675,
+     "spot": "ZKM Zembaczyn",
+     "ad": {
+      "v": "xmas",
+      "n": "ZKM Zembaczyn",
+      "tag": "Jedź i nie licz przystanków",
+      "cta": "Szukaj linii lub przystanku",
+      "c": [
+       "#0c4a6e",
+       "#0ea5e9"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Ile przystanków do Ratusza?"
+       ],
+       [
+        "Lektor",
+        "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września."
+       ],
+       [
+        "Lektor",
+        "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg15\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0c4a6e\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg15)\"/><rect x=\"16\" y=\"28\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#fff\"/><rect x=\"24\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"43\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"62\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><circle cx=\"32\" cy=\"72\" r=\"7\" fill=\"#fff\"/><circle cx=\"68\" cy=\"72\" r=\"7\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Ile przystanków do Ratusza?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września.",
+       "at": 4.029999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz.",
+       "at": 11.981785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "sky",
+     "dur": 15.551071428571426,
+     "spot": "Lotnisko Bryza (w budowie)",
+     "ad": {
+      "v": "sky",
+      "n": "Lotnisko Bryza (w budowie)",
+      "tag": "Już wkrótce polecisz stąd. Prawie",
+      "cta": "Śledź postępy budowy",
+      "c": [
+       "#1e293b",
+       "#38bdf8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Poproszę bilet do Zembaczyna."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza. W budowie, ale z ambicjami."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg21\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e293b\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg21)\"/><path d=\"M50 14L58 40 90 58V66L58 56 56 76 66 84V90L50 86 34 90V84L44 76 42 56 10 66V58L42 40Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Poproszę bilet do Zembaczyna.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Lotnisko Bryza. W budowie, ale z ambicjami.",
+       "at": 10.795714285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 74.19035714285712,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_9": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "drone",
+     "dur": 13.526071428571427,
+     "spot": "DiX",
+     "ad": {
+      "v": "drone",
+      "n": "DiX",
+      "tag": "Sklep tak daleko, że ma własną pogodę",
+      "cta": "Pojedź, zobaczysz",
+      "c": [
+       "#0f172a",
+       "#14b8a6"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Gdzie jest ten DiX?"
+       ],
+       [
+        "Lektor",
+        "DiX leży daleko od centrum, więc dojazd to już część zakupów."
+       ],
+       [
+        "Lektor",
+        "DiX. Warto jechać, zanim się rozmyślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg27\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0f172a\"/><stop offset=\"1\" stop-color=\"#14b8a6\"/></linearGradient></defs><path d=\"M6 20Q6 6 20 6H62L96 50 62 94H20Q6 94 6 80Z\" fill=\"url(#lg27)\"/><path d=\"M14 24H28L38 62H74L82 36H32\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"76\" r=\"6\" fill=\"#fff\"/><circle cx=\"68\" cy=\"76\" r=\"6\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Gdzie jest ten DiX?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "DiX leży daleko od centrum, więc dojazd to już część zakupów.",
+       "at": 3.3099999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "DiX. Warto jechać, zanim się rozmyślisz.",
+       "at": 9.011785714285715,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "pedestrians",
+     "dur": 16.053571428571427,
+     "spot": "Piotr i Paweł",
+     "ad": {
+      "v": "pedestrians",
+      "n": "Piotr i Paweł",
+      "tag": "Wejdź po jedno, wyjdź z koszykiem",
+      "cta": "Wpadnij po zakupy",
+      "c": [
+       "#a8161c",
+       "#D2232A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"18\" fill=\"#D2232A\"/><text x=\"50\" y=\"62\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">PiP</text></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Chcę kupić jedną rzecz, a wracam z torbą."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł. Wpadnij po zakupy."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chcę kupić jedną rzecz, a wracam z torbą.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piotr i Paweł. Wpadnij po zakupy.",
+       "at": 12.101785714285713,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cabin",
+     "dur": 18.737499999999997,
+     "spot": "Hotel Cobus",
+     "ad": {
+      "v": "cabin",
+      "n": "Hotel Cobus",
+      "tag": "Nocleg w sercu Kobylina",
+      "cta": "Zarezerwuj pokój",
+      "c": [
+       "#1e3a8a",
+       "#fbbf24"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Pani",
+        "Gdzie w Zembaczynie można się porządnie wyspać?"
+       ],
+       [
+        "Lektor",
+        "Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower."
+       ],
+       [
+        "Lektor",
+        "Hotel Cobus. Zamelduj się po swojemu."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg29\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e3a8a\"/><stop offset=\"1\" stop-color=\"#fbbf24\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg29)\"/><rect x=\"14\" y=\"52\" width=\"72\" height=\"16\" rx=\"4\" fill=\"#fff\"/><rect x=\"14\" y=\"36\" width=\"10\" height=\"46\" fill=\"#fff\"/><rect x=\"76\" y=\"48\" width=\"10\" height=\"34\" fill=\"#fff\"/><rect x=\"30\" y=\"42\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Gdzie w Zembaczynie można się porządnie wyspać?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower.",
+       "at": 5.628571428571427,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hotel Cobus. Zamelduj się po swojemu.",
+       "at": 14.464285714285712,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 57.317142857142855,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_10": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "leaves",
+     "dur": 17.264285714285712,
+     "spot": "Fabryka Dywanów",
+     "ad": {
+      "v": "leaves",
+      "n": "Fabryka Dywanów",
+      "tag": "Dywany, po których chodzą miasta",
+      "cta": "Zamów wzór",
+      "c": [
+       "#7f1d1d",
+       "#e11d48"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Szukam dywanu, który wytrzyma moje dzieci."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów. Pod nogami cały Zembaczyn."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg14\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#e11d48\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg14)\"/><rect x=\"18\" y=\"26\" width=\"64\" height=\"44\" fill=\"#fff\"/><rect x=\"26\" y=\"34\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><path d=\"M18 70V82M30 70V82M42 70V82M54 70V82M66 70V82M78 70V82\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukam dywanu, który wytrzyma moje dzieci.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy.",
+       "at": 5.199999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Fabryka Dywanów. Pod nogami cały Zembaczyn.",
+       "at": 12.50892857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "golden",
+     "dur": 18.308928571428574,
+     "spot": "Huta Zembaczyn SA",
+     "ad": {
+      "v": "golden",
+      "n": "Huta Zembaczyn SA",
+      "tag": "Stal, z której robimy wszystko",
+      "cta": "Praca na hucie",
+      "c": [
+       "#7c2d12",
+       "#fb923c"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Szef",
+        "Szukamy ludzi z żelazną cierpliwością."
+       ],
+       [
+        "Lektor",
+        "Huta Zembaczyn: stal na mosty, szyny i inne rzeczy, które powinny wytrzymać."
+       ],
+       [
+        "Lektor",
+        "Huta Zembaczyn. Trwałe jak rozkład, którego nikt nie zmienia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg23\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7c2d12\"/><stop offset=\"1\" stop-color=\"#fb923c\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg23)\"/><path d=\"M50 14Q70 38 70 58Q70 82 50 84T30 58Q30 44 42 34Q42 48 50 50Q56 38 50 14Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukamy ludzi z żelazną cierpliwością.",
+       "at": 0.8,
+       "who": "Szef",
+       "p": 0.6,
+       "r": 0.95
+      },
+      {
+       "t": "Huta Zembaczyn: stal na mosty, szyny i inne rzeczy, które powinny wytrzymać.",
+       "at": 5.2,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Huta Zembaczyn. Trwałe jak rozkład, którego nikt nie zmienia.",
+       "at": 12.107142857142858,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "meadow",
+     "dur": 16.17142857142857,
+     "spot": "Hala targowa",
+     "ad": {
+      "v": "meadow",
+      "n": "Hala targowa",
+      "tag": "Świeże warzywa, stare plotki",
+      "cta": "Ceny jak na hali",
+      "c": [
+       "#166534",
+       "#84cc16"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Pomidory po dwa złote? To prawda?"
+       ],
+       [
+        "Lektor",
+        "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe."
+       ],
+       [
+        "Lektor",
+        "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg13\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#84cc16\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg13)\"/><rect x=\"20\" y=\"38\" width=\"60\" height=\"42\" rx=\"4\" fill=\"#fff\"/><path d=\"M20 52H80M20 66H80\" stroke=\"#166534\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"28\" r=\"9\" fill=\"#fff\"/><circle cx=\"52\" cy=\"26\" r=\"9\" fill=\"#fff\"/><circle cx=\"68\" cy=\"29\" r=\"8\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Pomidory po dwa złote? To prawda?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe.",
+       "at": 4.428571428571428,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza.",
+       "at": 10.210714285714285,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 60.74464285714286,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_11": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cliffwaves",
+     "dur": 16.974999999999998,
+     "spot": "Port Bryza i Port Fermata",
+     "ad": {
+      "v": "cliffwaves",
+      "n": "Port Bryza i Port Fermata",
+      "tag": "Dwa porty, jedno morze",
+      "cta": "Rejsy bez rozkładu",
+      "c": [
+       "#0f172a",
+       "#0ea5e9"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Pan",
+        "Z którego portu odpływa ten statek?"
+       ],
+       [
+        "Lektor",
+        "Z Portu Bryza albo z Portu Fermata, o ile kapitan pamięta, który z nich dziś otwarto."
+       ],
+       [
+        "Lektor",
+        "Porty Zembaczyna. Dwa porty, jedno morze."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg22\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0f172a\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg22)\"/><circle cx=\"50\" cy=\"24\" r=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M50 32V82M30 48H70M20 62Q28 82 50 82T80 62\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Z którego portu odpływa ten statek?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Z Portu Bryza albo z Portu Fermata, o ile kapitan pamięta, który z nich dziś otwarto.",
+       "at": 4.75,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Porty Zembaczyna. Dwa porty, jedno morze.",
+       "at": 12.380357142857141,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "sky",
+     "dur": 15.551071428571426,
+     "spot": "Lotnisko Bryza (w budowie)",
+     "ad": {
+      "v": "sky",
+      "n": "Lotnisko Bryza (w budowie)",
+      "tag": "Już wkrótce polecisz stąd. Prawie",
+      "cta": "Śledź postępy budowy",
+      "c": [
+       "#1e293b",
+       "#38bdf8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Poproszę bilet do Zembaczyna."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza. W budowie, ale z ambicjami."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg21\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e293b\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg21)\"/><path d=\"M50 14L58 40 90 58V66L58 56 56 76 66 84V90L50 86 34 90V84L44 76 42 56 10 66V58L42 40Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Poproszę bilet do Zembaczyna.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Lotnisko Bryza. W budowie, ale z ambicjami.",
+       "at": 10.795714285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 17.762499999999996,
+     "spot": "ZembAI",
+     "ad": {
+      "v": "stars",
+      "n": "ZembAI",
+      "tag": "Mądrzejsze, niż się wydaje",
+      "cta": "Zapytaj ZembAI",
+      "c": [
+       "#312e81",
+       "#a855f7"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Klient",
+        "Czy sztuczna inteligencja zrobi mi naleśnika?"
+       ],
+       [
+        "Lektor",
+        "ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki."
+       ],
+       [
+        "Lektor",
+        "ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg18\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#312e81\"/><stop offset=\"1\" stop-color=\"#a855f7\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg18)\"/><rect x=\"30\" y=\"30\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fff\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#312e81\"/><path d=\"M38 22V30M50 22V30M62 22V30M38 70V78M50 70V78M62 70V78M22 38H30M22 50H30M22 62H30M70 38H78M70 50H78M70 62H78\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy sztuczna inteligencja zrobi mi naleśnika?",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki.",
+       "at": 5.457142857142856,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy.",
+       "at": 11.72142857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 59.28857142857142,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_12": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "turkey",
+     "dur": 16.47678571428571,
+     "spot": "KFC",
+     "ad": {
+      "v": "turkey",
+      "n": "KFC",
+      "tag": "Coś chrupiącego na dziś",
+      "cta": "Zamów wiaderko",
+      "c": [
+       "#8f0018",
+       "#E4002B"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"14\" fill=\"#E4002B\"/><g fill=\"#fff\"><rect x=\"14\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"30\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"46\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"62\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"78\" y=\"68\" width=\"8\" height=\"24\"/></g><text x=\"50\" y=\"58\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">KFC</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Poproszę coś chrupiącego."
+       ],
+       [
+        "Lektor",
+        "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy."
+       ],
+       [
+        "Lektor",
+        "KFC. Zjedz coś chrupiącego."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Poproszę coś chrupiącego.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "KFC. Zjedz coś chrupiącego.",
+       "at": 13.007142857142856,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stones",
+     "dur": 14.017857142857139,
+     "spot": "Parking Podzamcze",
+     "ad": {
+      "v": "stones",
+      "n": "Parking Podzamcze",
+      "tag": "Miejsca są, tylko trzeba je znaleźć",
+      "cta": "Wjazd od strony zamku",
+      "c": [
+       "#374151",
+       "#9ca3af"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pan",
+        "Krążę tu od godziny."
+       ],
+       [
+        "Lektor",
+        "Parking Podzamcze: setki miejsc i jedno, które zawsze jest zajęte."
+       ],
+       [
+        "Lektor",
+        "Parking Podzamcze. Zaparkuj pod zamkiem."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg26\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#374151\"/><stop offset=\"1\" stop-color=\"#9ca3af\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg26)\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"64\" rx=\"10\" fill=\"#fff\"/><text x=\"50\" y=\"68\" font-family=\"Arial Black,Arial\" font-size=\"52\" text-anchor=\"middle\" fill=\"#374151\">P</text></svg>"
+     },
+     "say": [
+      {
+       "t": "Krążę tu od godziny.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Parking Podzamcze: setki miejsc i jedno, które zawsze jest zajęte.",
+       "at": 3.3999999999999995,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Parking Podzamcze. Zaparkuj pod zamkiem.",
+       "at": 9.503571428571426,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "dubai",
+     "dur": 14.676785714285712,
+     "spot": "Piramida – apartamenty",
+     "ad": {
+      "v": "dubai",
+      "n": "Piramida – apartamenty",
+      "tag": "Widok na wieczność",
+      "cta": "Umów oglądanie",
+      "c": [
+       "#854d0e",
+       "#eab308"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Czy z okna widać Ratusz?"
+       ],
+       [
+        "Lektor",
+        "Apartamenty w Piramidzie: trójkątne okna, kwadratowe ceny, widok na wieczność."
+       ],
+       [
+        "Lektor",
+        "Piramida. Zamieszkaj na szczycie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg24\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#854d0e\"/><stop offset=\"1\" stop-color=\"#eab308\"/></linearGradient></defs><polygon points=\"50,2 98,50 50,98 2,50\" fill=\"url(#lg24)\"/><polygon points=\"50,18 88,80 12,80\" fill=\"#fff\"/><path d=\"M50 18V80\" stroke=\"#854d0e\" stroke-width=\"3\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy z okna widać Ratusz?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Apartamenty w Piramidzie: trójkątne okna, kwadratowe ceny, widok na wieczność.",
+       "at": 3.6571428571428575,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piramida. Zamieszkaj na szczycie.",
+       "at": 10.724999999999998,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 76.99453781512604,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_13": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pcb",
+     "dur": 17.270206766917294,
+     "spot": "Korolin Plaza",
+     "ad": {
+      "v": "pcb",
+      "n": "Korolin Plaza",
+      "tag": "Biura, w których spotkania zaczynają się o czasie",
+      "cta": "Wynajmij biuro",
+      "c": [
+       "#334155",
+       "#94a3b8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Szef",
+        "Spotkanie o dziewiątej? Będzie o dziewiątej."
+       ],
+       [
+        "Lektor",
+        "Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech."
+       ],
+       [
+        "Lektor",
+        "Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg28\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#334155\"/><stop offset=\"1\" stop-color=\"#94a3b8\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg28)\"/><rect x=\"30\" y=\"16\" width=\"40\" height=\"68\" fill=\"#fff\"/><path d=\"M38 28H46M54 28H62M38 42H46M54 42H62M38 56H46M54 56H62\" stroke=\"#334155\" stroke-width=\"5\"/><rect x=\"44\" y=\"68\" width=\"12\" height=\"16\" fill=\"#334155\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Spotkanie o dziewiątej? Będzie o dziewiątej.",
+       "at": 0.8,
+       "who": "Szef",
+       "p": 0.6,
+       "r": 0.95
+      },
+      {
+       "t": "Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech.",
+       "at": 5.768421052631579,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie.",
+       "at": 12.032706766917293,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "drone",
+     "dur": 13.526071428571427,
+     "spot": "DiX",
+     "ad": {
+      "v": "drone",
+      "n": "DiX",
+      "tag": "Sklep tak daleko, że ma własną pogodę",
+      "cta": "Pojedź, zobaczysz",
+      "c": [
+       "#0f172a",
+       "#14b8a6"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Gdzie jest ten DiX?"
+       ],
+       [
+        "Lektor",
+        "DiX leży daleko od centrum, więc dojazd to już część zakupów."
+       ],
+       [
+        "Lektor",
+        "DiX. Warto jechać, zanim się rozmyślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg27\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0f172a\"/><stop offset=\"1\" stop-color=\"#14b8a6\"/></linearGradient></defs><path d=\"M6 20Q6 6 20 6H62L96 50 62 94H20Q6 94 6 80Z\" fill=\"url(#lg27)\"/><path d=\"M14 24H28L38 62H74L82 36H32\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"76\" r=\"6\" fill=\"#fff\"/><circle cx=\"68\" cy=\"76\" r=\"6\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Gdzie jest ten DiX?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "DiX leży daleko od centrum, więc dojazd to już część zakupów.",
+       "at": 3.3099999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "DiX. Warto jechać, zanim się rozmyślisz.",
+       "at": 9.011785714285715,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 39.796278195488725,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_14": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "meadow",
+     "dur": 16.17142857142857,
+     "spot": "Hala targowa",
+     "ad": {
+      "v": "meadow",
+      "n": "Hala targowa",
+      "tag": "Świeże warzywa, stare plotki",
+      "cta": "Ceny jak na hali",
+      "c": [
+       "#166534",
+       "#84cc16"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Pomidory po dwa złote? To prawda?"
+       ],
+       [
+        "Lektor",
+        "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe."
+       ],
+       [
+        "Lektor",
+        "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg13\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#166534\"/><stop offset=\"1\" stop-color=\"#84cc16\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg13)\"/><rect x=\"20\" y=\"38\" width=\"60\" height=\"42\" rx=\"4\" fill=\"#fff\"/><path d=\"M20 52H80M20 66H80\" stroke=\"#166534\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"28\" r=\"9\" fill=\"#fff\"/><circle cx=\"52\" cy=\"26\" r=\"9\" fill=\"#fff\"/><circle cx=\"68\" cy=\"29\" r=\"8\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Pomidory po dwa złote? To prawda?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Na Hali targowej warzywa są świeże, a plotki jeszcze świeższe.",
+       "at": 4.428571428571428,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hala targowa. Najlepsze ceny w mieście, niedaleko Ratusza.",
+       "at": 10.210714285714285,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 47.994537815126044,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_15": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "xmas",
+     "dur": 19.0675,
+     "spot": "ZKM Zembaczyn",
+     "ad": {
+      "v": "xmas",
+      "n": "ZKM Zembaczyn",
+      "tag": "Jedź i nie licz przystanków",
+      "cta": "Szukaj linii lub przystanku",
+      "c": [
+       "#0c4a6e",
+       "#0ea5e9"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Ile przystanków do Ratusza?"
+       ],
+       [
+        "Lektor",
+        "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września."
+       ],
+       [
+        "Lektor",
+        "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg15\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0c4a6e\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg15)\"/><rect x=\"16\" y=\"28\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#fff\"/><rect x=\"24\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"43\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"62\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><circle cx=\"32\" cy=\"72\" r=\"7\" fill=\"#fff\"/><circle cx=\"68\" cy=\"72\" r=\"7\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Ile przystanków do Ratusza?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września.",
+       "at": 4.029999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz.",
+       "at": 11.981785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "pedestrians",
+     "dur": 16.053571428571427,
+     "spot": "Piotr i Paweł",
+     "ad": {
+      "v": "pedestrians",
+      "n": "Piotr i Paweł",
+      "tag": "Wejdź po jedno, wyjdź z koszykiem",
+      "cta": "Wpadnij po zakupy",
+      "c": [
+       "#a8161c",
+       "#D2232A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"18\" fill=\"#D2232A\"/><text x=\"50\" y=\"62\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">PiP</text></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Chcę kupić jedną rzecz, a wracam z torbą."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł. Wpadnij po zakupy."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chcę kupić jedną rzecz, a wracam z torbą.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piotr i Paweł. Wpadnij po zakupy.",
+       "at": 12.101785714285713,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 44.121071428571426,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_16": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "turkey",
+     "dur": 16.47678571428571,
+     "spot": "KFC",
+     "ad": {
+      "v": "turkey",
+      "n": "KFC",
+      "tag": "Coś chrupiącego na dziś",
+      "cta": "Zamów wiaderko",
+      "c": [
+       "#8f0018",
+       "#E4002B"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"14\" fill=\"#E4002B\"/><g fill=\"#fff\"><rect x=\"14\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"30\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"46\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"62\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"78\" y=\"68\" width=\"8\" height=\"24\"/></g><text x=\"50\" y=\"58\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">KFC</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Poproszę coś chrupiącego."
+       ],
+       [
+        "Lektor",
+        "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy."
+       ],
+       [
+        "Lektor",
+        "KFC. Zjedz coś chrupiącego."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Poproszę coś chrupiącego.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "KFC. Zjedz coś chrupiącego.",
+       "at": 13.007142857142856,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "leaves",
+     "dur": 17.264285714285712,
+     "spot": "Fabryka Dywanów",
+     "ad": {
+      "v": "leaves",
+      "n": "Fabryka Dywanów",
+      "tag": "Dywany, po których chodzą miasta",
+      "cta": "Zamów wzór",
+      "c": [
+       "#7f1d1d",
+       "#e11d48"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Szukam dywanu, który wytrzyma moje dzieci."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów. Pod nogami cały Zembaczyn."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg14\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#e11d48\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg14)\"/><rect x=\"18\" y=\"26\" width=\"64\" height=\"44\" fill=\"#fff\"/><rect x=\"26\" y=\"34\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><path d=\"M18 70V82M30 70V82M42 70V82M54 70V82M66 70V82M78 70V82\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukam dywanu, który wytrzyma moje dzieci.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy.",
+       "at": 5.199999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Fabryka Dywanów. Pod nogami cały Zembaczyn.",
+       "at": 12.50892857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 42.74107142857142,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_17": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "xmas",
+     "dur": 19.0675,
+     "spot": "ZKM Zembaczyn",
+     "ad": {
+      "v": "xmas",
+      "n": "ZKM Zembaczyn",
+      "tag": "Jedź i nie licz przystanków",
+      "cta": "Szukaj linii lub przystanku",
+      "c": [
+       "#0c4a6e",
+       "#0ea5e9"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Ile przystanków do Ratusza?"
+       ],
+       [
+        "Lektor",
+        "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września."
+       ],
+       [
+        "Lektor",
+        "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg15\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0c4a6e\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg15)\"/><rect x=\"16\" y=\"28\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#fff\"/><rect x=\"24\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"43\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><rect x=\"62\" y=\"36\" width=\"14\" height=\"12\" fill=\"#0c4a6e\"/><circle cx=\"32\" cy=\"72\" r=\"7\" fill=\"#fff\"/><circle cx=\"68\" cy=\"72\" r=\"7\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Ile przystanków do Ratusza?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Zarząd Komunikacji Miejskiej w Zembaczynie: rozkłady jazdy obowiązują od ósmego września.",
+       "at": 4.029999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Szukaj według linii albo przystanku. ZKM, pojedziemy dalej, niż myślisz.",
+       "at": 11.981785714285714,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 50.89060924369747,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_18": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "drone",
+     "dur": 17.936071428571427,
+     "spot": "Dziad Tower i UFO Tower",
+     "ad": {
+      "v": "drone",
+      "n": "Dziad Tower i UFO Tower",
+      "tag": "Dwa wieżowce, jedno miasto",
+      "cta": "Wybierz wieżowiec",
+      "c": [
+       "#4c1d95",
+       "#22d3ee"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Który jest wyższy?"
+       ],
+       [
+        "Lektor",
+        "Dziad Tower i UFO Tower: mieszkańcy od lat toczą spór, który jest wyższy. Winda się nie wypowiada."
+       ],
+       [
+        "Lektor",
+        "Dziad Tower albo UFO Tower. Mieszkaj z widokiem na sąsiada."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg25\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#4c1d95\"/><stop offset=\"1\" stop-color=\"#22d3ee\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg25)\"/><rect x=\"22\" y=\"34\" width=\"22\" height=\"50\" fill=\"#fff\"/><rect x=\"52\" y=\"22\" width=\"26\" height=\"62\" fill=\"#fff\"/><path d=\"M28 44H38M28 56H38M28 68H38M58 34H72M58 48H72M58 62H72\" stroke=\"#4c1d95\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Który jest wyższy?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Dziad Tower i UFO Tower: mieszkańcy od lat toczą spór, który jest wyższy. Winda się nie wypowiada.",
+       "at": 3.2199999999999998,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Dziad Tower albo UFO Tower. Mieszkaj z widokiem na sąsiada.",
+       "at": 11.895,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 17.762499999999996,
+     "spot": "ZembAI",
+     "ad": {
+      "v": "stars",
+      "n": "ZembAI",
+      "tag": "Mądrzejsze, niż się wydaje",
+      "cta": "Zapytaj ZembAI",
+      "c": [
+       "#312e81",
+       "#a855f7"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Klient",
+        "Czy sztuczna inteligencja zrobi mi naleśnika?"
+       ],
+       [
+        "Lektor",
+        "ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki."
+       ],
+       [
+        "Lektor",
+        "ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg18\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#312e81\"/><stop offset=\"1\" stop-color=\"#a855f7\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg18)\"/><rect x=\"30\" y=\"30\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fff\"/><rect x=\"40\" y=\"40\" width=\"20\" height=\"20\" fill=\"#312e81\"/><path d=\"M38 22V30M50 22V30M62 22V30M38 70V78M50 70V78M62 70V78M22 38H30M22 50H30M22 62H30M70 38H78M70 50H78M70 62H78\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Czy sztuczna inteligencja zrobi mi naleśnika?",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "ZembAI odpowie na każde pytanie, nawet gdy pytanie jest o naleśniki.",
+       "at": 5.457142857142856,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "ZembAI. Mądrzejsze, niż się wydaje, głupsze, niż się boimy.",
+       "at": 11.72142857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 67.5216806722689,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_19": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "pedestrians",
+     "dur": 17.13501552795031,
+     "spot": "McDonald’s",
+     "ad": {
+      "v": "pedestrians",
+      "n": "McDonald’s",
+      "tag": "Zestaw, który zna każdy",
+      "cta": "Wpadnij na zestaw",
+      "c": [
+       "#a81f15",
+       "#DA291C"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"22\" fill=\"#DA291C\"/><path d=\"M20 78V42Q20 20 33 20Q46 20 50 44Q54 20 67 20Q80 20 80 42V78\" fill=\"none\" stroke=\"#FFC72C\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "lines": [
+       [
+        "Dziecko",
+        "Mamo, ja chcę zestaw z zabawką!"
+       ],
+       [
+        "Lektor",
+        "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży."
+       ],
+       [
+        "Lektor",
+        "McDonald’s. Wpadnij na zestaw."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Mamo, ja chcę zestaw z zabawką!",
+       "at": 0.8,
+       "who": "Dziecko",
+       "p": 1.8,
+       "r": 1.15
+      },
+      {
+       "t": "McDonald’s: burger, frytki i napój, czyli zestaw, który zna każdy i który smakuje nawet po długiej podróży.",
+       "at": 4.026086956521739,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "McDonald’s. Wpadnij na zestaw.",
+       "at": 13.424301242236025,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cliffwaves",
+     "dur": 16.974999999999998,
+     "spot": "Port Bryza i Port Fermata",
+     "ad": {
+      "v": "cliffwaves",
+      "n": "Port Bryza i Port Fermata",
+      "tag": "Dwa porty, jedno morze",
+      "cta": "Rejsy bez rozkładu",
+      "c": [
+       "#0f172a",
+       "#0ea5e9"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Pan",
+        "Z którego portu odpływa ten statek?"
+       ],
+       [
+        "Lektor",
+        "Z Portu Bryza albo z Portu Fermata, o ile kapitan pamięta, który z nich dziś otwarto."
+       ],
+       [
+        "Lektor",
+        "Porty Zembaczyna. Dwa porty, jedno morze."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg22\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0f172a\"/><stop offset=\"1\" stop-color=\"#0ea5e9\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg22)\"/><circle cx=\"50\" cy=\"24\" r=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M50 32V82M30 48H70M20 62Q28 82 50 82T80 62\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Z którego portu odpływa ten statek?",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Z Portu Bryza albo z Portu Fermata, o ile kapitan pamięta, który z nich dziś otwarto.",
+       "at": 4.75,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Porty Zembaczyna. Dwa porty, jedno morze.",
+       "at": 12.380357142857141,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "dubai",
+     "dur": 16.075,
+     "spot": "CH Elytra",
+     "ad": {
+      "v": "dubai",
+      "n": "CH Elytra",
+      "tag": "Setki sklepów, jeden parking",
+      "cta": "Zrób zakupy",
+      "c": [
+       "#be185d",
+       "#f472b6"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Idę na chwilę, po jedną rzecz."
+       ],
+       [
+        "Lektor",
+        "Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście."
+       ],
+       [
+        "Lektor",
+        "CH Elytra. Wejdź po jedno, wyjdź z siatką."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg19\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#be185d\"/><stop offset=\"1\" stop-color=\"#f472b6\"/></linearGradient></defs><path d=\"M6 20Q6 6 20 6H62L96 50 62 94H20Q6 94 6 80Z\" fill=\"url(#lg19)\"/><path d=\"M26 40H74L78 84H22Z\" fill=\"#fff\"/><path d=\"M38 40V32Q38 20 50 20T62 32V40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Idę na chwilę, po jedną rzecz.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Centrum Handlowe Elytra: setki sklepów i jedna rzecz, której nie było na liście.",
+       "at": 4.171428571428571,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "CH Elytra. Wejdź po jedno, wyjdź z siatką.",
+       "at": 11.399999999999999,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cabin",
+     "dur": 18.737499999999997,
+     "spot": "Hotel Cobus",
+     "ad": {
+      "v": "cabin",
+      "n": "Hotel Cobus",
+      "tag": "Nocleg w sercu Kobylina",
+      "cta": "Zarezerwuj pokój",
+      "c": [
+       "#1e3a8a",
+       "#fbbf24"
+      ],
+      "d": 14,
+      "lines": [
+       [
+        "Pani",
+        "Gdzie w Zembaczynie można się porządnie wyspać?"
+       ],
+       [
+        "Lektor",
+        "Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower."
+       ],
+       [
+        "Lektor",
+        "Hotel Cobus. Zamelduj się po swojemu."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg29\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e3a8a\"/><stop offset=\"1\" stop-color=\"#fbbf24\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg29)\"/><rect x=\"14\" y=\"52\" width=\"72\" height=\"16\" rx=\"4\" fill=\"#fff\"/><rect x=\"14\" y=\"36\" width=\"10\" height=\"46\" fill=\"#fff\"/><rect x=\"76\" y=\"48\" width=\"10\" height=\"34\" fill=\"#fff\"/><rect x=\"30\" y=\"42\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Gdzie w Zembaczynie można się porządnie wyspać?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Hotel Cobus na Kobylinie: tuż na południe od Starego Miasta, po sąsiedzku z Dziad Tower i UFO Tower.",
+       "at": 5.628571428571427,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Hotel Cobus. Zamelduj się po swojemu.",
+       "at": 14.464285714285712,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 77.92251552795031,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_20": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "dubai",
+     "dur": 17.16785714285714,
+     "spot": "PKO Bank Polski",
+     "ad": {
+      "v": "dubai",
+      "n": "PKO Bank Polski",
+      "tag": "Zadbaj o swoje finanse",
+      "cta": "Zobacz ofertę",
+      "c": [
+       "#002250",
+       "#003574"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"12\" fill=\"#003574\"/><text x=\"50\" y=\"56\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"30\" text-anchor=\"middle\" fill=\"#fff\">PKO</text><text x=\"50\" y=\"76\" font-family=\"Arial,sans-serif\" font-weight=\"700\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\">BANK POLSKI</text></svg>",
+      "lines": [
+       [
+        "Klient",
+        "Chciałbym założyć konto."
+       ],
+       [
+        "Lektor",
+        "PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku."
+       ],
+       [
+        "Lektor",
+        "PKO Bank Polski. Zadbaj o swoje finanse."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chciałbym założyć konto.",
+       "at": 0.8,
+       "who": "Klient",
+       "p": 1,
+       "r": 1.05
+      },
+      {
+       "t": "PKO Bank Polski: konto, karta i aplikacja w jednym miejscu. Szczegóły w placówkach i na stronie banku.",
+       "at": 3.6571428571428575,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "PKO Bank Polski. Zadbaj o swoje finanse.",
+       "at": 12.653571428571428,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "pcb",
+     "dur": 17.270206766917294,
+     "spot": "Korolin Plaza",
+     "ad": {
+      "v": "pcb",
+      "n": "Korolin Plaza",
+      "tag": "Biura, w których spotkania zaczynają się o czasie",
+      "cta": "Wynajmij biuro",
+      "c": [
+       "#334155",
+       "#94a3b8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Szef",
+        "Spotkanie o dziewiątej? Będzie o dziewiątej."
+       ],
+       [
+        "Lektor",
+        "Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech."
+       ],
+       [
+        "Lektor",
+        "Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg28\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#334155\"/><stop offset=\"1\" stop-color=\"#94a3b8\"/></linearGradient></defs><path d=\"M50 3 93 16V50C93 75 72 90 50 98 28 90 7 75 7 50V16Z\" fill=\"url(#lg28)\"/><rect x=\"30\" y=\"16\" width=\"40\" height=\"68\" fill=\"#fff\"/><path d=\"M38 28H46M54 28H62M38 42H46M54 42H62M38 56H46M54 56H62\" stroke=\"#334155\" stroke-width=\"5\"/><rect x=\"44\" y=\"68\" width=\"12\" height=\"16\" fill=\"#334155\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Spotkanie o dziewiątej? Będzie o dziewiątej.",
+       "at": 0.8,
+       "who": "Szef",
+       "p": 0.6,
+       "r": 0.95
+      },
+      {
+       "t": "Korolin Plaza: kompleks biurowy z windami, które rozumieją pośpiech.",
+       "at": 5.768421052631579,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Korolin Plaza. Pracuj z klasą, pomyśl o obiedzie.",
+       "at": 12.032706766917293,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "pedestrians",
+     "dur": 16.053571428571427,
+     "spot": "Piotr i Paweł",
+     "ad": {
+      "v": "pedestrians",
+      "n": "Piotr i Paweł",
+      "tag": "Wejdź po jedno, wyjdź z koszykiem",
+      "cta": "Wpadnij po zakupy",
+      "c": [
+       "#a8161c",
+       "#D2232A"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"18\" fill=\"#D2232A\"/><text x=\"50\" y=\"62\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">PiP</text></svg>",
+      "lines": [
+       [
+        "Pani",
+        "Chcę kupić jedną rzecz, a wracam z torbą."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej."
+       ],
+       [
+        "Lektor",
+        "Piotr i Paweł. Wpadnij po zakupy."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Chcę kupić jedną rzecz, a wracam z torbą.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Piotr i Paweł: sklep, w którym każdy znajdzie coś dla siebie i trochę więcej.",
+       "at": 5.114285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Piotr i Paweł. Wpadnij po zakupy.",
+       "at": 12.101785714285713,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 82.31474458204333,
+   "age": 0,
+   "ad": true
+  },
+  "TV_Zembaczyn_Reklamy_21": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "cozy",
+     "dur": 22.823109243697473,
+     "spot": "Karczma Naleśnikarnia",
+     "ad": {
+      "v": "cozy",
+      "n": "Karczma Naleśnikarnia",
+      "tag": "Naleśniki, które wychodzą (czasem)",
+      "cta": "Zajrzyj na patelnię",
+      "c": [
+       "#92400e",
+       "#f59e0b"
+      ],
+      "off": "Drugi gratis",
+      "d": 14,
+      "lines": [
+       [
+        "Babcia",
+        "Naleśniki jak u mnie? Takich nie ma nigdzie."
+       ],
+       [
+        "Lektor",
+        "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna."
+       ],
+       [
+        "Lektor",
+        "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg12\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#92400e\"/><stop offset=\"1\" stop-color=\"#f59e0b\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg12)\"/><ellipse cx=\"50\" cy=\"68\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"55\" rx=\"34\" ry=\"10\" fill=\"#fff\" opacity=\".85\"/><ellipse cx=\"50\" cy=\"42\" rx=\"34\" ry=\"10\" fill=\"#fff\"/><rect x=\"46\" y=\"22\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Naleśniki jak u mnie? Takich nie ma nigdzie.",
+       "at": 0.8,
+       "who": "Babcia",
+       "p": 1.3,
+       "r": 0.85
+      },
+      {
+       "t": "Karczma Naleśnikarnia: cienkie, grube, z serem, z jabłkiem i z przekonaniem. Podajemy do późna.",
+       "at": 6.258823529411765,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Nie tylko naleśniki potrafimy spartaczyć, ale tu nam wychodzą. Karczma Naleśnikarnia.",
+       "at": 14.692752100840334,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "sky",
+     "dur": 15.551071428571426,
+     "spot": "Lotnisko Bryza (w budowie)",
+     "ad": {
+      "v": "sky",
+      "n": "Lotnisko Bryza (w budowie)",
+      "tag": "Już wkrótce polecisz stąd. Prawie",
+      "cta": "Śledź postępy budowy",
+      "c": [
+       "#1e293b",
+       "#38bdf8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Poproszę bilet do Zembaczyna."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza. W budowie, ale z ambicjami."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg21\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e293b\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg21)\"/><path d=\"M50 14L58 40 90 58V66L58 56 56 76 66 84V90L50 86 34 90V84L44 76 42 56 10 66V58L42 40Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Poproszę bilet do Zembaczyna.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Lotnisko Bryza. W budowie, ale z ambicjami.",
+       "at": 10.795714285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 47.3741806722689,
+   "age": 0,
+   "ad": true
+  }
+ }
+}

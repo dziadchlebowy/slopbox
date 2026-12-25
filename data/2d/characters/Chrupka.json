@@ -1,0 +1,10 @@
+{
+ "id": "Chrupka",
+ "k": "human",
+ "look": {
+  "shirt": "#d94f70",
+  "pants": "#4a3a5a",
+  "hair": "#d8b36a",
+  "hs": "long"
+ }
+}
