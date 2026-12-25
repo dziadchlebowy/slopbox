@@ -4,7 +4,7 @@
  "desc": "Poranny magazyn: pogoda, komunikaty i pierwszy naleśnik miasta.",
  "segs": [
   {
-   "v": "sunrise",
+   "v": "banff",
    "dur": 34,
    "say": [
     {
@@ -22,7 +22,7 @@
    "dur": 28,
    "say": [
     {
-     "t": "Pogoda dla miasta? Ładna, o ile nie spojrzysz w prognozę.",
+     "t": "Pogoda dla miasta? Ładna, o ile nie spojrzysz w prognozę. Naprawdę nie warto.",
      "at": 1
     },
     {
@@ -66,5 +66,5 @@
  ],
  "dur": 135,
  "age": 0,
- "music": "music/The%20Forgotten%20One%20DB.mp3"
+ "music": "music/mojeknuto.mp3"
 }
