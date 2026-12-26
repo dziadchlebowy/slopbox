@@ -114,6 +114,16 @@ dialog.wide{width:min(760px,calc(100% - 2em))}.mb{padding:1em;max-height:65vh;ov
 #toast.on{transform:translate(-50%,0);opacity:1}
 #eng{position:fixed;left:-9999px;top:0;width:320px;height:180px;border:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.views{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:0 0 1em}
+.day{display:grid;gap:.3em;margin-bottom:.8em}
+.slot{display:grid;grid-template-columns:11.5em 1fr auto;gap:.8em;align-items:center;padding:.45em .8em;background:#fff;border:1px solid var(--line);border-radius:10px;min-height:2.9em;content-visibility:auto;contain-intrinsic-size:auto 2.9em}
+.slot time{font-variant-numeric:tabular-nums;color:var(--mut)}.slot .acts{display:flex;gap:.3em}
+.slot[draggable=true]{cursor:grab}.slot.over{outline:3px solid var(--acc)}
+.slot.auto{min-height:0;font-size:.85em;color:var(--mut);background:transparent}
+.slot.rep{background:#e6e7ec;color:#7b7f92;cursor:not-allowed}
+.slot.now{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.add{width:100%;min-height:3em}
+@media(max-width:560px){.slot{grid-template-columns:1fr auto}.slot time{grid-column:1/-1}}
 </style>
 
 <div id="login"><div class="card"><h2>📺 Edytor ramówki</h2><span class="mut">Zaloguj się, aby edytować</span><input id="pw" type="password" placeholder="Hasło deva" aria-label="Hasło deva" autofocus><button id="go" class="primary">Wejdź</button><span id="err" role="alert"></span></div></div>
@@ -248,38 +258,96 @@ $('#find').onclick=()=>picker('Którą audycję edytować?',openProg,true);
 
 /* ---------- widok ramówki ---------- */
 let drag=null;
+let VIEW='day';
+const part=pi=>{const x=D.channels[CH];return x.dayparts?x.dayparts[pi]:x};
+const moveItem=(pi,i,j)=>{const L=part(pi).items;if(j<0||j>=L.length||i===j)return;change(()=>{const l=part(pi).items;l.splice(j,0,...l.splice(i,1))});grid()};
 function grid(){
   const c=D.channels[CH],view=$('#view');
   const tabs=el('div',{id:'tabs'},...D.channels.map((x,i)=>button(x.n+'. '+x.name,()=>{CH=i;grid()},{ariaPressed:String(i===CH)})),button('+ Nowy kanał',()=>KANAL.open(true),{className:'primary'}),button('🎨 Logo i oprawa',()=>KANAL.open(false)),button('◀ Przesuń kanał',()=>KANAL.shift(-1)),button('Przesuń kanał ▶',()=>KANAL.shift(1)));
-  view.replaceChildren(tabs,el('div',{className:'chname'},field('Nazwa kanału',inp(c.name,v=>{change(()=>c.name=v);tabs.children[CH].textContent=c.n+'. '+v}))));
-  (c.dayparts||[c]).forEach((p,pi)=>{
-    const sec=el('section',{className:'band'});
-    const part=()=>{const x=D.channels[CH];return x.dayparts?x.dayparts[pi]:x};
-    if(c.dayparts)sec.append(el('div',{className:'times'},field('Pasmo',inp(p.name,v=>change(()=>part().name=v))),field('Od godziny',inp(p.from,v=>change(()=>part().from=+v),'number',{min:0,max:24})),field('Do godziny',inp(p.to,v=>change(()=>part().to=+v),'number',{min:0,max:24}))));
-    const L=p.items,g=el('div',{className:'grid'});
-    const reorder=(i,j)=>{if(j<0||j>=L.length)return;change(()=>{const l=part().items;l.splice(j,0,...l.splice(i,1))});grid()};
-    L.forEach((id,i)=>{
-      const P=D.programs[id],lock=lockReason(P);
-      const shot=thumb(id);shot.append(el('span',{className:'tag n',textContent:i+1}),el('span',{className:'tag d',textContent:secs(P?.dur)}));
-      if(lock)shot.append(el('span',{className:'tag l',textContent:'🔒 '+lock}));
-      const tile=el('article',{className:'tile'+(lock?' locked':''),draggable:true},shot,el('div',{className:'tbody'},
-        el('b',{textContent:name(id)}),el('p',{textContent:(P?.ad?P.segs.filter(g=>!g.jingle).map(spotName).join(', '):P?.desc)||''}),
-        el('div',{className:'acts'},
-          button(lock?'🔒 Bez edycji':'✎ Edytuj',()=>openProg(id),{className:'grow'+(lock?'':' primary'),disabled:!!lock}),
-          ico('←','Przesuń wcześniej',()=>reorder(i,i-1),{disabled:i===0}),
-          ico('→','Przesuń później',()=>reorder(i,i+1),{disabled:i===L.length-1}),
-          ico('✕','Usuń z ramówki',()=>{change(()=>part().items.splice(i,1));grid();toast('Usunięto z ramówki: '+name(id))},{disabled:L.length<2}))));
-      if(!lock)shot.style.cursor='pointer',shot.onclick=()=>openProg(id);
-      tile.ondragstart=e=>{drag={pi,i};e.dataTransfer.setData('text/plain',id);tile.classList.add('drag')};
-      tile.ondragend=()=>{drag=null;tile.classList.remove('drag')};
-      tile.ondragover=e=>{if(drag?.pi===pi){e.preventDefault();tile.classList.add('over')}};
-      tile.ondragleave=()=>tile.classList.remove('over');
-      tile.ondrop=e=>{e.preventDefault();if(drag?.pi!==pi)return;const from=drag.i;drag=null;reorder(from,i)};
-      g.append(tile);
-    });
-    g.append(button('+ Dodaj audycję',()=>picker('Dodaj do ramówki',v=>{change(()=>part().items.push(v));grid();toast('Dodano: '+name(v))}),{className:'newtile'}));
-    sec.append(g);view.append(sec);
+  const mode=(v,t)=>button(t,()=>{VIEW=v;grid()},{ariaPressed:String(VIEW===v),className:VIEW===v?'primary':''});
+  view.replaceChildren(tabs,el('div',{className:'chname'},field('Nazwa kanału',inp(c.name,v=>{change(()=>c.name=v);tabs.children[CH].textContent=c.n+'. '+v}))),
+    el('div',{className:'views'},mode('day','🕒 Harmonogram dnia'),mode('tiles','▦ Kafelki A–Z')));
+  VIEW==='day'?dayView(c,view):tileView(c,view);
+}
+
+/* ---------- harmonogram: liczony tak samo jak w telewizorze (index.html) ---------- */
+/* po audycji telewizor sam dokłada 10-sekundowy ident stacji */
+function playlist(items){
+  const list=items.map((id,i)=>({id,i,P:D.programs[id]})).filter(x=>x.P),out=[];
+  list.forEach((x,k)=>{
+    out.push({...x,dur:x.P.dur});const nx=list[k+1]?.P;
+    if(!x.P.ad&&!x.P.promo&&!x.P.ident&&!nx?.ident)out.push({auto:true,dur:10});
   });
+  return out;
+}
+/* kolejne emisje od chwili start do end; pierwsza emisja pozycji jest edytowalna, następne to powtórki */
+function airings(L,start,end,from=start){
+  const out=[],seen=new Set();
+  if(!(L.reduce((a,x)=>a+x.dur,0)>0))return out;
+  for(let t=start,k=0;t<end;k++){
+    const x=L[k%L.length],stop=t+x.dur;
+    if(stop>from){const key=k%L.length;out.push({...x,start:t,end:Math.min(stop,end),rep:seen.has(key),cut:stop>end});seen.add(key)}
+    t=stop;
+  }
+  return out;
+}
+const hhmm=s=>new Date(s*1000).toLocaleTimeString('pl-PL');
+function slot(a,pi){
+  const now=Date.now()/1000,title=a.auto?'Ident stacji (automatyczny)':name(a.id);
+  const row=el('div',{className:'slot'+(a.rep?' rep':'')+(a.auto?' auto':'')+(a.start<=now&&now<a.end?' now':'')},
+    el('time',{textContent:hhmm(a.start)+' – '+hhmm(a.end)}),
+    el('span',{textContent:(a.rep?'🔒 ':'')+title+(a.rep?' · powtórka':'')+(a.cut?' · ucięte końcem pasma':'')}));
+  if(a.rep||a.auto)return row;
+  const L=part(pi).items,i=a.i,lock=lockReason(a.P);
+  row.append(el('div',{className:'acts'},
+    ico(lock?'🔒':'✎',lock?'Bez edycji: '+lock:'Edytuj',()=>openProg(a.id),{disabled:!!lock}),
+    ico('↑','Przesuń wcześniej',()=>moveItem(pi,i,i-1),{disabled:i===0}),
+    ico('↓','Przesuń później',()=>moveItem(pi,i,i+1),{disabled:i===L.length-1}),
+    ico('✕','Usuń z ramówki',()=>{change(()=>part(pi).items.splice(i,1));grid();toast('Usunięto z ramówki: '+title)},{disabled:L.length<2})));
+  row.draggable=true;
+  row.ondragstart=e=>{drag={pi,i};e.dataTransfer.setData('text/plain',a.id)};
+  row.ondragend=()=>drag=null;
+  row.ondragover=e=>{if(drag?.pi===pi){e.preventDefault();row.classList.add('over')}};
+  row.ondragleave=()=>row.classList.remove('over');
+  row.ondrop=e=>{e.preventDefault();if(drag?.pi!==pi)return;const from=drag.i;drag=null;moveItem(pi,from,i)};
+  return row;
+}
+function dayView(c,view){
+  const midnight=new Date().setHours(0,0,0,0)/1000;
+  view.append(el('div',{className:'views'},el('span',{className:'mut',textContent:'Dzisiaj, '+new Date().toLocaleDateString('pl-PL')+'. Szare pozycje to powtórki z pętli.'}),
+    button('Pokaż, co leci teraz',()=>view.querySelector('.slot.now')?.scrollIntoView({block:'center'}))));
+  const bands=c.dayparts?c.dayparts.map((p,pi)=>({p,pi})).sort((a,b)=>a.p.from-b.p.from):[{p:c,pi:0}];
+  for(const{p,pi}of bands){
+    const sec=el('section',{className:'band'});let rows;
+    if(c.dayparts){
+      const hour=(t,k)=>field(t,inp(p[k],v=>{change(()=>part(pi)[k]=+v);grid()},'number',{min:0,max:24}));
+      sec.append(el('div',{className:'times'},field('Pasmo',inp(p.name,v=>change(()=>part(pi).name=v))),hour('Od godziny','from'),hour('Do godziny','to')));
+      const start=midnight+p.from*3600;
+      rows=airings(playlist(p.items),start,start+(((p.to-p.from+24)%24)||24)*3600);
+    }else{
+      /* kanał w ciągłej pętli: o północy jest w jej środku (przesunięcie zależy od numeru kanału) */
+      const L=playlist(p.items),cyc=L.reduce((a,x)=>a+x.dur,0),pos=(midnight+(CH+1)*7919+1234)%cyc;
+      rows=airings(L,midnight-pos,midnight+86400,midnight);
+    }
+    sec.append(el('div',{className:'day'},...rows.map(a=>slot(a,pi))),
+      button('+ Dodaj audycję',()=>picker('Dodaj do ramówki',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))}),{className:'newtile add'}));
+    view.append(sec);
+  }
+}
+
+/* ---------- kafelki: każda audycja kanału raz, alfabetycznie ---------- */
+function tileView(c,view){
+  const all=(c.dayparts||[c]).flatMap(p=>p.items),ids=[...new Set(all)].filter(id=>D.programs[id]).sort((a,b)=>name(a).localeCompare(name(b),'pl'));
+  view.append(el('div',{className:'grid'},...ids.map(id=>{
+    const P=D.programs[id],lock=lockReason(P),n=all.filter(x=>x===id).length;
+    const shot=thumb(id);shot.append(el('span',{className:'tag d',textContent:secs(P.dur)}));
+    if(n>1)shot.append(el('span',{className:'tag n',textContent:'×'+n}));
+    if(lock)shot.append(el('span',{className:'tag l',textContent:'🔒 '+lock}));
+    else shot.style.cursor='pointer',shot.onclick=()=>openProg(id);
+    return el('article',{className:'tile'+(lock?' locked':''),style:'cursor:default'},shot,el('div',{className:'tbody'},
+      el('b',{textContent:name(id)}),el('p',{textContent:(P.ad?P.segs.filter(g=>!g.jingle).map(spotName).join(', '):P.desc)||''}),
+      el('div',{className:'acts'},button(lock?'🔒 Bez edycji':'✎ Edytuj',()=>openProg(id),{className:'grow'+(lock?'':' primary'),disabled:!!lock}))));
+  })));
 }
 
 /* ---------- czas i kwestie ---------- */
