@@ -147,6 +147,8 @@ dialog.wide{width:min(760px,calc(100% - 2em))}.mb{padding:1em;max-height:65vh;ov
 
 <script src="dane.js"></script>
 <script src="github.js"></script>
+<script src="oprawa.js"></script>
+<script src="kanal.js"></script>
 <script>
 const $=s=>document.querySelector(s),hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
 let D,dirty=false,CH=0,PR=null,hist=[],Z=14,PH=0,SEL=null,SC=0;
@@ -248,7 +250,7 @@ $('#find').onclick=()=>picker('Którą audycję edytować?',openProg,true);
 let drag=null;
 function grid(){
   const c=D.channels[CH],view=$('#view');
-  const tabs=el('div',{id:'tabs'},...D.channels.map((x,i)=>button(x.n+'. '+x.name,()=>{CH=i;grid()},{ariaPressed:String(i===CH)})));
+  const tabs=el('div',{id:'tabs'},...D.channels.map((x,i)=>button(x.n+'. '+x.name,()=>{CH=i;grid()},{ariaPressed:String(i===CH)})),button('+ Nowy kanał',()=>KANAL.open(true),{className:'primary'}),button('🎨 Logo i oprawa',()=>KANAL.open(false)));
   view.replaceChildren(tabs,el('div',{className:'chname'},field('Nazwa kanału',inp(c.name,v=>{change(()=>c.name=v);tabs.children[CH].textContent=c.n+'. '+v}))));
   (c.dayparts||[c]).forEach((p,pi)=>{
     const sec=el('section',{className:'band'});
