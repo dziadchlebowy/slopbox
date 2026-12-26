@@ -1,0 +1,419 @@
+{
+ "n": 15,
+ "bed": true,
+ "voice": {
+  "rate": 1,
+  "pitch": 1
+ },
+ "name": "UlubioneTV",
+ "logoLayers": {
+  "w": 5.1,
+  "h": 1.8,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": -0.68,
+    "y": 0.23,
+    "w": 7.1,
+    "h": 1.8,
+    "fill": "#0055ff",
+    "radius": ".8em",
+    "bc": "#ffffff",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "x": -2,
+    "y": -1.27,
+    "w": 2.6,
+    "h": 2.6,
+    "rot": 0,
+    "type": "box",
+    "fill": "#f59e0b",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "polygon(50% 0,63% 35%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,37% 35%)"
+   },
+   {
+    "type": "text",
+    "x": 0.01,
+    "y": 0.24,
+    "w": 5,
+    "h": 1.8,
+    "text": "ULUBIONE",
+    "font": "Tahoma",
+    "size": 0.8,
+    "color": "#ff4747",
+    "bold": true
+   },
+   {
+    "x": 2.8,
+    "y": 0.24,
+    "w": 5,
+    "h": 1.8,
+    "rot": 0,
+    "type": "text",
+    "text": "TV",
+    "font": "Tahoma",
+    "size": 0.8,
+    "color": "#ffffff",
+    "bold": true
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#ffffff",
+   "#ffffff",
+   "#06b6d4"
+  ],
+  "r": 49,
+  "w": "sine",
+  "seq": [
+   9,
+   7,
+   9,
+   8,
+   9,
+   8,
+   9,
+   8,
+   -5,
+   0
+  ],
+  "st": 0.1,
+  "bass": "triangle",
+  "bell": 1,
+  "lp": 3800,
+  "perc": false
+ },
+ "ident": {
+  "r": 59,
+  "w": "square",
+  "lp": 3800,
+  "bass": "sine",
+  "mel": [
+   [
+    5,
+    0.5
+   ],
+   [
+    5,
+    0.5
+   ],
+   [
+    5,
+    0.5
+   ],
+   [
+    5,
+    0.5
+   ],
+   [
+    5,
+    0.5
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    8,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    8,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    8,
+    0.5
+   ],
+   [
+    -5,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "perc": true
+ },
+ "scene": {
+  "effects": [
+   {
+    "fx": "kule",
+    "color": "#00378f",
+    "count": 60,
+    "speed": 2.9,
+    "size": 0.3
+   },
+   {
+    "fx": "gwiazdy",
+    "color": "#ff0000",
+    "count": 20,
+    "speed": 2.6,
+    "size": 3
+   }
+  ]
+ },
+ "entry": "zjazd",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:5.1em;height:1.8em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:-0.68em;top:0.23em;width:7.1em;height:1.8em;rotate:0deg;box-sizing:border-box;background:#0055ff;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:.8em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:-2em;top:-1.27em;width:2.6em;height:2.6em;rotate:0deg;box-sizing:border-box;background:#f59e0b;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:polygon(50% 0,63% 35%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,37% 35%);box-shadow:none\"></div><div data-i=\"2\" style=\"position:absolute;left:0.01em;top:0.24em;width:5em;height:1.8em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Tahoma;font-size:0.8em;line-height:1;color:#ff4747;font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">ULUBIONE</span></div><div data-i=\"3\" style=\"position:absolute;left:2.8em;top:0.24em;width:5em;height:1.8em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Tahoma;font-size:0.8em;line-height:1;color:#ffffff;font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">TV</span></div></div>",
+ "music": "off",
+ "items": [
+  "Atlas_Zembaczyna",
+  "Ident_Stacji",
+  "Zapowiedzi",
+  "Detektyw_Ratusz_Sprawa_Skradzionego_Rozkladu",
+  "UlubioneTV_Reklamy_1",
+  "Cuda_Do_Domu",
+  "Adrenalina",
+  "Dzien_Dobry_Zembaczyn",
+  "Mali_Mieszkancy_Swiata",
+  "Z_Archiwum_Reklamy_Kinowe_Z_1955_Roku",
+  "Z_Archiwum_Duck_And_Cover_1951",
+  "UlubioneTV_Reklamy_1"
+ ],
+ "adBlocks": {
+  "UlubioneTV_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "ad": true,
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "leaves",
+     "dur": 17.264285714285712,
+     "spot": "Fabryka Dywanów",
+     "ad": {
+      "v": "leaves",
+      "n": "Fabryka Dywanów",
+      "tag": "Dywany, po których chodzą miasta",
+      "cta": "Zamów wzór",
+      "c": [
+       "#7f1d1d",
+       "#e11d48"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pani",
+        "Szukam dywanu, który wytrzyma moje dzieci."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy."
+       ],
+       [
+        "Lektor",
+        "Fabryka Dywanów. Pod nogami cały Zembaczyn."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg14\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7f1d1d\"/><stop offset=\"1\" stop-color=\"#e11d48\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"24\" fill=\"url(#lg14)\"/><rect x=\"18\" y=\"26\" width=\"64\" height=\"44\" fill=\"#fff\"/><rect x=\"26\" y=\"34\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><path d=\"M18 70V82M30 70V82M42 70V82M54 70V82M66 70V82M78 70V82\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Szukam dywanu, który wytrzyma moje dzieci.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Fabryka Dywanów: wzory klasyczne, nowoczesne i takie, których sami nie rozumiemy.",
+       "at": 5.199999999999999,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Fabryka Dywanów. Pod nogami cały Zembaczyn.",
+       "at": 12.50892857142857,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "storm",
+     "dur": 17.703571428571426,
+     "spot": "Parasol Sztorm",
+     "ad": {
+      "n": "Parasol Sztorm",
+      "tag": "Bo deszcz nie pyta o plany",
+      "cta": "Kup przed chmurami",
+      "c": [
+       "#17358f",
+       "#3b82f6"
+      ],
+      "off": "-30%",
+      "d": 12,
+      "lines": [
+       [
+        "Pani",
+        "Znowu pada? Ja mam Parasol Sztorm!"
+       ],
+       [
+        "Lektor",
+        "Wytrzyma wiatr, grad i teściową. Dostępny w pięciu kolorach i jednym rozmiarze: wystarczającym."
+       ],
+       [
+        "Lektor",
+        "Parasol Sztorm. Bo deszcz nie pyta o plany."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg0\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#17358f\"/><stop offset=\"1\" stop-color=\"#3b82f6\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg0)\"/><path d=\"M16 54Q50 4 84 54Z\" fill=\"#fff\"/><path d=\"M50 54V78Q50 88 40 86\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Znowu pada? Ja mam Parasol Sztorm!",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Wytrzyma wiatr, grad i teściową. Dostępny w pięciu kolorach i jednym rozmiarze: wystarczającym.",
+       "at": 4.514285714285714,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Parasol Sztorm. Bo deszcz nie pyta o plany.",
+       "at": 12.948214285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "ads/Carrefour_BlokadaCenowa_2008.mp4",
+     "dur": 30,
+     "spot": "Carrefour_BlokadaCenowa_2008",
+     "say": []
+    },
+    {
+     "v": "flowers",
+     "dur": 13.664285714285713,
+     "spot": "Ogród Botaniczny",
+     "ad": {
+      "v": "flowers",
+      "n": "Ogród Botaniczny",
+      "tag": "Rośliny, które widziały więcej niż Ty",
+      "cta": "Bilety w kasie",
+      "c": [
+       "#14532d",
+       "#22c55e"
+      ],
+      "d": 11,
+      "lines": [
+       [
+        "Pani",
+        "Co to za kwiat?"
+       ],
+       [
+        "Lektor",
+        "W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem."
+       ],
+       [
+        "Lektor",
+        "Ogród Botaniczny. Tu się zakwita."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg17\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#14532d\"/><stop offset=\"1\" stop-color=\"#22c55e\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg17)\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"14\" fill=\"#fff\" transform=\"rotate(288 50 50)\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Co to za kwiat?",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "W Ogrodzie Botanicznym każda roślina ma tabliczkę z imieniem i charakterem.",
+       "at": 2.8857142857142852,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Ogród Botaniczny. Tu się zakwita.",
+       "at": 9.712499999999999,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 87.63214285714285
+  }
+ }
+}
