@@ -333,7 +333,7 @@ function grid(){
     button('+ Nowy kanał',()=>KANAL.open(true),{className:'add'}));
   const mode=(v,t)=>button(t,()=>{VIEW=v;grid()},{ariaPressed:String(VIEW===v)});
   const main=el('div',{className:'chmain'},el('div',{className:'chbar'},miniLogo(c),el('div',{},el('h2',{textContent:c.name}),el('span',{className:'mut',textContent:'Kanał '+c.n+(c.scroll?.on?' · pasek wiadomości włączony':'')})),
-    el('div',{className:'seg'},mode('day','Harmonogram'),mode('tiles','Kafelki A–Z')),button('⚙ Właściwości',props)));
+    el('div',{className:'seg'},mode('day','Harmonogram'),mode('tiles','Kafelki A–Z')),button('+ Nowy program',newProgram,{className:'primary'}),button('⚙ Właściwości',props)));
   if(c.scroll?.on)main.append(newsBox(c));
   view.replaceChildren(el('div',{className:'layout'},list,main));
   VIEW==='day'?dayView(c,main):tileView(c,main);
@@ -345,6 +345,38 @@ function newsBox(c){
     change(()=>{const l=e.target.value.split('\n').map(x=>x.trim()).filter(Boolean),x=D.channels[CH];if(l.length)x.ticker=l;else delete x.ticker});show()}});
   show();
   return el('section',{className:'card news'},field('Wiadomości na pasku (jedna w wierszu)',box),strip);
+}
+/* nowy program od zera: nazwa, rodzaj pierwszego klipu i miejsce w ramówce */
+function newProgram(){
+  const c=D.channels[CH],d=el('dialog');
+  const sel=list=>el('select',{},...list.map(([value,textContent])=>el('option',{value,textContent})));
+  const title=el('input',{type:'text'}),desc=el('textarea',{rows:2}),kind=sel([['film','Film (mp4)'],['2d','Animacja 2D'],['3d','Animacja 3D']]);
+  const where=sel([...(c.dayparts?c.dayparts.map((p,i)=>[String(i),c.name+' – '+p.name]):[['0',c.name]]),['','Nie dodawaj do ramówki']]);
+  const create=()=>{
+    const t=title.value.trim();if(!t)return toast('Podaj tytuł programu');
+    const taken=new Set(Object.keys(D.programs).map(k=>k.toLowerCase())),base=TVData.slug(t);
+    let id=base,i=2;while(taken.has(id.toLowerCase()))id=base+'_'+i++;
+    const k=kind.value,at=where.value,about=desc.value.trim();d.close();
+    const finish=(seg,clip)=>{
+      change(()=>{
+        if(clip)(D.clips??={})[seg.v]=clip;
+        D.programs[id]={k:'show',title:t,desc:about,segs:[seg],dur:seg.dur,age:0};
+        if(at!==''){const x=D.channels[CH];(x.dayparts?x.dayparts[+at]:x).items.push(id)}
+      });
+      TAB='klip';startEngine();openProg(id);
+    };
+    if(k==='film')return pickVideo('Film do programu „'+t+'”',async it=>{
+      try{const u=await useClip(it),clip=typeof u==='object'?u:null;finish({v:it.id,dur:clip?.d||D.clips?.[it.id]?.d||await duration(srcOf(it.id)),say:[]},clip)}
+      catch(e){toast('Nie udało się wczytać filmu: '+it.n)}
+    });
+    const key=Object.keys(D.lib.locations).find(x=>x.startsWith(k+'/'));
+    finish({v:newId(),dur:8,say:[],anim:{style:k,location:key.split('/')[1],bg:D.lib.locations[key].bg,chars:[]}});
+  };
+  title.onkeydown=e=>{if(e.key==='Enter')create()};
+  d.append(el('div',{className:'dh'},el('h3',{textContent:'Nowy program'})),
+    el('div',{className:'mb props'},field('Tytuł',title),field('Opis',desc),field('Rodzaj',kind),field('Dodaj do ramówki',where)),
+    el('div',{className:'df'},button('Anuluj',()=>d.close()),button('Utwórz',create,{className:'primary'})));
+  d.onclose=()=>d.remove();document.body.append(d);d.showModal();title.focus();
 }
 /* zbiorcze właściwości kanału */
 function props(){
