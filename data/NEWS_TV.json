@@ -11,10 +11,8 @@
   "pitch": 1
  },
  "ticker": [
-  "Autobus linii 7 przyjechał przed czasem; kierowca dostał medal",
-  "Gołębie w Pcimiu zakładają związek zawodowy",
+  "Gołębie z Wystrzyna zakładają związek zawodowy",
   "Naukowcy: kawa jest zdrowa, ale tylko w poniedziałki",
-  "Rondo w Wąchocku nareszcie ma rondo",
   "Burmistrz zapowiada: ławki będą cieplejsze od jutra",
   "Pierwszy w kraju kebab z dostawą dronem – na dach",
   "Kot z Zakopanego zdał teorię na prawo jazdy",
@@ -198,5 +196,11 @@
   "builtin": 6,
   "effects": []
  },
- "entry": "wyskok"
+ "entry": "wyskok",
+ "scroll": {
+  "on": true,
+  "font": "Arial",
+  "color": "#ffffff",
+  "bg": "#0a1a33"
+ }
 }
