@@ -184,6 +184,12 @@ dialog.studio{width:min(1280px,96vw);max-width:96vw;height:92vh;max-height:92vh;
 .side .line>.tx{grid-column:1/-1;grid-row:2}.side .line>.acts{grid-column:3;grid-row:1;flex-wrap:nowrap;gap:2px}.side .line>.acts input[type=range]{width:4em!important;padding:0;border:0;box-shadow:none}
 .side .line .ico{width:1.9em;height:1.9em}
 .side .s-clip.fields{border:1px solid var(--line);border-radius:10px;padding:.8em;grid-template-columns:1fr}
+.day{gap:2px}
+.slot{padding:.1em .5em;min-height:2.1em;gap:.6em;border-radius:6px;font-size:.93em;contain-intrinsic-size:auto 2.1em;grid-template-columns:10.5em 1fr auto}
+.slot .ico{width:1.7em;height:1.7em;font-size:.85em}.slot .acts{gap:2px}
+.slot.auto{min-height:0;padding:0 .5em;font-size:.75em;border-color:transparent}
+.reps{display:flex;gap:.6em;align-items:center;padding:.4em .6em;border:1px dashed #c3c6d1;border-radius:6px;background:#e6e7ec;color:#62667a;cursor:pointer}.reps.now{border-color:var(--red)}
+.band{margin-bottom:.8em}
 </style>
 
 <div id="login"><div class="card"><h2>📺 Edytor ramówki</h2><input id="pw" type="password" placeholder="Hasło deva" aria-label="Hasło deva" autofocus><button id="go" class="primary">Wejdź</button><span id="err" role="alert"></span></div></div>
@@ -242,7 +248,15 @@ const button=(t,f,props={})=>el('button',{type:'button',textContent:t,onclick:f,
 const ico=(t,label,f,props={})=>button(t,f,{title:label,ariaLabel:label,className:'ico',...props});
 const inp=(v,f,type='text',props={})=>el('input',{type,value:v??'',onchange:e=>f(e.target.value,e.target),...props});
 const field=(t,c)=>el('label',{className:'f'},t,c);
-const name=id=>D.programs[id]?.title||D.programs[id]?.gen||id;
+/* nazwy w edytorze nie mogą się powtarzać: blok reklamowy bierze numer ze swojego (unikalnego) ID,
+   a starym audycjom o tym samym tytule dopisujemy numer */
+const rawName=id=>D.programs[id]?.title||D.programs[id]?.gen||id;
+const name=id=>{
+  if(D.programs[id]?.ad)return'Reklamy: '+id.replace(/_Reklamy_(\d+)$/,' #$1').replace(/_/g,' ');
+  const t=rawName(id),same=Object.keys(D.programs).filter(k=>!D.programs[k].ad&&rawName(k).toLowerCase()===t.toLowerCase());
+  return same.length>1?t+' (#'+(same.indexOf(id)+1)+')':t;
+};
+const titleTaken=(t,except)=>Object.keys(D.programs).some(k=>k!==except&&!D.programs[k].ad&&rawName(k).toLowerCase()===t.toLowerCase());
 const sorted=()=>Object.keys(D.programs).sort((a,b)=>name(a).localeCompare(name(b),'pl'));
 const secs=s=>{if(!Number.isFinite(s))return'—';const t=Math.round(s);return t<60?t+' s':Math.floor(t/60)+' min '+(t%60)+' s'};
 const clock=s=>Math.floor(s/60)+':'+(s%60).toFixed(1).padStart(4,'0');
@@ -303,10 +317,11 @@ function thumb(id){
 
 /* ---------- okno wyboru audycji ---------- */
 let onPick,onlyEditable;
-function picker(title,f,editable=false){onPick=f;onlyEditable=editable;$('#dlgTitle').textContent=title;$('#q').value='';results();$('#dlg').showModal();$('#q').focus()}
+function picker(title,f,editable=false,filter=()=>true){onFilter=filter;onPick=f;onlyEditable=editable;$('#dlgTitle').textContent=title;$('#q').value='';results();$('#dlg').showModal();$('#q').focus()}
+let onFilter=()=>true;
 function results(){
   const q=$('#q').value.toLocaleLowerCase('pl').trim();
-  const ids=sorted().filter(i=>(name(i)+' '+i).toLocaleLowerCase('pl').includes(q));
+  const ids=sorted().filter(i=>onFilter(i)&&(name(i)+' '+i).toLocaleLowerCase('pl').includes(q));
   $('#results').replaceChildren(...ids.map(i=>{const lock=onlyEditable&&lockReason(D.programs[i]);return el('button',{type:'button',disabled:!!lock,onclick:()=>{$('#dlg').close();onPick(i)}},el('span',{textContent:(lock?'🔒 ':'')+name(i)}),el('span',{className:'mut',textContent:secs(D.programs[i].dur)}))}));
   if(!ids.length)$('#results').append(el('p',{className:'mut',textContent:'Nic nie znaleziono.'}));
 }
@@ -318,7 +333,8 @@ $('#find').onclick=()=>picker('Którą audycję edytować?',openProg,true);
 
 /* ---------- widok ramówki ---------- */
 let drag=null;
-let VIEW='day';
+let VIEW='tiles';
+const openReps=new Set();
 const part=pi=>{const x=D.channels[CH];return x.dayparts?x.dayparts[pi]:x};
 const moveItem=(pi,i,j)=>{const L=part(pi).items;if(j<0||j>=L.length||i===j)return;change(()=>{const l=part(pi).items;l.splice(j,0,...l.splice(i,1))});grid()};
 let TAB='klip';
@@ -333,10 +349,10 @@ function grid(){
     button('+ Nowy kanał',()=>KANAL.open(true),{className:'add'}));
   const mode=(v,t)=>button(t,()=>{VIEW=v;grid()},{ariaPressed:String(VIEW===v)});
   const main=el('div',{className:'chmain'},el('div',{className:'chbar'},miniLogo(c),el('div',{},el('h2',{textContent:c.name}),el('span',{className:'mut',textContent:'Kanał '+c.n+(c.scroll?.on?' · pasek wiadomości włączony':'')})),
-    el('div',{className:'seg'},mode('day','Harmonogram'),mode('tiles','Kafelki A–Z')),button('+ Nowy program',newProgram,{className:'primary'}),button('⚙ Właściwości',props)));
+    el('div',{className:'seg'},mode('tiles','Kafelki A–Z'),mode('day','Harmonogram'),mode('ads','Bloki reklamowe')),button('+ Nowy program',newProgram,{className:'primary'}),button('⚙ Właściwości',props)));
   if(c.scroll?.on)main.append(newsBox(c));
   view.replaceChildren(el('div',{className:'layout'},list,main));
-  VIEW==='day'?dayView(c,main):tileView(c,main);
+  ({day:dayView,tiles:tileView,ads:adsView})[VIEW](c,main);
 }
 function newsBox(c){
   const s=c.scroll,strip=el('div',{className:'strip',style:'background:'+s.bg+';color:'+s.color+";font-family:'"+s.font+"',sans-serif"});
@@ -346,6 +362,35 @@ function newsBox(c){
   show();
   return el('section',{className:'card news'},field('Wiadomości na pasku (jedna w wierszu)',box),strip);
 }
+/* ---------- bloki reklamowe kanału ---------- */
+const bandsOf=c=>c.dayparts||[c];
+const uses=id=>D.channels.reduce((n,c)=>n+bandsOf(c).flatMap(p=>p.items).filter(x=>x===id).length,0);
+function adsView(c,view){
+  const file=D.channelFiles[CH]||TVData.slug(c.name),mine=new Set(bandsOf(c).flatMap(p=>p.items));
+  const ids=Object.keys(D.programs).filter(id=>D.programs[id].ad&&(mine.has(id)||D.blockHome[id]===file)).sort((a,b)=>name(a).localeCompare(name(b),'pl',{numeric:true}));
+  view.append(el('div',{className:'views'},button('+ Nowy blok reklamowy',newBlock,{className:'primary'})),el('div',{className:'grid'},...ids.map(id=>{
+    const P=D.programs[id],n=bandsOf(c).flatMap(p=>p.items).filter(x=>x===id).length;
+    const shot=thumb(id);shot.append(el('span',{className:'tag d',textContent:secs(P.dur)}));shot.onclick=()=>openProg(id);
+    const where=c.dayparts?el('select',{ariaLabel:'Pasmo'},...c.dayparts.map((p,i)=>el('option',{value:i,textContent:p.name}))):null;
+    return el('article',{className:'tile'},shot,el('div',{className:'tbody'},el('b',{textContent:name(id)}),
+      el('p',{textContent:P.segs.filter(g=>!g.jingle).map(spotName).join(', ')||'Brak spotów'}),
+      el('span',{className:'mut',textContent:n?'W ramówce: '+n+'×':'Poza ramówką'}),where||'',
+      el('div',{className:'acts'},button('✎ Edytuj',()=>openProg(id),{className:'grow primary'}),
+        button('+ Do ramówki',()=>{change(()=>part(where?+where.value:0).items.push(id));grid();toast('Dodano: '+name(id))}),
+        ico('✕',uses(id)?'Najpierw usuń blok z ramówki':'Usuń blok',()=>{change(()=>{delete D.programs[id];delete D.blockHome[id]});grid();toast('Usunięto blok (Ctrl+Z cofa)')},{disabled:!!uses(id)}))));
+  })));
+}
+function newBlock(){
+  const c=D.channels[CH],file=D.channelFiles[CH]||TVData.slug(c.name);
+  /* numer o jeden wyższy od największego dla tego kanału, więc nazwy się nie dublują */
+  const nr=Object.keys(D.programs).reduce((m,k)=>{const x=k.toLowerCase().startsWith(file.toLowerCase()+'_reklamy_')&&+k.split('_').pop();return x>m?x:m},0)+1,id=file+'_Reklamy_'+nr;
+  /* plansze „reklama” na początku i końcu kopiujemy z istniejącego bloku, najlepiej z tego kanału */
+  const blocks=Object.keys(D.programs).filter(k=>D.programs[k].ad),model=D.programs[blocks.find(k=>D.blockHome[k]===file)||blocks[0]];
+  const segs=structuredClone(model?.segs.filter(g=>g.jingle)||[]);
+  change(()=>{D.programs[id]={k:model?.k||'show',title:'Blok reklamowy',desc:'Spoty reklamowe.',ad:model?.ad??true,segs,dur:segs.reduce((a,g)=>a+g.dur,0)};D.blockHome[id]=file});
+  TAB='klip';startEngine();openProg(id);pickAd();
+}
+
 /* nowy program od zera: nazwa, rodzaj pierwszego klipu i miejsce w ramówce */
 function newProgram(){
   const c=D.channels[CH],d=el('dialog');
@@ -354,6 +399,7 @@ function newProgram(){
   const where=sel([...(c.dayparts?c.dayparts.map((p,i)=>[String(i),c.name+' – '+p.name]):[['0',c.name]]),['','Nie dodawaj do ramówki']]);
   const create=()=>{
     const t=title.value.trim();if(!t)return toast('Podaj tytuł programu');
+    if(titleTaken(t))return toast('Program o takim tytule już istnieje');
     const taken=new Set(Object.keys(D.programs).map(k=>k.toLowerCase())),base=TVData.slug(t);
     let id=base,i=2;while(taken.has(id.toLowerCase()))id=base+'_'+i++;
     const k=kind.value,at=where.value,about=desc.value.trim();d.close();
@@ -441,7 +487,7 @@ function slot(a,pi){
 function dayView(c,view){
   const midnight=new Date().setHours(0,0,0,0)/1000;
   view.append(el('div',{className:'views'},el('b',{textContent:'Dzisiaj, '+new Date().toLocaleDateString('pl-PL')}),
-    button('Pokaż, co leci teraz',()=>view.querySelector('.slot.now')?.scrollIntoView({block:'center'}))));
+    button('Pokaż, co leci teraz',()=>(view.querySelector('.slot.now')||view.querySelector('.reps.now'))?.scrollIntoView({block:'center'}))));
   const bands=c.dayparts?c.dayparts.map((p,pi)=>({p,pi})).sort((a,b)=>a.p.from-b.p.from):[{p:c,pi:0}];
   for(const{p,pi}of bands){
     const sec=el('section',{className:'band'});let rows;
@@ -455,15 +501,25 @@ function dayView(c,view){
       const L=playlist(p.items),cyc=L.reduce((a,x)=>a+x.dur,0),pos=(midnight+(CH+1)*7919+1234)%cyc;
       rows=airings(L,midnight-pos,midnight+86400,midnight);
     }
-    sec.append(el('div',{className:'day'},...rows.map(a=>slot(a,pi))),
-      button('+ Dodaj audycję',()=>picker('Dodaj do ramówki',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))}),{className:'newtile add'}));
+    /* powtórki z pętli siedzą w jednym zwiniętym bloku; wiersze powstają dopiero po rozwinięciu */
+    const firsts=rows.filter(a=>!a.rep),reps=rows.filter(a=>a.rep),key=c.n+'-'+pi,day=el('div',{className:'day'},...firsts.map(a=>slot(a,pi)));
+    if(reps.length){
+      const now=Date.now()/1000,live=reps[0].start<=now&&now<reps.at(-1).end,inner=el('div',{className:'day'});
+      const fill=on=>inner.replaceChildren(...(on?reps.map(a=>slot(a,pi)):[]));
+      const box=el('input',{type:'checkbox',checked:openReps.has(key),onchange:e=>{e.target.checked?openReps.add(key):openReps.delete(key);fill(e.target.checked)}});
+      fill(box.checked);
+      day.append(el('label',{className:'reps'+(live?' now':'')},box,el('b',{textContent:'🔒 Powtórki'}),el('span',{textContent:hhmm(reps[0].start)+' – '+hhmm(reps.at(-1).end)+' · pozycji: '+reps.length+(live?' · teraz na antenie':'')})),inner);
+    }
+    sec.append(day,
+      button('+ Dodaj audycję',()=>picker('Dodaj do ramówki',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))},false,i=>!D.programs[i].ad),{className:'newtile add'}),
+      button('+ Wstaw blok reklamowy',()=>picker('Wstaw blok reklamowy',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))},false,i=>D.programs[i].ad),{className:'newtile add'}));
     view.append(sec);
   }
 }
 
 /* ---------- kafelki: każda audycja kanału raz, alfabetycznie ---------- */
 function tileView(c,view){
-  const all=(c.dayparts||[c]).flatMap(p=>p.items),ids=[...new Set(all)].filter(id=>D.programs[id]).sort((a,b)=>name(a).localeCompare(name(b),'pl'));
+  const all=(c.dayparts||[c]).flatMap(p=>p.items),ids=[...new Set(all)].filter(id=>D.programs[id]&&!D.programs[id].ad).sort((a,b)=>name(a).localeCompare(name(b),'pl'));
   view.append(el('div',{className:'grid'},...ids.map(id=>{
     const P=D.programs[id],lock=lockReason(P),n=all.filter(x=>x===id).length;
     const shot=thumb(id);shot.append(el('span',{className:'tag d',textContent:secs(P.dur)}));
@@ -537,7 +593,7 @@ function editor(){
     button('▶ Odtwórz',toggle,{id:'play',className:'primary',title:'Spacja'}),button('⏮',()=>seek(0),{title:'Od początku'}),button('−5 s',()=>seek(PH-5)),button('+5 s',()=>seek(PH+5)),el('output',{id:'time'})));
   const meta=el('div',{className:'card meta'},
     el('div',{className:'head',style:'margin:0'},el('span',{className:'mut',textContent:where.length?'Na kanałach: '+where.join(', '):'Poza ramówką'}),sum),
-    field('Tytuł',inp(P.title,v=>{change(()=>prog().title=v);$('#heading').textContent=name(PR)})),
+    P.ad?field('Nazwa bloku',el('input',{value:name(PR),disabled:true})):field('Tytuł',inp(P.title,(v,x)=>{v=v.trim();if(!v||titleTaken(v,PR)){x.value=prog().title;return toast(v?'Program o takim tytule już istnieje':'Tytuł nie może być pusty')}change(()=>prog().title=v);$('#heading').textContent=name(PR)})),
     field('Opis',el('textarea',{value:P.desc??'',rows:3,onchange:e=>change(()=>prog().desc=e.target.value)})),
     P.ad?'':field('Muzyka',music(P)));
   document.body.classList.add('editing');
@@ -560,14 +616,29 @@ function editor(){
 }
 /* ---------- biblioteki: wideo, muzyka, reklamy ---------- */
 const REPO='https://api.github.com/repos/dziadchlebowy/slopbox/contents/';
-const srcOf=id=>D.clips?.[id]?.abs||ENG?.url(id)||'';
+const local=u=>window.__tvFiles?.[u]||u; /* świeżo wybrany plik, jeszcze nie na GitHubie */
+const srcOf=id=>local(D.clips?.[id]?.abs||ENG?.url(id)||'');
 const clipName=id=>D.clips?.[id]?.n||id;
 const repoFiles=async dir=>{
   let list;try{const r=await fetch(REPO+dir);if(!r.ok)throw Error(r.status);list=(await r.json()).map(f=>f.path);try{localStorage.setItem('pliki-'+dir,JSON.stringify(list))}catch(e){}}
   catch(e){list=JSON.parse(localStorage.getItem('pliki-'+dir)||'null');if(!list)throw e} /* limit GitHuba: ostatnia znana lista */
   return list.filter(p=>/\.(mp4|webm|mov|m4v)$/i.test(p)).map(p=>({id:p,n:p.split('/').pop(),abs:p.split('/').map(encodeURIComponent).join('/')}));
 };
-const duration=src=>new Promise((ok,no)=>{const v=document.createElement('video');v.preload='metadata';v.onloadedmetadata=()=>ok(round(v.duration));v.onerror=no;v.src=src});
+const duration=src=>new Promise((ok,no)=>{const v=document.createElement('video');v.preload='metadata';v.onloadedmetadata=()=>ok(round(v.duration));v.onerror=no;v.src=local(src)});
+/* przycisk „wgraj z dysku”: plik trafia na repo dopiero przy „Zapisz na GitHubie” */
+function upload(dir,ext,onFile){
+  const input=el('input',{type:'file',accept:'.'+ext,hidden:true,onchange:async e=>{
+    const f=e.target.files[0];e.target.value='';if(!f)return;
+    if(!f.name.toLowerCase().endsWith('.'+ext))return toast('Wybierz plik .'+ext);
+    if(f.size>50e6)return toast('Plik większy niż 50 MB');
+    let taken=[];try{const r=await fetch(REPO+dir);if(r.ok)taken=(await r.json()).map(x=>x.path.toLowerCase())}catch(e){}
+    const base=TVData.slug(f.name.slice(0,-ext.length-1));let path=dir+'/'+base+'.'+ext,i=2;
+    while(taken.includes(path.toLowerCase())||__tvFiles[path])path=dir+'/'+base+'_'+i++ +'.'+ext;
+    __tvFiles[path]=URL.createObjectURL(f);GH.assets[path]=new Uint8Array(await f.arrayBuffer());
+    onFile({id:path,n:path.split('/').pop(),abs:path,src:__tvFiles[path],info:'Nowy plik z dysku'});
+  }});
+  return el('label',{className:'button'},'📂 Wgraj '+ext+' z dysku',input);
+}
 function modal(title,body,onOk){
   const d=el('dialog',{className:'wide'}),ok=button('Zatwierdź',()=>{d.close();onOk()},{className:'primary',disabled:true});
   d.append(el('div',{className:'dh'},el('h3',{textContent:title})),el('div',{className:'mb'},...body),el('div',{className:'df'},button('Anuluj',()=>d.close()),ok));
@@ -595,7 +666,7 @@ function pickVideo(title,onOk){
     try{const d=await duration(u),n=decodeURIComponent(u.split('/').pop().split('?')[0])||u;change(()=>(D.clips??={})[u]={abs:u,d,n});link.value='';c.add({id:u,n,src:u},true).click()}
     catch(e){c.msg.textContent='Ten link nie otwiera się jako film. Potrzebny bezpośredni adres pliku wideo.'}
   });
-  const c=chooser(title,onOk,{extra:[el('div',{className:'addlink'},link,addLink)]});
+  const c=chooser(title,onOk,{extra:[el('div',{className:'addlink'},link,addLink,upload('videos','mp4',f=>c.add(f,true).click()))]});
   const used={};Object.values(D.programs).forEach(p=>p.segs?.forEach(g=>{if(!g.anim&&!g.jingle&&!g.promo)(used[g.v]??=new Set()).add(p.title)}));
   const info=id=>used[id]?'Używany: '+[...used[id]].slice(0,3).join(', ')+(used[id].size>3?' i '+(used[id].size-3)+' inne':''):'Jeszcze nieużywany';
   const known=new Set([...Object.keys(ENG?.clips()||{}),...Object.keys(D.clips||{})]);
@@ -610,8 +681,11 @@ async function withClip(it,apply){
 function music(P){
   const m=D.music.find(x=>x.u===P.music),label=!P.music?'automatyczna':P.music==='off'?'wyłączona':m?m.t+' – '+m.a:P.music;
   return button('🎵 '+label,()=>{
-    const c=chooser('Muzyka',it=>{change(()=>{if(it.id)prog().music=it.id;else delete prog().music});render()},{video:false});
-    c.add({id:'',n:'automatyczna'});c.add({id:'off',n:'wyłączona'});D.music.forEach(x=>c.add({id:x.u,n:x.t+' – '+x.a,src:x.u}));
+    const c=chooser('Muzyka',it=>{change(()=>{
+      if(it.d&&!D.music.some(x=>x.u===it.id))D.music.push({t:it.n.replace(/\.mp3$/i,''),a:D.channels[CH].name,u:it.id,d:it.d});
+      if(it.id)prog().music=it.id;else delete prog().music});render()},{video:false,extra:[el('div',{className:'addlink'},upload('music','mp3',f=>{
+        const a=new Audio(f.src),add=d=>c.add({...f,d},true).click();a.onloadedmetadata=()=>add(Math.round(a.duration));a.onerror=()=>toast('Ten plik nie otwiera się jako mp3')}))]});
+    c.add({id:'',n:'automatyczna'});c.add({id:'off',n:'wyłączona'});D.music.forEach(x=>c.add({id:x.u,n:x.t+' – '+x.a,src:local(x.u)}));
   });
 }
 const spotName=g=>g.ad?.n||g.spot||'Spot';
@@ -632,7 +706,7 @@ function pickAd(){
   const c=chooser('Biblioteka reklam',it=>{
     if(it.seg){change(()=>addSpot(structuredClone(it.seg)));render()}
     else withClip(it,d=>addSpot({v:it.id,dur:d,spot:it.n.replace(/\.\w+$/,''),say:[]}));
-  });
+  },{extra:[el('div',{className:'addlink'},upload('ads','mp4',f=>c.add(f,true).click()))]});
   const seen=new Set();
   Object.values(D.programs).forEach(p=>p.ad&&p.segs.forEach(g=>{if(g.jingle||seen.has(spotName(g)))return;seen.add(spotName(g));c.add({n:spotName(g),seg:g,src:srcOf(g.v)})}));
   repoFiles('ads').then(fs=>fs.forEach(f=>c.add({...f,src:f.abs},true))).catch(()=>c.msg.textContent='Nie udało się pobrać folderu /ads z GitHuba.');

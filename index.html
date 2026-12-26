@@ -283,7 +283,7 @@ const CLIPS={
  pdduck:CA('https://archive.org/download/DuckandC1951/DuckandC1951_512kb.mp4',555,.55),
  pdchev:CA('https://archive.org/download/1955Chev1955/1955Chev1955_512kb.mp4',527,.55)
 };
-const url=id=>CLIPS[id].abs||(PX+CLIPS[id].u+'_'+Q.q+'.mp4');
+const url=id=>CLIPS[id].abs?asset(CLIPS[id].abs):(PX+CLIPS[id].u+'_'+Q.q+'.mp4');
 
 /* ───────── MUZYKA (opcjonalnie) ─────────
    Wklej tu bezpośrednie linki do plików mp3 (np. z Pixabay Music albo instrumentali z joshwoodward.com).
