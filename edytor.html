@@ -164,9 +164,29 @@ input[type=color]{height:2.6em;padding:2px}
   body.editing .tl{flex:none;max-height:32vh;overflow:auto;margin:0}
 }
 @media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.chlist{position:static;flex-direction:row;overflow:auto}.chhead{display:none}.ch{white-space:nowrap}}
+/* ---- panele ustawień ---- */
+h4{margin:0;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.grp{display:grid;gap:.7em;border:1px solid var(--line);border-radius:10px;padding:.8em;background:#fff;margin-bottom:.7em}
+.grp summary{cursor:pointer;color:var(--mut);font-weight:600}.grp .fields{margin:0;grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.item{display:grid;gap:.6em;background:var(--bg);border-radius:8px;padding:.7em}.item-head{display:flex;gap:.5em;align-items:center}.item-head b{margin-right:auto}
+.addrow{display:flex;gap:.5em}.addrow select{flex:1}
+dialog.studio{width:min(1280px,96vw);max-width:96vw;height:92vh;max-height:92vh;overflow:hidden}
+.kd{display:flex;flex-direction:column;height:100%}
+.kd-head{display:flex;flex-wrap:wrap;gap:1em;align-items:end;padding:.8em 1em;border-bottom:1px solid var(--line)}.kd-head h3{align-self:center}.kd-head .seg{margin-left:auto}
+.kd-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,3fr) minmax(320px,2fr)}
+.kd-main{display:flex;flex-direction:column;gap:.7em;padding:1em;min-height:0;overflow:auto}
+.kd-side{overflow:auto;min-height:0;padding:1em;background:var(--bg);border-left:1px solid var(--line)}
+.stage{flex:none;display:flex;justify-content:center;align-items:center;min-height:280px;border-radius:10px;font-size:48px;touch-action:none;overflow:auto;padding:24px;background:#374151}
+.preview{width:100%;border-radius:10px}.toolbar{display:flex;flex-wrap:wrap;gap:.4em}
+.layers{display:grid;gap:3px}.layers button{justify-content:flex-start;white-space:pre}.layers [aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc)}
+@media(max-width:800px){.kd{overflow:auto}.kd-body{display:block;flex:none}.kd-side{border:0}}
+.side .line{grid-template-columns:4.6em minmax(0,1fr) auto;border:1px solid var(--line);border-radius:10px;padding:.6em;margin-bottom:.5em;gap:.45em}
+.side .line>.tx{grid-column:1/-1;grid-row:2}.side .line>.acts{grid-column:3;grid-row:1;flex-wrap:nowrap;gap:2px}.side .line>.acts input[type=range]{width:4em!important;padding:0;border:0;box-shadow:none}
+.side .line .ico{width:1.9em;height:1.9em}
+.side .s-clip.fields{border:1px solid var(--line);border-radius:10px;padding:.8em;grid-template-columns:1fr}
 </style>
 
-<div id="login"><div class="card"><h2>📺 Edytor ramówki</h2><span class="mut">Zaloguj się, aby edytować</span><input id="pw" type="password" placeholder="Hasło deva" aria-label="Hasło deva" autofocus><button id="go" class="primary">Wejdź</button><span id="err" role="alert"></span></div></div>
+<div id="login"><div class="card"><h2>📺 Edytor ramówki</h2><input id="pw" type="password" placeholder="Hasło deva" aria-label="Hasło deva" autofocus><button id="go" class="primary">Wejdź</button><span id="err" role="alert"></span></div></div>
 
 <div id="app" hidden>
   <header>
@@ -189,7 +209,7 @@ input[type=color]{height:2.6em;padding:2px}
   <label class="f">Opis zmiany<input id="ghMsg" type="text"></label>
   <label class="f">Token GitHuba<input id="ghToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
   <label><input id="ghKeep" type="checkbox"> Zapamiętaj token w tej przeglądarce</label>
-  <small>Token typu fine-grained: tylko repo slopbox, uprawnienie Contents: Read and write. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Utwórz token</a></small>
+  <small>Fine-grained, repo slopbox, Contents: Read and write. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Utwórz token</a></small>
   <div id="ghErr" role="alert" style="color:#c0262d"></div>
   <div style="display:flex;gap:.6em;justify-content:flex-end"><button value="cancel">Anuluj</button><button id="ghOk" type="button" class="primary">Zapisz</button></div>
 </form></dialog>
@@ -302,6 +322,8 @@ let VIEW='day';
 const part=pi=>{const x=D.channels[CH];return x.dayparts?x.dayparts[pi]:x};
 const moveItem=(pi,i,j)=>{const L=part(pi).items;if(j<0||j>=L.length||i===j)return;change(()=>{const l=part(pi).items;l.splice(j,0,...l.splice(i,1))});grid()};
 let TAB='klip';
+const grp=(title,...kids)=>el('section',{className:'grp'},el('h4',{textContent:title}),...kids);
+const more=(...kids)=>el('details',{className:'grp'},el('summary',{textContent:'Zaawansowane'}),...kids);
 const miniLogo=c=>{const b=el('span',{className:'mini'});b.innerHTML=c.logo;return b};
 function grid(){
   document.body.classList.remove('editing');
@@ -386,7 +408,7 @@ function slot(a,pi){
 }
 function dayView(c,view){
   const midnight=new Date().setHours(0,0,0,0)/1000;
-  view.append(el('div',{className:'views'},el('span',{className:'mut',textContent:'Dzisiaj, '+new Date().toLocaleDateString('pl-PL')+'. Szare pozycje to powtórki z pętli.'}),
+  view.append(el('div',{className:'views'},el('b',{textContent:'Dzisiaj, '+new Date().toLocaleDateString('pl-PL')}),
     button('Pokaż, co leci teraz',()=>view.querySelector('.slot.now')?.scrollIntoView({block:'center'}))));
   const bands=c.dayparts?c.dayparts.map((p,pi)=>({p,pi})).sort((a,b)=>a.p.from-b.p.from):[{p:c,pi:0}];
   for(const{p,pi}of bands){
@@ -497,7 +519,7 @@ function editor(){
   else{const top=el('div',{className:'top'},left,side);top.dataset.p=PR;view.replaceChildren(top)}
   if(!P.ad&&P.segs){
     view.append(el('section',{className:'card tl'},
-      el('div',{className:'tlbar'},el('h3',{textContent:'Oś czasu'}),el('span',{className:'mut',textContent:'Przeciągnij kwestię, aby zmienić czas. Prawy brzeg klipu zmienia długość.'}),
+      el('div',{className:'tlbar'},el('h3',{textContent:'Oś czasu'}),
         el('label',{className:'mut',style:'margin-left:auto'},'Zoom ',el('input',{type:'range',min:4,max:60,value:Z,oninput:e=>{Z=+e.target.value;timeline()}}))),
       el('div',{id:'tl',className:'tlwrap'})));
     timeline();scenes();
@@ -691,14 +713,15 @@ function animPanel(n,redraw){
   const num=(label,value,on,step=.1)=>field(label,inp(value,v=>set(()=>on(+v||0)),'number',{step}));
   const text=(label,key)=>field(label,inp(a[key],v=>set(a=>{if(v)a[key]=v;else delete a[key]})));
   const flag=(label,key)=>el('label',{},el('input',{type:'checkbox',checked:!!a[key],onchange:e=>set(a=>{if(e.target.checked)a[key]=key==='fx'?'confetti':1;else delete a[key]})}),' '+label);
-  const fields=el('div',{className:'fields'},
+  const stageF=el('div',{className:'fields'},
     field('Lokacja',sel(a.location||a.bg,libOf('locations'),v=>set(a=>{a.location=v;a.bg=D.lib.locations[st+'/'+v].bg}))),
-    text('Napis z miejscem','loc'),text('Plansza tytułowa','title'),text('Podtytuł planszy','sub'),
-    field('Plansza końcowa (linia = wiersz)',el('textarea',{rows:2,value:(a.end||[]).join('\n'),onchange:e=>set(a=>{const l=e.target.value.split('\n').filter(x=>x.trim());if(l.length)a.end=l;else delete a.end})})),
-    flag('konfetti','fx'));
+    text('Napis z miejscem','loc'));
+  const cards=el('div',{className:'fields'},text('Tytuł','title'),text('Podtytuł','sub'),
+    field('Plansza końcowa',el('textarea',{rows:2,value:(a.end||[]).join('\n'),onchange:e=>set(a=>{const l=e.target.value.split('\n').filter(x=>x.trim());if(l.length)a.end=l;else delete a.end})})));
+  const groups=[grp('Scena',stageF,flag('Konfetti','fx')),grp('Plansze',cards)];
   if(st==='3d'){
     const cam=(label,key,i,def)=>num(label,a.cam?.[key]?.[i]??def,v=>{const c=A().cam??={};(c[key]??=[def,def])[i]=v});
-    fields.append(cam('Kamera: odległość na początku','d',0,11),cam('na końcu','d',1,11),cam('Kamera: kąt na początku','yaw',0,0),cam('na końcu','yaw',1,0),num('Kamera: pochylenie',a.cam?.pitch??.22,v=>(A().cam??={}).pitch=v,.02));
+    groups.push(grp('Kamera',el('div',{className:'fields'},cam('Odległość – start','d',0,11),cam('Odległość – koniec','d',1,11),cam('Kąt – start','yaw',0,0),cam('Kąt – koniec','yaw',1,0),num('Pochylenie',a.cam?.pitch??.22,v=>(A().cam??={}).pitch=v,.02))));
   }
   const rows=(a.chars||[]).map((c,i)=>{
     const C=()=>A().chars[i],two=st==='2d';
@@ -706,16 +729,16 @@ function animPanel(n,redraw){
       :[num('X',c.x,v=>C().x=v,.5),num('Głębia Z',c.z??0,v=>C().z=v,.5),num('Obrót',c.yaw??0,v=>C().yaw=v)];
     const to=two?[num('Idzie do (0–1)',c.move?.[1]??c.x,v=>C().move=[C().x,v],.05)]
       :[num('Idzie do X',c.move?.[1]?.[0]??c.x,v=>C().move=[[C().x,C().z??0],[v,C().move?.[1]?.[1]??C().z??0]],.5),num('Idzie do Z',c.move?.[1]?.[1]??c.z??0,v=>C().move=[[C().x,C().z??0],[C().move?.[1]?.[0]??C().x,v]],.5)];
-    return el('div',{className:'fields'},el('b',{textContent:c.id}),...pos,...to,
-      button(c.move?'Zatrzymaj w miejscu':'Stoi w miejscu',()=>set(()=>delete C().move),{disabled:!c.move}),
-      ico('✕','Usuń postać ze sceny',()=>set(a=>a.chars.splice(i,1))));
+    return el('div',{className:'item'},el('div',{className:'item-head'},el('b',{textContent:c.id}),
+        c.move?button('Zatrzymaj',()=>set(()=>delete C().move)):'',ico('✕','Usuń postać ze sceny',()=>set(a=>a.chars.splice(i,1)),{className:'ico del'})),
+      el('div',{className:'fields'},...pos,...to));
   });
   const who=libOf('characters'),pick=sel(who[0],who,()=>{});
-  return el('div',{},el('h3',{textContent:'Animacja '+st.toUpperCase()}),fields,el('h3',{textContent:'Postacie w scenie'}),...rows,
-    el('div',{className:'fields'},field('Postać',pick),button('+ Dodaj postać',()=>{
+  return el('div',{},...groups,grp('Postacie',...rows,
+    el('div',{className:'addrow'},pick,button('+ Dodaj postać',()=>{
       const f=D.lib.characters[st+'/'+pick.value];if(!f)return;
       set(a=>{const k=(a.chars??=[]).length;a.chars.push({...structuredClone(f),...(st==='2d'?{x:+(.25+(k%4)*.17).toFixed(2),f:1,s:1}:{x:-2+(k%4)*1.5,z:0,yaw:0})})});
-    })));
+    }))));
 }
 function scenes(){
   const P=prog(),box=$('#scenes');if(!box)return;
@@ -733,7 +756,7 @@ function scenes(){
   const card=el('div',{className:'card scard'},el('div',{className:'head'},el('h3',{textContent:'🎬 Klip '+(n+1)}),badge,
     el('span',{style:'margin-left:auto;display:flex;gap:.3em'},ico('←','Klip wcześniej',()=>moveClip(-1),{disabled:!n}),ico('→','Klip później',()=>moveClip(1),{disabled:n===P.segs.length-1}),
       ico('✕','Usuń klip',()=>{change(()=>{prog().segs.splice(n,1);total()});SEL=null;redraw();toast('Usunięto klip (Ctrl+Z cofa)')},{disabled:P.segs.length<2}))));
-  card.append(g.anim||g.promo?el('p',{className:'mut',textContent:g.anim?'Obraz tego klipu to animacja rysowana przez telewizor.':'Obraz zapowiedzi telewizor dobiera sam.'}):button('🎞 Film: '+clipName(g.v),()=>pickVideo('Film do klipu '+(n+1),it=>withClip(it,()=>G().v=it.id)),{className:'vbtn'}));
+  card.append(g.anim||g.promo?'':button('🎞 Film: '+clipName(g.v),()=>pickVideo('Film do klipu '+(n+1),it=>withClip(it,()=>G().v=it.id)),{className:'vbtn'}));
   const dur=inp(round(g.dur),v=>{change(()=>{G().dur=round(Math.max(1,+v||0));total()});redraw()},'number',{step:.5,min:1});reg(()=>dur.value=round(G().dur));
   const fields=el('div',{className:'fields'},field('Długość klipu po przycięciu (s)',dur),...clipControls(n,redraw));
   const extra=(label,key,num)=>{if(g[key]!==undefined)fields.append(field(label,inp(g[key],v=>change(()=>G()[key]=num?+v:v),num?'number':'text')))};
@@ -771,7 +794,7 @@ function scenes(){
   },{className:'add'}));
   /* każda część klipu trafia na swoją zakładkę */
   let part='s-clip';
-  [...card.children].slice(1).forEach(x=>{if(x.querySelector?.('h3')?.textContent.startsWith('Animacja'))x.classList.add('s-anim');else{if(x.querySelector?.('h3')?.textContent==='Kwestie')part='s-lines';x.classList.add(part)}});
+  [...card.children].slice(1).forEach(x=>{if(x.querySelector?.('.grp'))x.classList.add('s-anim');else{if(x.querySelector?.('h3')?.textContent==='Kwestie')part='s-lines';x.classList.add(part)}});
   if(!g.anim)card.append(el('p',{className:'mut s-anim',textContent:'Ten klip nie jest animacją.'}));
   box.append(card);
 }

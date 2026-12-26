@@ -20,9 +20,9 @@ const KANAL=(()=>{
     c.music={u:c.music||''};c.scene??={effects:[]};c.entry??='wyskok';
     const L=c.logoLayers;let sel=L.layers.length-1,name=c.name,tab='logo';
     const real=k=>!D.programs[k].ad&&!D.programs[k].ident&&!D.programs[k].promo;let first=Object.keys(D.programs).find(real);
-    const stage=el('div',{style:'display:flex;justify-content:center;align-items:center;min-height:220px;background:#333;border-radius:10px;font-size:48px;touch-action:none;overflow:auto;padding:20px'});
-    const canvas=el('canvas',{width:640,height:360,style:'width:100%;border-radius:10px'});
-    const side=el('div',{style:'display:grid;gap:.6em'}),body=el('div',{style:'display:grid;gap:.7em'});
+    const stage=el('div',{className:'stage'});
+    const canvas=el('canvas',{width:640,height:360,className:'preview'});
+    const tools=el('div',{className:'toolbar'}),layers=el('div',{className:'layers'}),insp=el('div',{className:'kd-side'}),look=el('div',{className:'kd-side'}),colors=el('div');
     const paint=()=>{stage.innerHTML=OPRAWA.logo(L);const x=stage.querySelector(`[data-i="${sel}"]`);if(x)x.style.outline='2px dashed #0ff';for(const e of stage.querySelectorAll('[data-i]'))e.style.cursor='move'};
     stage.onpointerdown=e=>{
       const x=e.target.closest('[data-i]');if(!x)return;e.preventDefault();sel=+x.dataset.i;const l=L.layers[sel],o={x:l.x,y:l.y},p={x:e.clientX,y:e.clientY};
@@ -40,17 +40,23 @@ const KANAL=(()=>{
     const add=l=>{L.layers.push({x:.2,y:.2,w:1.5,h:1,rot:0,...l});sel=L.layers.length-1;paint();props()};
     const box=(extra={})=>({type:'box',fill:'#f59e0b',bw:[0,0,0,0],bc:'#ffffff',radius:'0',clip:'none',...extra});
     const move=d=>{const j=sel+d;if(j<0||j>=L.layers.length)return;[L.layers[sel],L.layers[j]]=[L.layers[j],L.layers[sel]];sel=j;paint();props()};
+    const layerName=x=>x.type==='text'?'T  '+x.text:x.type==='svg'?'✦  Rysunek':'■  Figura';
     function props(){
       const l=L.layers[sel];
-      side.replaceChildren(
-        row(button('+ Prostokąt',()=>add(box())),button('+ Koło',()=>add(box({radius:'50%',w:1}))),button('+ Gwiazda',()=>add(box({w:1.2,h:1.2,clip:'polygon(50% 0,63% 35%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,37% 35%)'}))),button('+ Trójkąt',()=>add(box({clip:'polygon(50% 0,100% 100%,0 100%)'}))),button('+ Tekst',()=>add({type:'text',text:'Napis',font:"'Arial Black',sans-serif",size:.8,color:'#ffffff',bold:true,w:3}))),
-        select('Warstwa (ostatnia jest na wierzchu)',String(sel),L.layers.map((x,i)=>[String(i),(i+1)+'. '+(x.type==='text'?'tekst „'+x.text+'”':x.type==='svg'?'rysunek':'figura')]),v=>{sel=+v;paint();props()}),
-        ...(l?[row(button('▲ wyżej',()=>move(1)),button('▼ niżej',()=>move(-1)),button('Powiel',()=>add({...structuredClone(l),x:l.x+.2,y:l.y+.2})),button('Usuń warstwę',()=>{L.layers.splice(sel,1);sel=Math.max(0,sel-1);paint();props()})),
-          row(num('X',l,'x'),num('Y',l,'y'),num('Szerokość',l,'w'),num('Wysokość',l,'h'),num('Obrót °',l,'rot',1)),
-          l.type==='text'?row(put('Tekst',l,'text'),put('Czcionka',l,'font'),num('Rozmiar',l,'size',.05),put('Kolor',l,'color','color'),put('Odstęp liter',l,'spacing'),put('Cień (CSS)',l,'shadow'),check('gruby',l,'bold'),check('kursywa',l,'italic'))
-          :l.type==='box'?row(put('Kolor wypełnienia',l,'fill','color'),put('Wypełnienie (CSS, gradient)',l,'fill'),put('Zaokrąglenie',l,'radius'),put('Kolor ramki',l,'bc','color'),
-            field('Grubość ramki',el('input',{type:'number',step:.02,min:0,value:Math.max(...(l.bw||[0])),oninput:e=>{l.bw=Array(4).fill(+e.target.value);paint()}})),put('Kształt (clip-path)',l,'clip'),put('Cień (CSS)',l,'shadow')):'']:[]),
-        h('Całe logo'),row(num('Szerokość',L,'w'),num('Wysokość',L,'h'),num('Obrót °',L,'rot',1),num('Pochylenie °',L,'skew',1)));
+      tools.replaceChildren(button('+ Prostokąt',()=>add(box())),button('+ Koło',()=>add(box({radius:'50%',w:1}))),button('+ Gwiazda',()=>add(box({w:1.2,h:1.2,clip:'polygon(50% 0,63% 35%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,37% 35%)'}))),button('+ Trójkąt',()=>add(box({clip:'polygon(50% 0,100% 100%,0 100%)'}))),button('+ Tekst',()=>add({type:'text',text:'Napis',font:"'Arial Black',sans-serif",size:.8,color:'#ffffff',bold:true,w:3})));
+      layers.replaceChildren(...L.layers.map((x,i)=>button(layerName(x),()=>{sel=i;paint();props()},{ariaPressed:String(i===sel)})).reverse());
+      const groups=[];
+      if(l){
+        groups.push(grp('Warstwa',el('div',{className:'toolbar'},button('▲ Wyżej',()=>move(1)),button('▼ Niżej',()=>move(-1)),button('Powiel',()=>add({...structuredClone(l),x:l.x+.2,y:l.y+.2})),button('Usuń',()=>{L.layers.splice(sel,1);sel=Math.max(0,sel-1);paint();props()},{className:'del'}))),
+          grp('Położenie i rozmiar',row(num('X',l,'x'),num('Y',l,'y'),num('Obrót °',l,'rot',1),num('Szerokość',l,'w'),num('Wysokość',l,'h'))));
+        if(l.type==='text')groups.push(grp('Tekst',row(put('Treść',l,'text'),put('Czcionka',l,'font'),num('Rozmiar',l,'size',.05),put('Kolor',l,'color','color')),row(check('Pogrubienie',l,'bold'),check('Kursywa',l,'italic'))),
+          more(row(put('Odstęp liter',l,'spacing'),put('Cień (CSS)',l,'shadow'))));
+        if(l.type==='box')groups.push(grp('Wygląd',row(put('Wypełnienie',l,'fill','color'),put('Kolor ramki',l,'bc','color'),
+            field('Grubość ramki',el('input',{type:'number',step:.02,min:0,value:Math.max(...(l.bw||[0])),oninput:e=>{l.bw=Array(4).fill(+e.target.value);paint()}})),put('Zaokrąglenie',l,'radius'))),
+          more(row(put('Gradient (CSS)',l,'fill'),put('Kształt (clip-path)',l,'clip'),put('Cień (CSS)',l,'shadow'))));
+      }
+      groups.push(grp('Całe logo',row(num('Szerokość',L,'w'),num('Wysokość',L,'h'),num('Obrót °',L,'rot',1),num('Pochylenie °',L,'skew',1))));
+      insp.replaceChildren(...groups);
     }
     const sound=(label,o,key,auto)=>{
       const wrap=el('div',{style:'display:flex;flex-wrap:wrap;gap:.4em;align-items:end'});
@@ -68,19 +74,23 @@ const KANAL=(()=>{
     function theme(){
       const J=c.jingle,I=c.ident,sc=c.scene;
       const notes={seq:J.seq.join(' '),mel:I.mel.map(x=>x.join(':')).join(' ')};
-      sounds=[sound('Dżingiel – mp3',J,'mp3','syntezator'),sound('Ident – mp3',I,'mp3','syntezator'),sound('Muzyka w tle',c.music,'u','automatyczna')];
-      const synth=(t,o)=>row(select(t+': instrument',o.w,OPRAWA.WAVES,v=>o.w=v),select('Bas',o.bass||'',[['','brak'],...OPRAWA.WAVES],v=>o.bass=v),put('Wysokość',o,'r','range',{min:36,max:66}),check('perkusja',o,'perc'));
-      body.replaceChildren(h('Kolory (dżingiel i sceneria)'),row(...J.g.map((_,i)=>put('Kolor '+(i+1),J.g,i,'color'))),
-        h('Sceneria identu'),select('Podstawa',String(sc.builtin||0),[['0','tylko kolory i elementy'],...D.channels.filter(x=>x.scene?.builtin).map(x=>[String(x.scene.builtin),'animacja: '+x.name])],v=>{sc.builtin=+v||undefined}),canvas,
-        ...sc.effects.map((e,i)=>row(select('Element',e.fx,OPRAWA.FX,v=>e.fx=v),put('Kolor',e,'color','color'),put('Ilość',e,'count','range',{min:1,max:60}),put('Wielkość',e,'size','range',{min:.3,max:3,step:.1}),put('Szybkość',e,'speed','range',{min:0,max:3,step:.1}),button('Usuń element',()=>{sc.effects.splice(i,1);theme()}))),
-        row(button('+ Element scenerii',()=>{sc.effects.push(OPRAWA.fx('kule'));theme()}),select('Wejście logo',c.entry,OPRAWA.ENTRIES,v=>{c.entry=v;paint();stage.firstChild.style.animation='op-'+v+' 1s';stage.scrollIntoView()})),
-        h('Muzyka i instrumenty'),
-        synth('Dżingiel',J),field('Nuty dżingla (półtony)',el('input',{value:notes.seq,onchange:e=>{const a=e.target.value.trim().split(/\s+/).map(Number);if(a.every(Number.isFinite))J.seq=a}})),put('Odstęp nut (s)',J,'st','number',{step:.01,min:.03}),
-        synth('Ident',I),field('Melodia identu (półton:długość)',el('input',{value:notes.mel,onchange:e=>{const a=e.target.value.trim().split(/\s+/).map(x=>x.split(':').map(Number));if(a.every(x=>x.length===2&&x.every(Number.isFinite)))I.mel=a}})),
-        ...sounds);
+      sounds=[sound('Plik mp3',J,'mp3','syntezator'),sound('Plik mp3',I,'mp3','syntezator'),sound('Utwór',c.music,'u','automatyczna')];
+      const synth=(t,o)=>row(select('Instrument',o.w,OPRAWA.WAVES,v=>o.w=v),select('Bas',o.bass||'',[['','brak'],...OPRAWA.WAVES],v=>o.bass=v),put('Wysokość',o,'r','range',{min:36,max:66}),check('perkusja',o,'perc'));
+      colors.replaceChildren(grp('Kolory',row(...J.g.map((_,i)=>put('Kolor '+(i+1),J.g,i,'color')))));
+      look.replaceChildren(
+        grp('Sceneria identu',row(select('Animacja bazowa',String(sc.builtin||0),[['0','brak'],...D.channels.filter(x=>x.scene?.builtin).map(x=>[String(x.scene.builtin),x.name])],v=>{sc.builtin=+v||undefined}),
+            select('Wejście logo',c.entry,OPRAWA.ENTRIES,v=>{c.entry=v})),
+          ...sc.effects.map((e,i)=>el('div',{className:'item'},el('div',{className:'fields'},select('Element',e.fx,OPRAWA.FX,v=>e.fx=v),put('Kolor',e,'color','color'),put('Ilość',e,'count','range',{min:1,max:60}),put('Wielkość',e,'size','range',{min:.3,max:3,step:.1}),put('Szybkość',e,'speed','range',{min:0,max:3,step:.1})),
+            button('Usuń element',()=>{sc.effects.splice(i,1);theme()},{className:'del'}))),
+          button('+ Element scenerii',()=>{sc.effects.push(OPRAWA.fx('kule'));theme()},{className:'add'})),
+        grp('Dżingiel',synth('Dżingiel',J),row(field('Nuty (półtony)',el('input',{value:notes.seq,onchange:e=>{const a=e.target.value.trim().split(/\s+/).map(Number);if(a.every(Number.isFinite))J.seq=a}})),put('Odstęp nut (s)',J,'st','number',{step:.01,min:.03})),sounds[0]),
+        grp('Ident',synth('Ident',I),field('Melodia (półton:długość)',el('input',{value:notes.mel,onchange:e=>{const a=e.target.value.trim().split(/\s+/).map(x=>x.split(':').map(Number));if(a.every(x=>x.length===2&&x.every(Number.isFinite)))I.mel=a}})),sounds[1]),
+        grp('Muzyka w tle',sounds[2]));
     }
-    const logoView=el('div',{style:'display:grid;gap:.7em'},stage,side);
-    const show=t=>{tab=t;logoView.hidden=t!=='logo';body.hidden=t==='logo';logoView.style.display=logoView.hidden?'none':'grid';body.style.display=body.hidden?'none':'grid'};
+    const logoView=el('div',{className:'kd-body'},el('div',{className:'kd-main'},tools,stage,el('h4',{textContent:'Warstwy'}),layers),insp);
+    const themeView=el('div',{className:'kd-body'},el('div',{className:'kd-main'},canvas,colors),look);
+    const tabs=el('div',{className:'seg'},button('Logo',()=>show('logo'),{value:'logo'}),button('Oprawa',()=>show('theme'),{value:'theme'}));
+    const show=t=>{tab=t;logoView.hidden=t!=='logo';themeView.hidden=t==='logo';for(const b of tabs.children)b.setAttribute('aria-pressed',b.value===t)};
     function apply(){
       const n=name.trim(),file=TVData.slug(n);
       if(!n||D.channels.some((x,i)=>(isNew||i!==CH)&&(x.name.toLowerCase()===n.toLowerCase()||TVData.slug(x.name)===file))||(isNew&&(D.channelFiles.includes(file)||file.toLowerCase()==='tv')))return toast('Podaj inną nazwę kanału');
@@ -97,18 +107,18 @@ const KANAL=(()=>{
       };
       if(music&&music!=='off'&&!D.music.some(m=>m.u===music)){const a=new Audio(url(music));a.onloadedmetadata=()=>done(Math.round(a.duration));a.onerror=()=>done(180)}else done();
     }
-    const form=el('div',{style:'padding:1.2em;display:grid;gap:.7em;max-height:85vh;overflow:auto'},
-      h(isNew?'Nowy kanał':'Logo i oprawa'),put('Nazwa kanału',{get v(){return name},set v(x){name=x}},'v','text',{},()=>{}),
-      isNew?select('Pierwsza audycja',first,sorted().filter(real).map(k=>[k,D.programs[k].title]),v=>first=v):'',
-      row(button('Logo',()=>show('logo')),button('Oprawa',()=>show('theme'))),logoView,body,
-      row(button('Anuluj',()=>dlg.close()),button(isNew?'Utwórz kanał':'Zastosuj',apply,{className:'primary'})));
-    dlg?.remove();dlg=el('dialog',{style:'width:min(760px,calc(100% - 1em))',onclose:()=>{stop();cancelAnimationFrame(raf)}},form);
+    const form=el('div',{className:'kd'},
+      el('div',{className:'kd-head'},el('h3',{textContent:isNew?'Nowy kanał':'Logo i oprawa'}),put('Nazwa kanału',{get v(){return name},set v(x){name=x}},'v','text',{},()=>{}),
+        isNew?select('Pierwsza audycja',first,sorted().filter(real).map(k=>[k,D.programs[k].title]),v=>first=v):'',tabs),
+      logoView,themeView,
+      el('div',{className:'df'},button('Anuluj',()=>dlg.close()),button(isNew?'Utwórz kanał':'Zastosuj',apply,{className:'primary'})));
+    dlg?.remove();dlg=el('dialog',{className:'studio',onclose:()=>{stop();cancelAnimationFrame(raf)}},form);
     document.body.append(dlg);paint();props();theme();show('logo');dlg.showModal();
     const tick=ms=>{
       if(tab==='theme'){
         const G=canvas.getContext('2d'),sc=c.scene;
         OPRAWA.background(G,640,360,c.jingle.g);OPRAWA.effects(G,640,360,sc.effects,ms/1000);
-        if(sc.builtin){G.fillStyle='#fff';G.font='18px sans-serif';G.fillText('Animacja bazowa widoczna tylko w telewizorze; tu kolory i dodane elementy',12,24)}
+        if(sc.builtin){G.fillStyle='#fff';G.font='18px sans-serif';G.fillText('Animacja bazowa: widoczna w telewizorze',12,24)}
       }
       raf=requestAnimationFrame(tick)};
     raf=requestAnimationFrame(tick);
