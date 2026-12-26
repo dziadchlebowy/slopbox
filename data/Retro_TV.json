@@ -11,7 +11,7 @@
   "rate": 0.9,
   "pitch": 0.7
  },
- "logo": "<div class=\"lg lg-retro\" >RETRO <i>TV</i></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:7.706em;height:1.3em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:-0.08em;width:5.2em;height:1.46em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Impact, 'Arial Black', sans-serif;font-size:1.3em;line-height:1;color:rgb(255, 221, 0);font-weight:900;font-style:normal;letter-spacing:0.1em;text-shadow:rgb(238, 0, 85) 0.07em 0.07em 0em, rgb(0, 119, 204) 0.14em 0.14em 0em\">RETRO</span></div><div data-i=\"1\" style=\"position:absolute;left:5.785em;top:-0.08em;width:1.921em;height:1.46em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Impact, 'Arial Black', sans-serif;font-size:1.3em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:0.1em;text-shadow:rgb(238, 0, 85) 0.07em 0.07em 0em, rgb(0, 119, 204) 0.14em 0.14em 0em\">TV</span></div></div>",
  "items": [
   "Z_Archiwum_Reklamy_Kinowe_Z_1955_Roku",
   "Retro_TV_Reklamy_1",
@@ -557,5 +557,109 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 7.706,
+  "h": 1.3,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "text",
+    "x": 0,
+    "y": -0.08,
+    "w": 5.2,
+    "h": 1.46,
+    "rot": 0,
+    "text": "RETRO",
+    "font": "Impact, 'Arial Black', sans-serif",
+    "size": 1.3,
+    "color": "rgb(255, 221, 0)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.1em",
+    "shadow": "rgb(238, 0, 85) 0.07em 0.07em 0em, rgb(0, 119, 204) 0.14em 0.14em 0em"
+   },
+   {
+    "type": "text",
+    "x": 5.785,
+    "y": -0.08,
+    "w": 1.921,
+    "h": 1.46,
+    "rot": 0,
+    "text": "TV",
+    "font": "Impact, 'Arial Black', sans-serif",
+    "size": 1.3,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.1em",
+    "shadow": "rgb(238, 0, 85) 0.07em 0.07em 0em, rgb(0, 119, 204) 0.14em 0.14em 0em"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#ff8c42",
+   "#e0115f",
+   "#0077cc"
+  ],
+  "r": 50,
+  "w": "sawtooth",
+  "seq": [
+   0,
+   5,
+   7,
+   12
+  ],
+  "st": 0.12,
+  "d": 0.5,
+  "bass": "square",
+  "lp": 900
+ },
+ "ident": {
+  "r": 50,
+  "w": "sawtooth",
+  "lp": 1000,
+  "w2": "triangle",
+  "mel": [
+   [
+    0,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -5,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    7,
+    2
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 11,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

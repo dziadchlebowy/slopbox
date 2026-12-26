@@ -7,8 +7,138 @@
   "jazz",
   "fun"
  ],
- "logo": "<div class=\"lg lg-tg\" >TELEGAZETA</div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:8.701em;height:1.6em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:8.701em;height:1.6em;rotate:0deg;box-sizing:border-box;background:rgb(0, 0, 0);border-style:solid;border-color:rgb(255, 255, 255);border-width:0.1em 0.1em 0.1em 0.1em;border-radius:0em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:0.6em;top:0.23em;width:7.501em;height:1.13em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Courier New', monospace;font-size:1em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:0.15em;text-shadow:none\">TELEGAZETA</span></div></div>",
  "items": [
   "Telegazeta"
- ]
+ ],
+ "logoLayers": {
+  "w": 8.701,
+  "h": 1.6,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 8.701,
+    "h": 1.6,
+    "rot": 0,
+    "fill": "rgb(0, 0, 0)",
+    "bw": [
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "bc": "rgb(255, 255, 255)",
+    "radius": "0em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 0.6,
+    "y": 0.23,
+    "w": 7.501,
+    "h": 1.13,
+    "rot": 0,
+    "text": "TELEGAZETA",
+    "font": "'Courier New', monospace",
+    "size": 1,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.15em",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#000000",
+   "#1a1a3a",
+   "#00c8ff"
+  ],
+  "r": 60,
+  "w": "square",
+  "seq": [
+   0,
+   12,
+   0,
+   12,
+   7
+  ],
+  "st": 0.09,
+  "d": 0.12,
+  "lp": 6000
+ },
+ "ident": {
+  "r": 60,
+  "w": "square",
+  "lp": 6500,
+  "mel": [
+   [
+    0,
+    0.25
+   ],
+   [
+    12,
+    0.25
+   ],
+   [
+    7,
+    0.25
+   ],
+   [
+    19,
+    0.25
+   ],
+   [
+    0,
+    0.25
+   ],
+   [
+    12,
+    0.25
+   ],
+   [
+    7,
+    0.25
+   ],
+   [
+    19,
+    0.25
+   ],
+   [
+    4,
+    0.25
+   ],
+   [
+    16,
+    0.25
+   ],
+   [
+    11,
+    0.25
+   ],
+   [
+    23,
+    0.25
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    24,
+    1
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 9,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

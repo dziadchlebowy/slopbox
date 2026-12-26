@@ -250,7 +250,7 @@ $('#find').onclick=()=>picker('Którą audycję edytować?',openProg,true);
 let drag=null;
 function grid(){
   const c=D.channels[CH],view=$('#view');
-  const tabs=el('div',{id:'tabs'},...D.channels.map((x,i)=>button(x.n+'. '+x.name,()=>{CH=i;grid()},{ariaPressed:String(i===CH)})),button('+ Nowy kanał',()=>KANAL.open(true),{className:'primary'}),button('🎨 Logo i oprawa',()=>KANAL.open(false)));
+  const tabs=el('div',{id:'tabs'},...D.channels.map((x,i)=>button(x.n+'. '+x.name,()=>{CH=i;grid()},{ariaPressed:String(i===CH)})),button('+ Nowy kanał',()=>KANAL.open(true),{className:'primary'}),button('🎨 Logo i oprawa',()=>KANAL.open(false)),button('◀ Przesuń kanał',()=>KANAL.shift(-1)),button('Przesuń kanał ▶',()=>KANAL.shift(1)));
   view.replaceChildren(tabs,el('div',{className:'chname'},field('Nazwa kanału',inp(c.name,v=>{change(()=>c.name=v);tabs.children[CH].textContent=c.n+'. '+v}))));
   (c.dayparts||[c]).forEach((p,pi)=>{
     const sec=el('section',{className:'band'});

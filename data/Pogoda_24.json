@@ -11,9 +11,149 @@
   "rate": 1.05,
   "pitch": 1.1
  },
- "logo": "<div class=\"lg lg-meteo\" ><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\"/><g stroke=\"#fc3\" stroke-width=\"2\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\"/></g></svg><span>POGODA</span><b>24</b></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:9.19em;height:2.34em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:9.19em;height:2.34em;rotate:0deg;box-sizing:border-box;background:rgb(10, 58, 124);border-style:solid;border-color:rgb(136, 204, 255);border-width:0.12em 0.12em 0.12em 0.12em;border-radius:2em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:0.82em;top:1.06em;width:0.22em;height:0.22em;rotate:0deg;box-sizing:border-box\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></circle><g stroke=\"#fc3\" stroke-width=\"2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></path></g></svg></div><div data-i=\"2\" style=\"position:absolute;left:4.27em;top:1.31em;width:4.43em;height:1.21em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">POGODA</span></div><div data-i=\"3\" style=\"position:absolute;left:9.15em;top:1.01em;width:2em;height:1.81em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.5em;line-height:1;color:rgb(255, 204, 51);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">24</span></div></div>",
  "items": [
   "Pogoda_Na_Zywo",
   "Pogoda_Serwis"
- ]
+ ],
+ "logoLayers": {
+  "w": 9.19,
+  "h": 2.34,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 9.19,
+    "h": 2.34,
+    "rot": 0,
+    "fill": "rgb(10, 58, 124)",
+    "bw": [
+     0.12,
+     0.12,
+     0.12,
+     0.12
+    ],
+    "bc": "rgb(136, 204, 255)",
+    "radius": "2em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "svg",
+    "x": 0.82,
+    "y": 1.06,
+    "w": 0.22,
+    "h": 0.22,
+    "svg": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></circle><g stroke=\"#fc3\" stroke-width=\"2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></path></g></svg>"
+   },
+   {
+    "type": "text",
+    "x": 4.27,
+    "y": 1.31,
+    "w": 4.43,
+    "h": 1.21,
+    "rot": 0,
+    "text": "POGODA",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 9.15,
+    "y": 1.01,
+    "w": 2,
+    "h": 1.81,
+    "rot": 0,
+    "text": "24",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1.5,
+    "color": "rgb(255, 204, 51)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#0a3a7c",
+   "#2f7fd8",
+   "#ffb703"
+  ],
+  "r": 57,
+  "w": "sine",
+  "seq": [
+   0,
+   2,
+   4,
+   7,
+   9,
+   12
+  ],
+  "st": 0.13,
+  "d": 0.7,
+  "bell": 1,
+  "lp": 4500
+ },
+ "ident": {
+  "r": 57,
+  "w": "sine",
+  "lp": 5000,
+  "mel": [
+   [
+    0,
+    0.75
+   ],
+   [
+    2,
+    0.75
+   ],
+   [
+    4,
+    0.75
+   ],
+   [
+    7,
+    0.75
+   ],
+   [
+    9,
+    0.75
+   ],
+   [
+    12,
+    0.75
+   ],
+   [
+    9,
+    0.75
+   ],
+   [
+    7,
+    0.75
+   ],
+   [
+    12,
+    1.5
+   ],
+   [
+    16,
+    1.5
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 8,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

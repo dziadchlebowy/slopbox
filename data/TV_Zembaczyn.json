@@ -16,7 +16,7 @@
   "Spacer: Zamek Ruperta, Ratusz, Hala targowa, Plaża Zagaje",
   "TV Zembaczyn – program fikcyjny, miasto prawie prawdziwe"
  ],
- "logo": "<div class=\"lg lg-zem\" ><i>Z</i><span>TV ZEMBACZYN</span></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:12.938em;height:2.392em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:2.785em;height:2.392em;rotate:0deg;box-sizing:border-box;background:rgb(90, 160, 44);border-style:solid;border-color:rgb(255, 255, 255);border-width:0em 0em 0em 0em;border-radius:0em;clip-path:polygon(0em 0.276em, 0.276em 0.276em, 0.276em 0em, calc(100% - 0.276em) 0em, calc(100% - 0.276em) 0.276em, 100% 0.276em, 100% calc(100% - 0.276em), calc(100% - 0.276em) calc(100% - 0.276em), calc(100% - 0.276em) 100%, 0.276em 100%, 0.276em calc(100% - 0.276em), 0em calc(100% - 0.276em));box-shadow:rgb(59, 107, 28) -0.276em -0.276em 0em 0em inset, rgb(134, 198, 83) 0.276em 0.276em 0em 0em inset\"></div><div data-i=\"1\" style=\"position:absolute;left:0.69em;top:-0.094em;width:1.405em;height:2.57em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Fredoka, 'Trebuchet MS', sans-serif;font-size:2.3em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(42, 79, 18) 0.07em 0.07em 0em\">Z</span></div><div data-i=\"2\" style=\"position:absolute;left:2.785em;top:0.026em;width:10.153em;height:2.34em;rotate:0deg;box-sizing:border-box;background:rgb(43, 27, 14);border-style:solid;border-color:rgb(138, 90, 43);border-width:0.12em 0.12em 0.12em 0em;border-radius:0em;clip-path:none;box-shadow:none\"></div><div data-i=\"3\" style=\"position:absolute;left:3.585em;top:0.636em;width:8.433em;height:1.12em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Fredoka, 'Trebuchet MS', sans-serif;font-size:1em;line-height:1;color:rgb(255, 191, 60);font-weight:900;font-style:normal;letter-spacing:0.05em;text-shadow:none\">TV ZEMBACZYN</span></div></div>",
  "dayparts": [
   {
    "from": 6,
@@ -4079,5 +4079,175 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 12.938,
+  "h": 2.392,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 2.785,
+    "h": 2.392,
+    "rot": 0,
+    "fill": "rgb(90, 160, 44)",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "rgb(255, 255, 255)",
+    "radius": "0em",
+    "clip": "polygon(0em 0.276em, 0.276em 0.276em, 0.276em 0em, calc(100% - 0.276em) 0em, calc(100% - 0.276em) 0.276em, 100% 0.276em, 100% calc(100% - 0.276em), calc(100% - 0.276em) calc(100% - 0.276em), calc(100% - 0.276em) 100%, 0.276em 100%, 0.276em calc(100% - 0.276em), 0em calc(100% - 0.276em))",
+    "shadow": "rgb(59, 107, 28) -0.276em -0.276em 0em 0em inset, rgb(134, 198, 83) 0.276em 0.276em 0em 0em inset"
+   },
+   {
+    "type": "text",
+    "x": 0.69,
+    "y": -0.094,
+    "w": 1.405,
+    "h": 2.57,
+    "rot": 0,
+    "text": "Z",
+    "font": "Fredoka, 'Trebuchet MS', sans-serif",
+    "size": 2.3,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(42, 79, 18) 0.07em 0.07em 0em"
+   },
+   {
+    "type": "box",
+    "x": 2.785,
+    "y": 0.026,
+    "w": 10.153,
+    "h": 2.34,
+    "rot": 0,
+    "fill": "rgb(43, 27, 14)",
+    "bw": [
+     0.12,
+     0.12,
+     0.12,
+     0
+    ],
+    "bc": "rgb(138, 90, 43)",
+    "radius": "0em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 3.585,
+    "y": 0.636,
+    "w": 8.433,
+    "h": 1.12,
+    "rot": 0,
+    "text": "TV ZEMBACZYN",
+    "font": "Fredoka, 'Trebuchet MS', sans-serif",
+    "size": 1,
+    "color": "rgb(255, 191, 60)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.05em",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#5aa02c",
+   "#2b1b0e",
+   "#ffbf3c"
+  ],
+  "r": 52,
+  "w": "square",
+  "seq": [
+   0,
+   4,
+   7,
+   12,
+   7,
+   16
+  ],
+  "st": 0.08,
+  "d": 0.18,
+  "perc": 1,
+  "bass": "triangle",
+  "lp": 3200
+ },
+ "ident": {
+  "r": 52,
+  "w": "square",
+  "lp": 3400,
+  "bass": "triangle",
+  "mel": [
+   [
+    0,
+    0.5
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    16,
+    0.5
+   ],
+   [
+    19,
+    0.5
+   ],
+   [
+    16,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    19,
+    1
+   ]
+  ],
+  "noise": true
+ },
+ "scene": {
+  "builtin": 12,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

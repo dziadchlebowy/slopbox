@@ -6,7 +6,7 @@
   "rate": 1,
   "pitch": 1
  },
- "logo": "<div class=\"lg lg-box\" style=\"--c:#d9261c\"><b>1</b><i>TV JEDEN</i></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:7.38em;height:2.6em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:7.38em;height:2.6em;rotate:0deg;box-sizing:border-box;background:rgb(217, 38, 28);border-style:solid;border-color:rgb(255, 255, 255);border-width:0em 0em 0em 0em;border-radius:0.25em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:0.55em;top:0.09em;width:0.904em;height:2.42em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:2em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">1</span></div><div data-i=\"2\" style=\"position:absolute;left:1.904em;top:0.785em;width:4.925em;height:1.03em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:0.85em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:0.1em;text-shadow:none\">TV JEDEN</span></div></div>",
  "items": [
   "Magazyn_Podrozniczy_Swiat_Z_Okna",
   "TV_Jeden_Reklamy_1",
@@ -557,5 +557,153 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 7.38,
+  "h": 2.6,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 7.38,
+    "h": 2.6,
+    "rot": 0,
+    "fill": "rgb(217, 38, 28)",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "rgb(255, 255, 255)",
+    "radius": "0.25em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 0.55,
+    "y": 0.09,
+    "w": 0.904,
+    "h": 2.42,
+    "rot": 0,
+    "text": "1",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 2,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 1.904,
+    "y": 0.785,
+    "w": 4.925,
+    "h": 1.03,
+    "rot": 0,
+    "text": "TV JEDEN",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 0.85,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.1em",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#e2231a",
+   "#7a0f0b",
+   "#ff7a3d"
+  ],
+  "r": 48,
+  "w": "triangle",
+  "seq": [
+   0,
+   4,
+   7,
+   12,
+   16
+  ],
+  "st": 0.09,
+  "bass": "sawtooth",
+  "bell": 1,
+  "lp": 3800
+ },
+ "ident": {
+  "r": 55,
+  "w": "triangle",
+  "lp": 4200,
+  "perc": 1,
+  "mel": [
+   [
+    0,
+    0.5
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    16,
+    1
+   ],
+   [
+    14,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    16,
+    0.5
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    24,
+    1.5
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 1,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

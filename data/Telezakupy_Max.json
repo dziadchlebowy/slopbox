@@ -10,10 +10,163 @@
   "rate": 1.2,
   "pitch": 1.25
  },
- "logo": "<div class=\"lg lg-shop\" ><span>TELEZAKUPY</span><b>MAX</b></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:9.792em;height:5.5em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:9.792em;height:5.5em;rotate:0deg;box-sizing:border-box;background:rgb(255, 212, 0);border-style:solid;border-color:rgb(204, 0, 0);border-width:0em 0em 0em 0em;border-radius:0em;clip-path:polygon(50% 0em, 60% 12%, 80% 4%, 82% 24%, 100% 30%, 92% 50%, 100% 70%, 82% 76%, 80% 96%, 60% 88%, 50% 100%, 40% 88%, 20% 96%, 18% 76%, 0em 70%, 8% 50%, 0em 30%, 18% 24%, 20% 4%, 40% 12%);box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:1.8em;top:1.2em;width:6.192em;height:1.09em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:0.9em;line-height:1;color:rgb(204, 0, 0);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">TELEZAKUPY</span></div><div data-i=\"2\" style=\"position:absolute;left:2.674em;top:2.08em;width:4.444em;height:2.23em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Impact, sans-serif;font-size:2em;line-height:1;color:rgb(17, 17, 17);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">MAX</span></div></div>",
  "items": [
   "Cuda_Do_Domu",
   "Kuchnia_Bez_Granic",
   "Sen_Idealny"
- ]
+ ],
+ "logoLayers": {
+  "w": 9.792,
+  "h": 5.5,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 9.792,
+    "h": 5.5,
+    "rot": 0,
+    "fill": "rgb(255, 212, 0)",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "rgb(204, 0, 0)",
+    "radius": "0em",
+    "clip": "polygon(50% 0em, 60% 12%, 80% 4%, 82% 24%, 100% 30%, 92% 50%, 100% 70%, 82% 76%, 80% 96%, 60% 88%, 50% 100%, 40% 88%, 20% 96%, 18% 76%, 0em 70%, 8% 50%, 0em 30%, 18% 24%, 20% 4%, 40% 12%)",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 1.8,
+    "y": 1.2,
+    "w": 6.192,
+    "h": 1.09,
+    "rot": 0,
+    "text": "TELEZAKUPY",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 0.9,
+    "color": "rgb(204, 0, 0)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 2.674,
+    "y": 2.08,
+    "w": 4.444,
+    "h": 2.23,
+    "rot": 0,
+    "text": "MAX",
+    "font": "Impact, sans-serif",
+    "size": 2,
+    "color": "rgb(17, 17, 17)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#ffd400",
+   "#d00000",
+   "#ff7a00"
+  ],
+  "r": 55,
+  "w": "square",
+  "seq": [
+   0,
+   4,
+   7,
+   4,
+   7,
+   12,
+   16
+  ],
+  "st": 0.07,
+  "d": 0.2,
+  "bell": 1,
+  "lp": 3500
+ },
+ "ident": {
+  "r": 55,
+  "w": "square",
+  "lp": 4200,
+  "mel": [
+   [
+    12,
+    0.25
+   ],
+   [
+    16,
+    0.25
+   ],
+   [
+    19,
+    0.25
+   ],
+   [
+    16,
+    0.25
+   ],
+   [
+    12,
+    0.25
+   ],
+   [
+    16,
+    0.25
+   ],
+   [
+    19,
+    0.25
+   ],
+   [
+    24,
+    0.5
+   ],
+   [
+    19,
+    0.25
+   ],
+   [
+    24,
+    0.25
+   ],
+   [
+    28,
+    0.5
+   ],
+   [
+    24,
+    0.25
+   ],
+   [
+    19,
+    0.25
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    28,
+    1
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 7,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

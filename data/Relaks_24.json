@@ -9,7 +9,7 @@
   "rate": 0.8,
   "pitch": 0.9
  },
- "logo": "<div class=\"lg lg-relax\" ><span>RELAKS</span><b>24</b></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:8.556em;height:2.44em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:8.556em;height:2.44em;rotate:0deg;box-sizing:border-box;background:rgb(11, 107, 107);border-style:solid;border-color:rgb(119, 255, 238);border-width:0.12em 0.12em 0.12em 0.12em;border-radius:2em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:1.02em;top:0.61em;width:4.066em;height:1.21em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:italic;letter-spacing:normal;text-shadow:none\">RELAKS</span></div><div data-i=\"2\" style=\"position:absolute;left:5.536em;top:0.31em;width:2em;height:1.81em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.5em;line-height:1;color:rgb(119, 255, 238);font-weight:900;font-style:italic;letter-spacing:normal;text-shadow:none\">24</span></div></div>",
  "items": [
   "Kominek_I_Deszcz",
   "Swieta_W_Domu",
@@ -380,5 +380,135 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 8.556,
+  "h": 2.44,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 8.556,
+    "h": 2.44,
+    "rot": 0,
+    "fill": "rgb(11, 107, 107)",
+    "bw": [
+     0.12,
+     0.12,
+     0.12,
+     0.12
+    ],
+    "bc": "rgb(119, 255, 238)",
+    "radius": "2em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 1.02,
+    "y": 0.61,
+    "w": 4.066,
+    "h": 1.21,
+    "rot": 0,
+    "text": "RELAKS",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": true,
+    "spacing": "normal",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 5.536,
+    "y": 0.31,
+    "w": 2,
+    "h": 1.81,
+    "rot": 0,
+    "text": "24",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1.5,
+    "color": "rgb(119, 255, 238)",
+    "bold": true,
+    "italic": true,
+    "spacing": "normal",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#0b6b6b",
+   "#0a2e3a",
+   "#7fe3d8"
+  ],
+  "r": 52,
+  "w": "sine",
+  "seq": [
+   0,
+   4,
+   7,
+   11,
+   14
+  ],
+  "st": 0.22,
+  "d": 1.1,
+  "lp": 3000
+ },
+ "ident": {
+  "r": 52,
+  "w": "sine",
+  "lp": 3500,
+  "mel": [
+   [
+    0,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    12,
+    2
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 4,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

@@ -11,7 +11,7 @@
   "rate": 0.85,
   "pitch": 0.75
  },
- "logo": "<div class=\"lg lg-kino\" ><span>KINO</span><b>4</b></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:6.747em;height:2.58em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:6.747em;height:2.58em;rotate:0deg;box-sizing:border-box;background:rgba(0, 0, 0, 0.533);border-style:solid;border-color:rgb(241, 199, 91);border-width:0.14em 0.14em 0.14em 0.14em;border-radius:0em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:0.74em;top:0.73em;width:3.867em;height:1.11em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Georgia, 'Times New Roman', serif;font-size:1em;line-height:1;color:rgb(241, 199, 91);font-weight:900;font-style:normal;letter-spacing:0.3em;text-shadow:none\">KINO</span></div><div data-i=\"2\" style=\"position:absolute;left:5.057em;top:0.24em;width:0.95em;height:2.1em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Georgia, 'Times New Roman', serif;font-size:1.9em;line-height:1;color:rgb(241, 199, 91);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">4</span></div></div>",
  "items": [
   "Kino_Nocne_Zorza",
   "Kino_Cztery_Reklamy_1",
@@ -558,5 +558,126 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 6.747,
+  "h": 2.58,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 6.747,
+    "h": 2.58,
+    "rot": 0,
+    "fill": "rgba(0, 0, 0, 0.533)",
+    "bw": [
+     0.14,
+     0.14,
+     0.14,
+     0.14
+    ],
+    "bc": "rgb(241, 199, 91)",
+    "radius": "0em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 0.74,
+    "y": 0.73,
+    "w": 3.867,
+    "h": 1.11,
+    "rot": 0,
+    "text": "KINO",
+    "font": "Georgia, 'Times New Roman', serif",
+    "size": 1,
+    "color": "rgb(241, 199, 91)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.3em",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 5.057,
+    "y": 0.24,
+    "w": 0.95,
+    "h": 2.1,
+    "rot": 0,
+    "text": "4",
+    "font": "Georgia, 'Times New Roman', serif",
+    "size": 1.9,
+    "color": "rgb(241, 199, 91)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#3b2a08",
+   "#000000",
+   "#f1c75b"
+  ],
+  "r": 43,
+  "w": "sawtooth",
+  "pad": 1,
+  "seq": [
+   0,
+   7,
+   12,
+   16,
+   19
+  ],
+  "st": 0.12,
+  "bass": "sine",
+  "bell": 1,
+  "lp": 1800
+ },
+ "ident": {
+  "r": 43,
+  "w": "sawtooth",
+  "lp": 1500,
+  "w2": "sine",
+  "mel": [
+   [
+    0,
+    2
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    12,
+    2
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    16,
+    2
+   ],
+   [
+    19,
+    3
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 3,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

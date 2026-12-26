@@ -10,7 +10,7 @@
   "rate": 0.85,
   "pitch": 1.15
  },
- "logo": "<div class=\"lg lg-baj\" ><span style=\"--r:-6deg;color:#ff4d6d\">D</span><span style=\"--r:4deg;color:#ffd23f\">O</span><span style=\"--r:-3deg;color:#3bceac\">B</span><span style=\"--r:6deg;color:#4ea8ff\">R</span><span style=\"--r:-5deg;color:#ff9f1c\">A</span><span style=\"--r:3deg;color:#b36bff\">N</span><span style=\"--r:-4deg;color:#7bd88f\">O</span><span style=\"--r:5deg;color:#ff4d6d\">C</span></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:13.418em;height:2.3em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:-0.13em;width:1.661em;height:2.55em;rotate:-6deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(255, 77, 109);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">D</span></div><div data-i=\"1\" style=\"position:absolute;left:1.661em;top:-0.13em;width:1.789em;height:2.55em;rotate:4deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(255, 210, 63);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">O</span></div><div data-i=\"2\" style=\"position:absolute;left:3.45em;top:-0.13em;width:1.534em;height:2.55em;rotate:-3deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(59, 206, 172);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">B</span></div><div data-i=\"3\" style=\"position:absolute;left:4.984em;top:-0.13em;width:1.661em;height:2.55em;rotate:6deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(78, 168, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">R</span></div><div data-i=\"4\" style=\"position:absolute;left:6.645em;top:-0.13em;width:1.661em;height:2.55em;rotate:-5deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(255, 159, 28);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">A</span></div><div data-i=\"5\" style=\"position:absolute;left:8.307em;top:-0.13em;width:1.661em;height:2.55em;rotate:3deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(179, 107, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">N</span></div><div data-i=\"6\" style=\"position:absolute;left:9.968em;top:-0.13em;width:1.789em;height:2.55em;rotate:-4deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(123, 216, 143);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">O</span></div><div data-i=\"7\" style=\"position:absolute;left:11.757em;top:-0.13em;width:1.661em;height:2.55em;rotate:5deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:'Comic Sans MS', 'Chalkboard SE', cursive;font-size:2.3em;line-height:1;color:rgb(255, 77, 109);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:rgb(255, 255, 255) 0.06em 0.06em 0em\">C</span></div></div>",
  "items": [
   "Dobranocka_Cichy_Las",
   "Zapowiedzi",
@@ -381,5 +381,215 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 13.418,
+  "h": 2.3,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "text",
+    "x": 0,
+    "y": -0.13,
+    "w": 1.661,
+    "h": 2.55,
+    "rot": -6,
+    "text": "D",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(255, 77, 109)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 1.661,
+    "y": -0.13,
+    "w": 1.789,
+    "h": 2.55,
+    "rot": 4,
+    "text": "O",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(255, 210, 63)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 3.45,
+    "y": -0.13,
+    "w": 1.534,
+    "h": 2.55,
+    "rot": -3,
+    "text": "B",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(59, 206, 172)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 4.984,
+    "y": -0.13,
+    "w": 1.661,
+    "h": 2.55,
+    "rot": 6,
+    "text": "R",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(78, 168, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 6.645,
+    "y": -0.13,
+    "w": 1.661,
+    "h": 2.55,
+    "rot": -5,
+    "text": "A",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(255, 159, 28)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 8.307,
+    "y": -0.13,
+    "w": 1.661,
+    "h": 2.55,
+    "rot": 3,
+    "text": "N",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(179, 107, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 9.968,
+    "y": -0.13,
+    "w": 1.789,
+    "h": 2.55,
+    "rot": -4,
+    "text": "O",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(123, 216, 143)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   },
+   {
+    "type": "text",
+    "x": 11.757,
+    "y": -0.13,
+    "w": 1.661,
+    "h": 2.55,
+    "rot": 5,
+    "text": "C",
+    "font": "'Comic Sans MS', 'Chalkboard SE', cursive",
+    "size": 2.3,
+    "color": "rgb(255, 77, 109)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "rgb(255, 255, 255) 0.06em 0.06em 0em"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#b36bff",
+   "#ff4d6d",
+   "#ffd23f"
+  ],
+  "r": 60,
+  "w": "triangle",
+  "seq": [
+   0,
+   4,
+   7,
+   12,
+   7,
+   16,
+   19
+  ],
+  "st": 0.065,
+  "d": 0.25,
+  "bell": 1,
+  "lp": 5000
+ },
+ "ident": {
+  "r": 60,
+  "w": "triangle",
+  "lp": 5000,
+  "mel": [
+   [
+    7,
+    1
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    0,
+    0.5
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    12,
+    1.5
+   ],
+   [
+    11,
+    0.5
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    7,
+    2
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 5,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

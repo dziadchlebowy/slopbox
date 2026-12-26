@@ -29,10 +29,174 @@
   "Na Wenus doba trwa dłużej niż rok",
   "Pierwszy SMS: wesołych świąt, 1992 rok"
  ],
- "logo": "<div class=\"lg lg-news\" ><b>NEWS</b><i>.TV</i></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:10.83em;height:2.816em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:10.83em;height:2.816em;rotate:0deg;box-sizing:border-box;background:rgb(255, 255, 255);border-style:solid;border-color:rgb(204, 0, 0);border-width:0em 0em 0em 0em;border-radius:0.22em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:-0.143em;top:0.121em;width:7.562em;height:2.574em;rotate:0deg;box-sizing:border-box;background:rgb(204, 0, 0);border-style:solid;border-color:rgb(255, 255, 255);border-width:0em 0em 0em 0em;border-radius:0.297em;clip-path:none;box-shadow:none\"></div><div data-i=\"2\" style=\"position:absolute;left:0.55em;top:0.208em;width:6.176em;height:2.4em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.98em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">NEWS</span></div><div data-i=\"3\" style=\"position:absolute;left:8.112em;top:0.738em;width:2.168em;height:1.34em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.1em;line-height:1;color:rgb(17, 34, 51);font-weight:900;font-style:normal;letter-spacing:0.05em;text-shadow:none\">.TV</span></div></div>",
  "items": [
   "NEWS_TV_Wydanie_Glowne",
   "NEWS_TV_Nauka_I_Technika",
   "NEWS_TV_Sport_Kultura_I_Pogoda"
- ]
+ ],
+ "logoLayers": {
+  "w": 10.83,
+  "h": 2.816,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 10.83,
+    "h": 2.816,
+    "rot": 0,
+    "fill": "rgb(255, 255, 255)",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "rgb(204, 0, 0)",
+    "radius": "0.22em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "box",
+    "x": -0.143,
+    "y": 0.121,
+    "w": 7.562,
+    "h": 2.574,
+    "rot": 0,
+    "fill": "rgb(204, 0, 0)",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "rgb(255, 255, 255)",
+    "radius": "0.297em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 0.55,
+    "y": 0.208,
+    "w": 6.176,
+    "h": 2.4,
+    "rot": 0,
+    "text": "NEWS",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1.98,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 8.112,
+    "y": 0.738,
+    "w": 2.168,
+    "h": 1.34,
+    "rot": 0,
+    "text": ".TV",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1.1,
+    "color": "rgb(17, 34, 51)",
+    "bold": true,
+    "italic": false,
+    "spacing": "0.05em",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#cc0000",
+   "#0a1a33",
+   "#1f3a73"
+  ],
+  "r": 45,
+  "w": "sawtooth",
+  "seq": [
+   0,
+   0,
+   7,
+   12
+  ],
+  "st": 0.08,
+  "d": 0.2,
+  "perc": 1,
+  "bass": "square",
+  "lp": 2400
+ },
+ "ident": {
+  "r": 45,
+  "w": "sawtooth",
+  "lp": 2600,
+  "perc": 1,
+  "bass": "square",
+  "mel": [
+   [
+    0,
+    0.5
+   ],
+   [
+    0,
+    0.5
+   ],
+   [
+    0,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    0,
+    0.5
+   ],
+   [
+    0,
+    0.5
+   ],
+   [
+    0,
+    0.5
+   ],
+   [
+    10,
+    0.5
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    12,
+    1
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 6,
+  "effects": []
+ },
+ "entry": "wyskok"
 }

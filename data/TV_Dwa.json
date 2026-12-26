@@ -6,7 +6,7 @@
   "rate": 1,
   "pitch": 0.9
  },
- "logo": "<div class=\"lg lg-two\" ><b>TV</b><span>DWA</span></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:9.293em;height:3.05em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:9.293em;height:3.05em;rotate:0deg;box-sizing:border-box;background:radial-gradient(circle at 30% 30%, rgb(85, 153, 255), rgb(17, 34, 68));border-style:solid;border-color:rgb(255, 255, 255);border-width:0.15em 0.15em 0.15em 0.15em;border-radius:2.2em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:1.14em;top:0.52em;width:2.445em;height:2em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.65em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">TV</span></div><div data-i=\"2\" style=\"position:absolute;left:4.08em;top:0.52em;width:4.073em;height:2em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.65em;line-height:1;color:rgb(153, 204, 255);font-weight:900;font-style:italic;letter-spacing:normal;text-shadow:none\">DWA</span></div></div>",
  "items": [
   "Przyroda_Bez_Tajemnic",
   "TV_Dwa_Reklamy_1",
@@ -557,5 +557,145 @@
    "age": 0,
    "ad": true
   }
- }
+ },
+ "logoLayers": {
+  "w": 9.293,
+  "h": 3.05,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": 0,
+    "w": 9.293,
+    "h": 3.05,
+    "rot": 0,
+    "fill": "radial-gradient(circle at 30% 30%, rgb(85, 153, 255), rgb(17, 34, 68))",
+    "bw": [
+     0.15,
+     0.15,
+     0.15,
+     0.15
+    ],
+    "bc": "rgb(255, 255, 255)",
+    "radius": "2.2em",
+    "clip": "none",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 1.14,
+    "y": 0.52,
+    "w": 2.445,
+    "h": 2,
+    "rot": 0,
+    "text": "TV",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1.65,
+    "color": "rgb(255, 255, 255)",
+    "bold": true,
+    "italic": false,
+    "spacing": "normal",
+    "shadow": "none"
+   },
+   {
+    "type": "text",
+    "x": 4.08,
+    "y": 0.52,
+    "w": 4.073,
+    "h": 2,
+    "rot": 0,
+    "text": "DWA",
+    "font": "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
+    "size": 1.65,
+    "color": "rgb(153, 204, 255)",
+    "bold": true,
+    "italic": true,
+    "spacing": "normal",
+    "shadow": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#2a5bd7",
+   "#0b1f5c",
+   "#59c3ff"
+  ],
+  "r": 50,
+  "w": "square",
+  "seq": [
+   0,
+   7,
+   12,
+   7,
+   16
+  ],
+  "st": 0.1,
+  "bass": "triangle",
+  "bell": 1,
+  "lp": 2600
+ },
+ "ident": {
+  "r": 50,
+  "w": "square",
+  "lp": 2800,
+  "bass": "triangle",
+  "mel": [
+   [
+    0,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    7,
+    0.5
+   ],
+   [
+    15,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    19,
+    0.5
+   ],
+   [
+    15,
+    0.5
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    22,
+    0.5
+   ],
+   [
+    19,
+    0.5
+   ],
+   [
+    15,
+    1
+   ]
+  ]
+ },
+ "scene": {
+  "builtin": 2,
+  "effects": []
+ },
+ "entry": "wyskok"
 }
