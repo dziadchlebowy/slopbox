@@ -587,7 +587,7 @@ function setStream(st){
     activeGen=st.gen;cancelAnimationFrame(genRAF);genLoop();
     if(st.gen==='radio'&&MUSIC.some(m=>!badMusic.has(m.u)))stopSynth();else if(st.gen==='film'||(cur.music||cur.bed&&MUSIC.some(m=>m.bed&&!badMusic.has(m.u))))stopSynth();else startSynth(st.gen==='radio'?'radio':'soft');return;
   }
-  activeGen=null;cancelAnimationFrame(genRAF);gen.style.display='none';stopSynth();vid.style.display='block';pendStart=st.start;vidGain=(CLIPS[st.seg&&st.seg.v]||{}).vol||1;applyVol();
+  activeGen=null;cancelAnimationFrame(genRAF);gen.style.display='none';stopSynth();vid.style.display='block';pendStart=st.start;vidGain=((CLIPS[st.seg&&st.seg.v]||{}).vol||1)*(st.seg?.vol??1);applyVol();
   if(vid.dataset.src!==st.src){vid.dataset.src=st.src;vid.src=st.src;vid.load();vid.onloadedmetadata=seek;clearTimeout(loadT);loadT=setTimeout(()=>showMsg('Ładowanie sygnału…','',true),900)}
   else if(vid.readyState>=1)seek();
   vid.play().catch(()=>{});
@@ -619,7 +619,7 @@ const pron=t=>t.replace(/NEWS\.TV/g,'Niuz Ti Wi').replace(/McDonald’s/g,'Mak D
 function mkUtt(t,o){
   const u=new SpeechSynthesisUtterance(t),v=(cur&&cur.voice)||{};
   u.lang=plV?plV.lang:'pl-PL';if(plV)u.voice=plV;
-  u.rate=Math.max(.5,Math.min(2,(o.rate||v.rate||1)*CFG.rate));u.pitch=o.pitch||v.pitch||1;u.volume=muted?0:Math.min(1,.4+vol*.6);return u;
+  u.rate=Math.max(.5,Math.min(2,(o.rate||v.rate||1)*CFG.rate));u.pitch=o.pitch||v.pitch||1;u.volume=muted?0:Math.min(1,.4+vol*.6)*(o.vol??1);return u;
 }
 function say(t,o={}){
   if(!powered||!cur)return;const label=o.who?o.who+': '+t:t;
@@ -649,7 +649,7 @@ function ttsTick(st,ms){
   let lines=g.say;
   if(g.promo&&st.promo)lines=[{t:whenTxt(st.promo.start)+': '+st.promo.title+'.',at:1.2},{t:'Zostańcie z nami.',at:9.5}];
   if(!lines)return;
-  lines.forEach((l,i)=>{const k=kb+'#'+i;if(spoken.has(k))return;if(off>=l.at){spoken.add(k);if(off<l.at+4){const o={};if(st.spot)Object.assign(o,{rate:1.15,pitch:1.2});if(l.p)o.pitch=l.p;if(l.r)o.rate=l.r;if(l.who)o.who=l.who;say((typeof l.t==='function'?l.t(ms):l.t).replace('{ch}',cur.name),o)}}});
+  lines.forEach((l,i)=>{const k=kb+'#'+i;if(spoken.has(k))return;if(off>=l.at){spoken.add(k);if(off<l.at+4){const o={};if(st.spot)Object.assign(o,{rate:1.15,pitch:1.2});if(l.p)o.pitch=l.p;if(l.r)o.rate=l.r;if(l.who)o.who=l.who;if(l.vol!=null)o.vol=l.vol;say((typeof l.t==='function'?l.t(ms):l.t).replace('{ch}',cur.name),o)}}});
   if(spoken.size>400)spoken.clear();
 }
 /* dżingle reklamowe: każda stacja ma własny dźwięk i własny gradient */
@@ -900,7 +900,7 @@ if(PV){
     play(){if(AC&&AC.state==='suspended')AC.resume();if(VOD&&VOD.item&&VOD.paused){if(VOD.pos>=VOD.item.dur-.2)VOD.pos=0;vodPause()}},
     pause(){if(VOD&&VOD.item&&!VOD.paused)vodPause()},
     /* podmienia edytowaną audycję bez przeładowania ramki */
-    update(id,json){Object.assign(CLIPS,JSON.parse(parent.__tvData()).clips);DATA.programs[id]=revive(JSON.parse(json));if(VOD&&VOD.item){const p=vodPos();VOD.item=DATA.programs[id];vodSeek(p)}},
+    update(id,json){Object.assign(CLIPS,JSON.parse(parent.__tvData()).clips);DATA.programs[id]=revive(JSON.parse(json));if(VOD&&VOD.item){const p=vodPos();VOD.item=DATA.programs[id];curKey='';vodSeek(p)}},
     state(){return VOD&&VOD.item?{pos:vodPos(),paused:VOD.paused}:null},
     /* klatka sceny rysowanej na canvasie (animacje, telegazeta, pogoda, radio) */
     thumb(id,seg,gen,t){
