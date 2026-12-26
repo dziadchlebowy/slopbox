@@ -182,6 +182,9 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 #vodp{left:0;right:0;top:0;background:#000b;padding:.4em .6em;flex-direction:column;gap:.3em}
 #vodp div{display:flex;flex-wrap:wrap;gap:.35em;align-items:center}#vsk{flex:1;min-width:90px}
 .zem #ntk{display:none}
+#chsc{position:absolute;left:0;right:0;bottom:0;height:2.3em;overflow:hidden;display:none;align-items:center;font-size:1.05em;z-index:4}
+#chsc span{display:inline-block;white-space:pre;padding-left:100%;animation:tk 60s linear infinite}
+.sc-on #chsc{display:flex}.news-on #chsc{display:none}.sc-on #sub{bottom:13%}
 </style>
 </head>
 <body>
@@ -211,7 +214,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   </div>
   <canvas id="fx" width="160" height="90"></canvas>
   <div id="msg"><b id="msgt"></b><span id="msgs"></span></div>
-  <div id="sub"></div>
+  <div id="chsc"><span></span></div>
+      <div id="sub"></div>
   <div id="mus"></div>
   <div id="osd" class="lay">
     <div id="banner"></div>
@@ -699,6 +703,13 @@ function preNext(ms){
 }
 
 /* ───────── nakładki ───────── */
+/* pasek z wiadomościami włączany we właściwościach kanału */
+function chScroll(c){
+  const o=c.scroll||{},text=(c.ticker||[]).map(h=>'•  '+h).join('     '),on=!!(o.on&&text),bar=$('#chsc'),sp=bar.firstElementChild;
+  scr.classList.toggle('sc-on',on);
+  for(const e of[bar,$('#ntk')]){e.style.background=o.on?o.bg||'':'';e.style.color=o.on?o.color||'':'';e.style.fontFamily=o.on&&o.font?"'"+o.font+"',sans-serif":''}
+  if(on&&sp.textContent!==text){sp.textContent=text;sp.style.animationDuration=Math.max(15,text.length*.18)+'s'}
+}
 $('#ntks').textContent=NEWS.map(h=>'■ '+h).join('     ')+'     ';
 let lastNews=null,lastShop=null,lastJing=null,lastPromo=null,lastAd=null,lastIdl=null;
 function updOv(s,st,ms){
@@ -758,7 +769,7 @@ function tune(n,opt={}){
   if(n>CH.length||n<1){if(n>CH.length&&opt.direct){showMsg('Brak kanału '+n,'Wybierz numer 1–'+CH.length);setTimeout(()=>{if(msg.querySelector('b').textContent.startsWith('Brak kanału'))hideMsg()},1500);return}n=((n-1+CH.length)%CH.length)+1}
   const c=CH[n-1];if(cur&&cur.n===c.n&&!opt.first){showBanner();return}
   vodClose(false);if(cur&&cur!==c)prev=cur;cur=c;ls.s('tv_ch',n);
-  scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     ';
+  scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');chScroll(c);$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     ';
   logoEl.innerHTML=c.logo;$('#cd').textContent=n;document.title=n+'. '+c.name+' – Slopbox';
   hideMsg();clearTimeout(retryT);hushFx();if(TTS)TTS.cancel();hideSub();spoken.clear();lastTrk=null;lastWx=-1;audKey='';glitch(opt.first?250:420);curKey='';lastNews=lastShop=-1;sync(true);showBanner();
   if(epgOpen())renderEPG();
@@ -890,7 +901,7 @@ if(PV){
   st.textContent='body{-webkit-user-select:none;user-select:none}#wrap{background:#000}#bezel{padding:0;border-radius:0;box-shadow:none}#bezel::after,#brand,#ctl,#stby,#vodl,#vodp,#banner,#epg{display:none!important}#tv{width:min(100vw,100vh * 16 / 9)}';
   document.head.appendChild(st);
   const chOf=id=>{const i=DATA.channels.findIndex(c=>(c.dayparts?c.dayparts.flatMap(p=>p.items):c.items).includes(id));return Math.max(0,i)};
-  const setCh=n=>{const c=CH[n];cur=c;scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');logoEl.innerHTML=c.logo;$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     '};
+  const setCh=n=>{const c=CH[n];cur=c;scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');chScroll(c);logoEl.innerHTML=c.logo;chScroll(c);$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     '};
   window.podglad={
     url:id=>CLIPS[id]?url(id):'',
     clips:()=>CLIPS,
