@@ -106,21 +106,26 @@ const TVData=(()=>{
     const count=dir.length/2,end=head(22,(s,i)=>{i(0,0x06054b50);s(8,count);s(10,count);i(12,dirLen);i(16,off)});
     return new Blob([...parts,...dir,end],{type:'application/zip'});
   }
-  /* kanały TVP na żywo: odtwarzacz TVP w ramce (numery obiektów kanałów live) */
-  const tvpList=[['TVP 1',51689486],['TVP 2',51696811],['TVP Info',51696820],['TVP Sport',51696827],['TVP Kultura',51696822],['TVP Historia',51696819],['TVP ABC',51696812],['TVP Dokument',53795159],['TVP Nauka',71345993],['TVP Rozrywka',51696825],['TVP Seriale',72827372],['TVP Kobieta',53795158],['TVP Polonia',51696824],['TVP World',57181932],['Alfa TVP',65184034],['Belsat',64914904],['TVP Wilno',74979895]];
-  const tvpPlayer=id=>'https://www.tvp.pl/sess/tvplayer.php?object_id='+id+'&autoplay=true';
+  /* kanały TVP na żywo: zwykła strona kanału z vod.tvp.pl w ramce, zasłonięta przed myszką */
+  const tvpList=[['TVP 1','tvp-1',399697],['TVP Info','tvp-info',399699],['TVP Sport','tvp-sport',399702],['TVP Historia','tvp-historia',399703],['TVP Historia 2','tvp-historia-2',399725],['TVP Kultura 2','tvp-kultura-2',399728],['TVP World','tvp-world',399731]]
+    .map(([name,slug,id])=>[name,'https://vod.tvp.pl/live,1/'+slug+','+id]);
   /* do ramki wpuszczamy tylko adresy https z domen TVP */
   const tvpOk=u=>{try{const x=new URL(u);return x.protocol==='https:'&&/(^|\.)(tvp\.pl|tvp\.info|tvpworld\.com)$/.test(x.hostname)}catch(e){return false}};
-  /* numer, tvp:numer, link z vod.tvp.pl/live, link do odtwarzacza albo stream.tvp.pl -> adres ramki lub '' */
   function tvpUrl(text){
-    const t=String(text).trim(),n=t.match(/^(?:tvp:)?(\d{5,})$/);if(n)return tvpPlayer(n[1]);
-    const full=/^https?:/i.test(t)?t.replace(/^http:/i,'https:'):'https://'+t;if(!tvpOk(full))return'';
-    const u=new URL(full),id=u.searchParams.get('object_id')||u.searchParams.get('ID');if(/^\d+$/.test(id||''))return tvpPlayer(id);
-    if(u.hostname==='stream.tvp.pl'&&u.searchParams.get('channel_id'))return full;
-    const live=u.pathname.match(/^\/live,\d+\/([a-z0-9-]+),\d+/i),key=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/hd$/,'');
-    const hit=live&&tvpList.find(([name])=>key(name)===key(live[1]));
-    return hit?tvpPlayer(hit[1]):'';
+    const t=String(text).trim(),full=/^https?:/i.test(t)?t.replace(/^http:/i,'https:'):'https://'+t;
+    return tvpOk(full)?full:'';
   }
-  return{slug,join,split,load,zip,tvpList,tvpPlayer,tvpOk,tvpUrl};
+  /* strona ma stały rozmiar 1280×1400, a widać jej wycinek view={x,y,w} rozciągnięty na cały ekran (16:9);
+     dzięki temu kadr wygląda tak samo na każdym rozmiarze ekranu */
+  function tvpFrame(box,tvp){
+    const f=document.createElement('iframe');
+    f.allow='autoplay; encrypted-media';f.tabIndex=-1;f.title=tvp.label+' na żywo';f.src=tvp.url;
+    f.style.cssText='position:absolute;left:0;top:0;width:1280px;height:1400px;max-width:none;border:0;transform-origin:0 0;pointer-events:none';
+    let view={x:0,y:0,w:1280,...tvp.view};
+    const fit=v=>{if(v)view=v;const k=box.clientWidth/view.w;f.style.transform='scale('+k+') translate('+-view.x+'px,'+-view.y+'px)'};
+    box.style.overflow='hidden';box.appendChild(f);new ResizeObserver(()=>fit()).observe(box);fit();
+    return{frame:f,fit,unlock:on=>{f.style.pointerEvents=on?'auto':'none';f.tabIndex=on?0:-1}};
+  }
+  return{slug,join,split,load,zip,tvpList,tvpOk,tvpUrl,tvpFrame};
 })();
 if(typeof module!=='undefined')module.exports=TVData;

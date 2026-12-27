@@ -758,13 +758,20 @@ function musicList(){if(!cur)return[];const ok=MUSIC.filter(m=>!badMusic.has(m.u
 aud.addEventListener('error',()=>{if(audKey){badMusic.add(audKey.split('@')[0]);audKey=''}});
 const strH=x=>{let h=2166136261;for(const ch of x)h=Math.imul(h^ch.codePointAt(0),16777619);return h>>>0};
 function trackFor(it,list){const id=cur.n+'|'+(it.title||it.gen||'')+'|';let best=list[0],top=-1;for(const m of list){const v=strH(id+m.u);if(v>top){top=v;best=m}}return best}
+/* music: tekst = jeden utwór (stary format); lista [{u,s}] = utwory po kolei, s = sekundy, bez s dzielą resztę po równo */
+function musicPart(v,t,dur){
+  if(!Array.isArray(v))return{u:v,off:t,i:0};
+  const free=v.filter(x=>!x.s).length,share=Math.max(1,(dur-v.reduce((a,x)=>a+(x.s||0),0))/(free||1));
+  let at=0,i=0;for(;i<v.length-1;i++){const len=v[i].s||share;if(t<at+len)break;at+=len}
+  return{u:v[i].u,off:Math.max(0,t-at),i};
+}
 function musicTick(ms,s){
-  const own=activeGen?null:s.item.music||cur.music;
+  const raw=activeGen?null:s.item.music||cur.music,part=raw?musicPart(raw,Math.max(0,ms/1000-s.start),s.item.dur):null,own=part&&part.u;
   if(own&&isYT(own)){
     if(!aud.paused)aud.pause();audKey='';musEl.style.display='none';
     /* klip z YouTube ma własny obraz i dźwięk, więc drugi odtwarzacz wtedy nie startuje */
     const it=s.item;if(it.ad||it.promo||it.ident||it.mute||isYT(curSt?.src))return musHide();
-    return musShow(own.slice(3),Math.max(0,ms/1000-s.start),vol*(cur.bedVol||.25));
+    return musShow(own.slice(3),part.off,vol*(cur.bedVol||.25));
   }
   musHide();
   if(own==='off'){if(!aud.paused)aud.pause();audKey='';musEl.style.display='none';return}
@@ -775,7 +782,7 @@ function musicTick(ms,s){
   else{
     const it=s.item;
     if(it.ad||it.promo||it.ident||it.mute){if(!aud.paused)aud.pause();audKey='';return}   /* w reklamach i zapowiedziach muzyka milknie – rządzą dżingle */
-    x={m:trackFor(it,ML),off:Math.max(0,ms/1000-s.start)};key=x.m.u+'@'+Math.floor(s.start);
+    x={m:trackFor(it,ML),off:part?part.off:Math.max(0,ms/1000-s.start)};key=x.m.u+'@'+Math.floor(s.start)+'#'+(part?part.i:0);
   }
   // musEl.textContent='♪ '+x.m.t+' – '+x.m.a+' (CC BY 4.0) · joshwoodward.com';musEl.style.display='block';
   if(audKey!==key){audKey=key;aud.src=asset(x.m.u);aud.onloadedmetadata=()=>{try{aud.currentTime=x.off%(aud.duration||1e9)}catch(e){}};aud.play().catch(()=>{})}
