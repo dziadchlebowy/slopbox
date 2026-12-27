@@ -595,17 +595,17 @@ function ytApi(cb){
   const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';document.head.append(sc);
 }
 /* muzyka z YouTube: widoczny odtwarzacz 200×200 w prawym dolnym rogu (wymóg YouTube), nic go nie zasłania */
-let mus=null,musOk=false,musId='',musWant=null;
+let mus=null,musOk=false,musId='',musWant=null,musRun;
 function musApply(){
   const w=musWant;if(!w||!musOk)return;
   mus.setVolume(Math.min(100,w.volume*100));muted?mus.mute():mus.unMute();
-  if(musId!==w.id){musId=w.id;mus.loadVideoById({videoId:w.id,startSeconds:w.off})}
-  else if(mus.getPlayerState?.()===2)mus.playVideo();
+  if(musId!==w.id){musId=w.id;musRun=w.run;mus.loadVideoById({videoId:w.id,startSeconds:w.off})}
+  else{if(musRun!==w.run){musRun=w.run;mus.seekTo(w.off%(mus.getDuration?.()||1e9),true)}if(mus.getPlayerState?.()===2)mus.playVideo()}
 }
 function musShow(id,off,volume){
   const box=$('#ytm');
   if(scr.clientWidth<200||scr.clientHeight<200)return musHide(); /* na za małym ekranie nie gramy wcale */
-  musWant={id,off,volume};box.style.display='block';scr.classList.add('mus-on');
+  musWant={id,off,volume,run:VOD&&VOD.item?VOD.run:0};box.style.display='block';scr.classList.add('mus-on');
   if(mus){musApply();return}
   const el=box.appendChild(document.createElement('div'));mus=true;
   ytApi(()=>{mus=new YT.Player(el,{width:200,height:200,host:'https://www.youtube-nocookie.com',playerVars:{controls:0,disablekb:1,fs:0,rel:0,playsinline:1},events:{
@@ -756,7 +756,7 @@ function musicTick(ms,s){
   const ML=own?MUSIC.filter(m=>m.u===own):musicList();
   if(!ML.length){if(!aud.paused)aud.pause();audKey='';musEl.style.display='none';if(activeGen==='radio'&&!synthMode)startSynth('radio');return}
   let x,key;
-  if(activeGen==='radio'){x=musicPick(ms,ML);key=x.m.u}
+  if(activeGen==='radio'){x=musicPick(VOD&&VOD.item?vodPos()*1000:ms,ML);key=x.m.u}
   else{
     const it=s.item;
     if(it.ad||it.promo||it.ident||it.mute){if(!aud.paused)aud.pause();audKey='';return}   /* w reklamach i zapowiedziach muzyka milknie – rządzą dżingle */
