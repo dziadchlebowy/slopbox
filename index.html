@@ -193,13 +193,14 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 #chsc{position:absolute;left:0;right:0;bottom:0;height:2.3em;overflow:hidden;display:none;align-items:center;font-size:1.05em;z-index:4}
 #chsc span{display:inline-block;white-space:pre;padding-left:100%;animation:tk 60s linear infinite}
 .sc-on #chsc{display:flex}.news-on #chsc{display:none}.sc-on #sub{bottom:13%}
+#tvpbox{position:absolute;inset:0;display:none;background:#000}#tvpbox iframe{width:100%;height:100%;border:0;pointer-events:none}.tvp-on #logo{display:none}
 #yt{position:absolute;inset:0;display:none;background:#000}#yt iframe{width:100%;height:100%;border:0}
 #ytm{position:absolute;right:0;bottom:0;width:200px;height:200px;display:none;z-index:100;background:#000}#ytm iframe{width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
 <div id="wrap"><div id="bezel"><div id="brand">SLOPBOX</div><div id="tv"><div id="scr">
-  <video id="vid" playsinline loop preload="auto"></video><div id="yt"></div><div id="ytm"></div>
+  <video id="vid" playsinline loop preload="auto"></video><div id="yt"></div><div id="tvpbox"></div><div id="ytm"></div>
   <audio id="aud" preload="auto" loop></audio>
   <canvas id="gen" width="1280" height="720"></canvas>
   <div id="bars" class="lay"></div>
@@ -470,17 +471,18 @@ const DYN={pogoda:ms=>wxText(ms),
 liga:ms=>{const d=Math.floor(ms/864e5),r=i=>Math.floor(hr(d*9+i)*5);return 'Liga Okręgowa. '+SPORT_T[0]+' kontra '+SPORT_T[1]+': '+r(0)+' do '+r(50)+'. '+SPORT_T[2]+' kontra '+SPORT_T[3]+': '+r(1)+' do '+r(51)+'.'}};
 const revive=o=>{if(o&&typeof o==='object'){if(o.$fn)return DYN[o.$fn];for(const k in o)o[k]=revive(o[k])}return o};
 revive(DATA.programs);
-const CH=DATA.channels.map(c=>{const get=a=>a.map(id=>DATA.programs[id]).filter(Boolean);return c.dayparts?{...c,dayparts:c.dayparts.map(p=>({...p,items:get(p.items)}))}:{...c,items:get(c.items)}});
+const CH=DATA.channels.map(c=>{if(c.tvp)return{...c,dayparts:undefined,items:[{k:'tvp',title:c.tvp.label+' na żywo',desc:'Transmisja TVP.',dur:3600,age:0,music:'off',src:c.tvp.url}]};const get=a=>a.map(id=>DATA.programs[id]).filter(Boolean);return c.dayparts?{...c,dayparts:c.dayparts.map(p=>({...p,items:get(p.items)}))}:{...c,items:get(c.items)}});
 
 const wi=list=>{const o=[];list.forEach((it,i)=>{o.push(it);const nx=list[i+1];if(!it.ad&&!it.promo&&!it.ident&&!(nx&&nx.ident))o.push(IDENT())});return o};
 CH.forEach((c,i)=>{
   c.off=(i+1)*7919+1234;
   if(c.dayparts){c.dayparts.forEach(p=>{p.items=wi(p.items).map(it=>({...it,band:p.name}));p.cyc=p.items.reduce((a,b)=>a+b.dur,0);p.len=((p.to-p.from+24)%24)||24});c.cyc=0}
-  else{c.items=wi(c.items);c.cyc=c.items.reduce((a,b)=>a+b.dur,0)}
+  else{if(!c.tvp)c.items=wi(c.items);c.cyc=c.items.reduce((a,b)=>a+b.dur,0)}
 });
 
 /* ───────── harmonogram (deterministyczny = wszyscy widzą to samo „na żywo”) ───────── */
 function nowIn(c,ms){
+  if(c.tvp){const h=Math.floor(ms/36e5)*3600;return{idx:0,item:c.items[0],off:ms/1000-h,start:h,end:h+3600}}
   if(c.dayparts){
     const h=new Date(ms).getHours();
     let di=c.dayparts.findIndex(p=>p.from<p.to?(h>=p.from&&h<p.to):(h>=p.from||h<p.to));if(di<0)di=0;
@@ -509,6 +511,7 @@ function promoTarget(c,startAbs,i,ex){
 }
 function streamOf(c,s){
   const it=s.item;
+  if(it.k==='tvp')return{key:'tvp:'+c.n,tvp:it.src,start:s.start};
   if(it.k==='gen')return{key:'g'+it.gen+':'+c.n,gen:it.gen,start:s.start};
   let acc=0;
   for(let i=0;i<it.segs.length;i++){const g=it.segs[i];
@@ -641,7 +644,19 @@ function seek(){
   if(PV&&VOD&&VOD.paused){const p=Math.max(0,VOD.t0+VOD.pos-pendStart);try{vid.currentTime=(isFinite(d)&&d>0)?p%d:p}catch(e){}vid.pause();return}
   vid.play().catch(()=>{});
 }
+/* ramka TVP: bez myszki i fokusu, więc odtwarzacz nie pokazuje kontrolek, a pilot działa dalej */
+function tvpHide(){const box=$('#tvpbox');box.textContent='';box.style.display='none';scr.classList.remove('tvp-on')}
+function tvpShow(u){
+  tvpHide();if(!TVData.tvpOk(u)){showMsg('Brak sygnału','Niepoprawny adres kanału TVP');return}
+  const f=document.createElement('iframe');f.src=u;f.allow='autoplay; encrypted-media';f.tabIndex=-1;f.title='TVP na żywo';
+  const box=$('#tvpbox');box.appendChild(f);box.style.display='block';scr.classList.add('tvp-on');
+}
 function setStream(st){
+  if(st.tvp){
+    if(TTS)TTS.cancel();hideSub();prevCut=false;vid.pause();vid.removeAttribute('src');vid.load();vid.dataset.src='';vid.style.display='none';
+    gen.style.display='none';cancelAnimationFrame(genRAF);activeGen=null;stopSynth();ytHide();clearTimeout(loadT);hideMsg();tvpShow(st.tvp);return;
+  }
+  tvpHide();
   if(prevCut){if(TTS)TTS.cancel();hideSub()}prevCut=!!(st.spot||(st.seg&&st.seg.promo));
   if(st.gen){
     vid.pause();vid.style.display='none';hideMsg();gen.style.display='block';
@@ -876,7 +891,7 @@ async function powerOn(){
 function powerOff(){
   hushFx();
   vodClose(false);
-  powered=false;cur=null;curKey='';bezel.classList.remove('on');ytHide();musHide();vid.pause();vid.removeAttribute('src');vid.dataset.src='';vid.load();
+  powered=false;cur=null;curKey='';bezel.classList.remove('on');tvpHide();ytHide();musHide();vid.pause();vid.removeAttribute('src');vid.dataset.src='';vid.load();
   cancelAnimationFrame(genRAF);activeGen=null;stopSynth();if(TTS)TTS.cancel();hideSub();aud.pause();audKey='';closeEPG();hideMsg();banner.style.display='none';$('#scan').style.display='none';
   ['news-on','shop-on','ad-on','age-on','retro','cinema','bn','zem','adblk','jing-on','promo-on','idl-on'].forEach(c=>scr.classList.remove(c));
   $('#stby').style.display='flex';document.title='Slopbox';
@@ -955,7 +970,7 @@ function vodPlay(item){
   VOD={item,paused:false,pos:0};banner.style.display='none';scr.classList.remove('bn');$('#vodl').style.display='none';$('#vodp').style.display='flex';$('#vodn').textContent='VOD · '+item.title;$('#vsk').max=item.dur;vodSeek(0);vodWake();
 }
 function vodList(){
-  if(!powered||!cur)return;if(VOD&&VOD.item&&!VOD.paused)vodPause();
+  if(!powered||!cur||cur.tvp)return;if(VOD&&VOD.item&&!VOD.paused)vodPause();
   VOD=VOD||{};closeEPG();banner.style.display='none';scr.classList.remove('bn');$('#vodt').textContent='VOD · '+cur.name;
   const box=$('#vodi');box.textContent='';
   vodCatalog(cur).forEach(it=>{const b=document.createElement('button');b.textContent=it.title;const s=document.createElement('small');s.textContent=it.dur?mmss(it.dur):'';b.appendChild(s);b.onclick=()=>vodPlay(it);box.appendChild(b)});

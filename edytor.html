@@ -347,7 +347,8 @@ function grid(){
   const c=D.channels[CH],view=$('#view');
   const list=el('aside',{className:'chlist'},el('div',{className:'chhead',textContent:'Kanały'}),
     ...D.channels.map((x,i)=>el('button',{type:'button',className:'ch',ariaPressed:String(i===CH),onclick:()=>{CH=i;grid()}},el('b',{textContent:x.n}),el('span',{textContent:x.name}))),
-    button('+ Nowy kanał',()=>KANAL.open(true),{className:'add'}));
+    button('+ Nowy kanał',newChannel,{className:'add'}));
+  if(c.tvp){view.replaceChildren(el('div',{className:'layout'},list,tvpView(c)));return}
   const mode=(v,t)=>button(t,()=>{VIEW=v;grid()},{ariaPressed:String(VIEW===v)});
   const main=el('div',{className:'chmain'},el('div',{className:'chbar'},miniLogo(c),el('div',{},el('h2',{textContent:c.name}),el('span',{className:'mut',textContent:'Kanał '+c.n+(c.scroll?.on?' · pasek wiadomości włączony':'')})),
     el('div',{className:'seg'},mode('tiles','Kafelki A–Z'),mode('day','Harmonogram'),mode('ads','Bloki reklamowe')),button('+ Nowy program',newProgram,{className:'primary'}),button('⚙ Właściwości',props)));
@@ -425,6 +426,60 @@ function newProgram(){
     el('div',{className:'df'},button('Anuluj',()=>d.close()),button('Utwórz',create,{className:'primary'})));
   d.onclose=()=>d.remove();document.body.append(d);d.showModal();title.focus();
 }
+/* ---------- kanały TVP na żywo ---------- */
+function simpleDialog(title,body,...actions){
+  const d=el('dialog');d.onclose=()=>d.remove();
+  d.append(el('div',{className:'dh'},el('h3',{textContent:title})),el('div',{className:'mb props'},...body),el('div',{className:'df'},button('Anuluj',()=>d.close()),...actions));
+  document.body.append(d);d.showModal();return d;
+}
+function newChannel(){
+  const d=simpleDialog('Nowy kanał',[
+    button('📺 Własna ramówka (programy, reklamy, oprawa)',()=>{d.close();KANAL.open(true)}),
+    button('🔴 TVP na żywo',()=>{d.close();tvpDialog()})]);
+}
+/* wybór z listy albo link; onOk dostaje {url,label} */
+function tvpForm(current){
+  const opts=[...TVData.tvpList.map(([n,id])=>[TVData.tvpPlayer(id),n]),['','Inny – wklej link']];
+  const pick=el('select',{},...opts.map(([value,textContent])=>el('option',{value,textContent})));
+  const link=el('input',{type:'text',placeholder:'https://vod.tvp.pl/live,1/tvp-1,399697'});
+  if(current){const known=opts.some(o=>o[0]===current.url);pick.value=known?current.url:'';if(!known)link.value=current.url}
+  const linkField=field('Link do kanału (vod.tvp.pl/live…, odtwarzacz TVP albo sam numer)',link),sync=()=>linkField.hidden=!!pick.value;
+  pick.onchange=sync;sync();
+  const read=()=>{
+    const url=pick.value||TVData.tvpUrl(link.value);
+    if(!url){toast('Nie rozpoznaję tego linku. Wybierz kanał z listy albo wklej link z numerem object_id.');return null}
+    return{url,label:pick.value?pick.selectedOptions[0].textContent:current?.url===url?current.label:(TVData.tvpList.find(([,id])=>TVData.tvpPlayer(id)===url)?.[0]||'TVP')};
+  };
+  return{pick,nodes:[field('Kanał TVP',pick),linkField],read};
+}
+function tvpDialog(){
+  const form=tvpForm(),title=el('input',{type:'text',value:form.pick.selectedOptions[0].textContent});
+  let typed=false;title.oninput=()=>typed=true;
+  form.pick.addEventListener('change',()=>{if(!typed)title.value=form.pick.value?form.pick.selectedOptions[0].textContent:'TVP'});
+  const create=()=>{
+    const tvp=form.read();if(!tvp)return;
+    const n=title.value.trim(),file=TVData.slug(n),files=D.channels.map((x,i)=>D.channelFiles[i]||TVData.slug(x.name));
+    if(!n||file.toLowerCase()==='tv'||D.channels.some(x=>x.name.toLowerCase()===n.toLowerCase())||files.some(f=>f.toLowerCase()===file.toLowerCase()))return toast('Podaj inną nazwę kanału');
+    const look=OPRAWA.defaults(n);
+    change(()=>{
+      D.channelFiles=[...files,file];
+      D.channels.push({n:D.channels.length+1,name:n,voice:{rate:1,pitch:1},...look,logo:OPRAWA.logo(look.logoLayers),tvp,items:[]});
+      CH=D.channels.length-1;
+    });
+    d.close();startEngine();grid();toast('Dodano kanał '+n);
+  };
+  const d=simpleDialog('Nowy kanał TVP na żywo',[...form.nodes,field('Nazwa w telewizorze',title)],button('Utwórz kanał',create,{className:'primary'}));
+}
+function tvpView(c){
+  const form=tvpForm(c.tvp);
+  const save=()=>{const tvp=form.read();if(!tvp)return;change(()=>D.channels[CH].tvp=tvp);startEngine();grid()};
+  const frame=TVData.tvpOk(c.tvp.url)?el('iframe',{src:c.tvp.url,allow:'autoplay; encrypted-media',title:'Podgląd '+c.tvp.label,style:'width:100%;aspect-ratio:16/9;border:0;background:#000;pointer-events:none'}):el('p',{textContent:'Niepoprawny adres kanału.'});
+  return el('div',{className:'chmain'},
+    el('div',{className:'chbar'},miniLogo(c),el('div',{},el('h2',{textContent:c.name}),el('span',{className:'mut',textContent:'Kanał '+c.n+' · '+c.tvp.label+' na żywo'})),button('⚙ Właściwości',props)),
+    el('section',{className:'card props',style:'max-width:720px'},frame,...form.nodes,button('Zmień źródło',save,{className:'primary'}),
+      el('span',{className:'mut',textContent:'Ten kanał nie ma ramówki: telewizor pokazuje transmisję TVP. Głośnością pilota nie da się sterować.'})));
+}
+
 /* zbiorcze właściwości kanału */
 function props(){
   const c=()=>D.channels[CH],d=el('dialog');
@@ -436,8 +491,8 @@ function props(){
       field('Nazwa kanału',inp(c().name,v=>{if(v.trim()){change(()=>c().name=v.trim());grid();draw()}})),
       el('div',{className:'row'},el('span',{className:'mut',textContent:'Pozycja na pilocie: '+c().n}),button('↑ Wyżej',()=>{KANAL.shift(-1);draw()},{disabled:!CH}),button('↓ Niżej',()=>{KANAL.shift(1);draw()},{disabled:CH===D.channels.length-1})),
       el('div',{className:'row'},miniLogo(c()),button('🎨 Edytuj logo i oprawę',()=>{d.close();KANAL.open(false)})),
-      el('label',{className:'check'},el('input',{type:'checkbox',checked:!!s.on,onchange:e=>set(o=>o.on=e.target.checked)}),'Pasek z wiadomościami (scroll)'),
-      s.on?el('div',{className:'fields'},field('Czcionka',font),color('Kolor tekstu','color','#ffffff'),color('Kolor tła','bg','#0a1a33')):''),
+      c().tvp?'':el('label',{className:'check'},el('input',{type:'checkbox',checked:!!s.on,onchange:e=>set(o=>o.on=e.target.checked)}),'Pasek z wiadomościami (scroll)'),
+      s.on&&!c().tvp?el('div',{className:'fields'},field('Czcionka',font),color('Kolor tekstu','color','#ffffff'),color('Kolor tła','bg','#0a1a33')):''),
       el('div',{className:'df'},button('Gotowe',()=>d.close(),{className:'primary'})));
   };
   d.onclose=()=>d.remove();draw();document.body.append(d);d.showModal();
