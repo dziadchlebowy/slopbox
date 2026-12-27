@@ -567,6 +567,11 @@
    "abs": "videos/Fu%C5%82ek%20edit.mp4",
    "n": "Fułek edit.mp4",
    "d": 19.8
+  },
+  "videos/BRO.mp4": {
+   "abs": "videos/BRO.mp4",
+   "n": "BRO.mp4",
+   "d": 8.2
   }
  },
  "channels": [
@@ -584,7 +589,8 @@
   "TV_Zembaczyn",
   "Toon_Max",
   "Slopsat",
-  "UlubioneTV"
+  "UlubioneTV",
+  "MojeqntoTV"
  ],
  "programs": [
   "Magazyn_Podrozniczy_Swiat_Z_Okna",
@@ -660,6 +666,7 @@
   "Metro_Zero_3D_Blokowa_Zagadka",
   "Metro_Zero_Odc_2_Stacja_Ktorej_Nie_Ma",
   "Metro_Po_Polnocy",
-  "Plus_Quam"
+  "Plus_Quam",
+  "Mojeqnto11_Drze_Ryja_W_Bedwars"
  ]
 }

@@ -1,0 +1,539 @@
+{
+ "n": 16,
+ "bed": true,
+ "voice": {
+  "rate": 1,
+  "pitch": 1
+ },
+ "name": "MojeqntoTV",
+ "logoLayers": {
+  "w": 5,
+  "h": 1.6,
+  "rot": 0,
+  "skew": 0,
+  "layers": [
+   {
+    "type": "box",
+    "x": 0,
+    "y": -1.6,
+    "w": 5,
+    "h": 5,
+    "fill": "#000000",
+    "radius": ".5em",
+    "bc": "#ffffff",
+    "bw": [
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ]
+   },
+   {
+    "x": 2,
+    "y": 0.5,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 2.5,
+    "y": 0.5,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 1.5,
+    "y": 1,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 2.5,
+    "y": 1,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 1.5,
+    "y": 1.5,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 2,
+    "y": 1.5,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 2.5,
+    "y": 1.5,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 3,
+    "y": 1.5,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 1.5,
+    "y": 2,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "w": 0.5,
+    "h": 0.5,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 1,
+    "y": -0.5,
+    "w": 1,
+    "h": 1,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   },
+   {
+    "x": 3,
+    "y": -0.5,
+    "w": 1,
+    "h": 1,
+    "rot": 0,
+    "type": "box",
+    "fill": "#ff8000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": "0",
+    "clip": "none"
+   }
+  ]
+ },
+ "jingle": {
+  "g": [
+   "#ff8000",
+   "#000000",
+   "#ff8000"
+  ],
+  "r": 52,
+  "w": "sawtooth",
+  "seq": [
+   -5,
+   -5,
+   -1,
+   -3,
+   -5,
+   -10,
+   -10,
+   -10,
+   -8,
+   -6,
+   -5,
+   -3,
+   -5
+  ],
+  "st": 0.25,
+  "bass": "",
+  "bell": 1,
+  "lp": 3800,
+  "mp3": "",
+  "perc": false
+ },
+ "ident": {
+  "r": 52,
+  "w": "triangle",
+  "lp": 3800,
+  "bass": "sine",
+  "mel": [
+   [
+    0,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    12,
+    2
+   ]
+  ],
+  "mp3": "music/Mojeqnto_Ident.mp3"
+ },
+ "scene": {
+  "effects": [
+   {
+    "fx": "kule",
+    "color": "#000000",
+    "count": 60,
+    "speed": 2.9,
+    "size": 0.3
+   }
+  ]
+ },
+ "entry": "wyskok",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:5em;height:1.6em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:-1.6em;width:5em;height:5em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0.1em 0.1em 0.1em 0.1em;border-radius:.5em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:2em;top:0.5em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"2\" style=\"position:absolute;left:2.5em;top:0.5em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"3\" style=\"position:absolute;left:1.5em;top:1em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"4\" style=\"position:absolute;left:2em;top:1em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"5\" style=\"position:absolute;left:2.5em;top:1em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"6\" style=\"position:absolute;left:3em;top:1em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"7\" style=\"position:absolute;left:1.5em;top:1.5em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"8\" style=\"position:absolute;left:2em;top:1.5em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"9\" style=\"position:absolute;left:2.5em;top:1.5em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"10\" style=\"position:absolute;left:3em;top:1.5em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"11\" style=\"position:absolute;left:1.5em;top:2em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"12\" style=\"position:absolute;left:3em;top:2em;width:0.5em;height:0.5em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"13\" style=\"position:absolute;left:1em;top:-0.5em;width:1em;height:1em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"14\" style=\"position:absolute;left:3em;top:-0.5em;width:1em;height:1em;rotate:0deg;box-sizing:border-box;background:#ff8000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div></div>",
+ "items": [
+  "Radni_Spod_Biedry_Odc_3_Bigos_Z_Lodow_I_Kryzys_Na_Malborskiej",
+  "Ident_Stacji",
+  "Zapowiedzi",
+  "Mojeqnto11_Drze_Ryja_W_Bedwars",
+  "MojeqntoTV_Reklamy_1"
+ ],
+ "adBlocks": {
+  "MojeqntoTV_Reklamy_1": {
+   "k": "show",
+   "title": "Blok reklamowy",
+   "desc": "Spoty reklamowe.",
+   "ad": true,
+   "segs": [
+    {
+     "v": "sky",
+     "dur": 5,
+     "jingle": "in",
+     "jk": "ad"
+    },
+    {
+     "v": "turkey",
+     "dur": 16.47678571428571,
+     "spot": "KFC",
+     "ad": {
+      "v": "turkey",
+      "n": "KFC",
+      "tag": "Coś chrupiącego na dziś",
+      "cta": "Zamów wiaderko",
+      "c": [
+       "#8f0018",
+       "#E4002B"
+      ],
+      "d": 12,
+      "logo": "<svg viewBox=\"0 0 100 100\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"14\" fill=\"#E4002B\"/><g fill=\"#fff\"><rect x=\"14\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"30\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"46\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"62\" y=\"68\" width=\"8\" height=\"24\"/><rect x=\"78\" y=\"68\" width=\"8\" height=\"24\"/></g><text x=\"50\" y=\"58\" font-family=\"Arial Black,Arial\" font-weight=\"900\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fff\">KFC</text></svg>",
+      "lines": [
+       [
+        "Pan",
+        "Poproszę coś chrupiącego."
+       ],
+       [
+        "Lektor",
+        "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy."
+       ],
+       [
+        "Lektor",
+        "KFC. Zjedz coś chrupiącego."
+       ]
+      ]
+     },
+     "say": [
+      {
+       "t": "Poproszę coś chrupiącego.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Kurczak w chrupiącej panierce, wiaderko dla całej rodziny i sos, który znika szybciej niż rozkład jazdy.",
+       "at": 3.8499999999999996,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "KFC. Zjedz coś chrupiącego.",
+       "at": 13.007142857142856,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "spa",
+     "dur": 15.935714285714283,
+     "spot": "Salon Spokojna Dłoń",
+     "ad": {
+      "v": "spa",
+      "n": "Salon Spokojna Dłoń",
+      "tag": "Pięć minut relaksu, trzydzieści minut spokoju",
+      "cta": "Umów wizytę",
+      "c": [
+       "#831843",
+       "#f472b6"
+      ],
+      "d": 12,
+      "lines": [
+       [
+        "Pani",
+        "Potrzebuję oddechu."
+       ],
+       [
+        "Lektor",
+        "Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli."
+       ],
+       [
+        "Lektor",
+        "Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg11\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#831843\"/><stop offset=\"1\" stop-color=\"#f472b6\"/></linearGradient></defs><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"url(#lg11)\"/><path d=\"M50 80Q30 70 26 46Q42 52 50 70Q58 52 74 46Q70 70 50 80Z\" fill=\"#fff\"/><path d=\"M50 70Q40 50 50 28Q60 50 50 70Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Potrzebuję oddechu.",
+       "at": 0.8,
+       "who": "Pani",
+       "p": 1.4,
+       "r": 1.05
+      },
+      {
+       "t": "Salon Spokojna Dłoń: masaż, aromaty i cisza, w której słychać własne myśli.",
+       "at": 3.2285714285714286,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Salon Spokojna Dłoń. Przyjdź zmęczony, wyjdź nieco mniej.",
+       "at": 10.055357142857142,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "sky",
+     "dur": 15.551071428571426,
+     "spot": "Lotnisko Bryza (w budowie)",
+     "ad": {
+      "v": "sky",
+      "n": "Lotnisko Bryza (w budowie)",
+      "tag": "Już wkrótce polecisz stąd. Prawie",
+      "cta": "Śledź postępy budowy",
+      "c": [
+       "#1e293b",
+       "#38bdf8"
+      ],
+      "d": 13,
+      "lines": [
+       [
+        "Pan",
+        "Poproszę bilet do Zembaczyna."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń."
+       ],
+       [
+        "Lektor",
+        "Lotnisko Bryza. W budowie, ale z ambicjami."
+       ]
+      ],
+      "logo": "<svg viewBox=\"0 0 100 100\"><defs><linearGradient id=\"lg21\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1e293b\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient></defs><polygon points=\"50,2 94,26 94,74 50,98 6,74 6,26\" fill=\"url(#lg21)\"/><path d=\"M50 14L58 40 90 58V66L58 56 56 76 66 84V90L50 86 34 90V84L44 76 42 56 10 66V58L42 40Z\" fill=\"#fff\"/></svg>"
+     },
+     "say": [
+      {
+       "t": "Poproszę bilet do Zembaczyna.",
+       "at": 0.8,
+       "who": "Pan",
+       "p": 0.75,
+       "r": 1
+      },
+      {
+       "t": "Lotnisko Bryza: pas jest, hala jest, brakuje tylko samolotów i pozwoleń.",
+       "at": 4.21,
+       "p": 1.05,
+       "r": 1.12
+      },
+      {
+       "t": "Lotnisko Bryza. W budowie, ale z ambicjami.",
+       "at": 10.795714285714284,
+       "p": 1.05,
+       "r": 1.12
+      }
+     ]
+    },
+    {
+     "v": "stars",
+     "dur": 4,
+     "jingle": "out",
+     "jk": "ad"
+    }
+   ],
+   "dur": 56.96357142857142
+  }
+ }
+}

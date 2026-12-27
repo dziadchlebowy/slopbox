@@ -1,0 +1,176 @@
+{
+ "k": "show",
+ "title": "mojeqnto11 drze ryja w Bedwars",
+ "desc": "Nie polecam słuchać tego na słuchawkach.",
+ "segs": [
+  {
+   "v": "videos/BRO.mp4",
+   "dur": 8.2,
+   "say": [
+    {
+     "t": "lmaoooooooooo\nxdddddd",
+     "at": 1,
+     "p": 1,
+     "r": 1
+    }
+   ]
+  },
+  {
+   "v": "waterfall1",
+   "dur": 8,
+   "say": [],
+   "anim": {
+    "style": "2d",
+    "location": "busstop",
+    "chars": []
+   }
+  },
+  {
+   "v": "waterfall1",
+   "dur": 8,
+   "say": [
+    {
+     "t": "ale guffno\n",
+     "at": 1,
+     "p": 0.7,
+     "r": 1,
+     "who": "Nafaso"
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "location": "busstop",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.25,
+      "f": 1,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "v": "waterfall1",
+   "dur": 6.8,
+   "say": [
+    {
+     "t": "spierdalaj z mojej ziemi!",
+     "at": 1,
+     "p": 0.7,
+     "r": 0.9,
+     "who": "Profesor"
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "location": "town",
+    "chars": [
+     {
+      "ref": "Profesor",
+      "x": -2,
+      "z": 0,
+      "yaw": 0
+     }
+    ]
+   }
+  },
+  {
+   "v": "waterfall1",
+   "dur": 41.8,
+   "say": [
+    {
+     "t": "I co zrobisz ty stulejko czarna śmierdząca niemyjąca się żydowska",
+     "at": 0.3,
+     "p": 0.7,
+     "r": 1,
+     "who": "Nafaso"
+    },
+    {
+     "t": "a ty co bezbeku żrący gówno z chodnika utaplany w basenie szczochów ",
+     "at": 7.7,
+     "p": 0.55,
+     "r": 0.92,
+     "who": "Szlug"
+    },
+    {
+     "t": "a ty spocony szlugu z szlugiem w nosie zapalającym fajki bo bijesz małe dzieci bez powodu",
+     "at": 14.9,
+     "p": 0.7,
+     "r": 1,
+     "who": "Nafaso"
+    },
+    {
+     "t": "Wypraszam sobie ja mam PTSD i depresję po ratowaniu dzieci a ty tylko wpierdzielasz przeterminowane żarcie z biedry a ja przynajmniej mam godną przeszłość",
+     "at": 23.4,
+     "p": 0.55,
+     "r": 0.92,
+     "who": "Szlug"
+    }
+   ],
+   "anim": {
+    "style": "2d",
+    "location": "busstop",
+    "chars": [
+     {
+      "ref": "Nafaso",
+      "x": 0.2,
+      "f": 1,
+      "s": 1
+     },
+     {
+      "ref": "Szlug",
+      "x": 1,
+      "f": -1,
+      "s": 1,
+      "move": [
+       1,
+       0.4
+      ]
+     }
+    ],
+    "fx": "confetti",
+    "loc": "Przystanek autobusowy"
+   }
+  },
+  {
+   "v": "waterfall1",
+   "dur": 9.4,
+   "say": [
+    {
+     "t": "Ta żulernia ja was mam dość ludzie przestańcie pić i najlepiej idźcie do domu",
+     "at": 1,
+     "p": 0.7,
+     "r": 0.9,
+     "who": "Profesor"
+    }
+   ],
+   "anim": {
+    "style": "3d",
+    "location": "town",
+    "chars": [
+     {
+      "ref": "Profesor",
+      "x": -2,
+      "z": 0,
+      "yaw": 0
+     }
+    ],
+    "cam": {
+     "d": [
+      11,
+      5.8
+     ],
+     "yaw": [
+      0,
+      -0.3
+     ],
+     "pitch": 0.5
+    }
+   }
+  }
+ ],
+ "dur": 82.2,
+ "age": 0,
+ "music": "https://www.joshwoodward.com/mp3/TheSimpleLife/NoVox/JoshWoodward-TheBottom-NoVox.mp3"
+}
