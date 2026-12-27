@@ -6,6 +6,7 @@ const KANAL=(()=>{
   const stop=()=>{ac?.close();ac=null;audio?.pause()};
   function play(c,kind){
     stop();const mp3=c[kind][kind==='music'?'u':'mp3'];
+    if(mp3&&isYT(mp3))return toast('Utwór z YouTube usłyszysz w telewizorze');
     if(mp3){audio=new Audio(url(mp3));audio.play().catch(()=>toast('Nie można odtworzyć pliku'));return}
     if(kind==='music')return;
     ac=new AudioContext();const J=c[kind];
@@ -60,13 +61,16 @@ const KANAL=(()=>{
     }
     const sound=(label,o,key,auto)=>{
       const wrap=el('div',{style:'display:flex;flex-wrap:wrap;gap:.4em;align-items:end'});
-      const draw=()=>{const tracks=[...new Map([['',auto],...(o===c.music?[['off','wyłączona']]:[]),...D.music.map(m=>[m.u,m.t]),...repo.map(p=>[p,p.slice(6)]),...Object.keys(__tvFiles).map(p=>[p,p.slice(6)+' (nowy)']),...(o[key]&&o[key]!=='off'?[[o[key],o[key].slice(6)]]:[])])];
+      const draw=()=>{const tracks=[...new Map([['',auto],...(o===c.music?[['off','wyłączona']]:[]),...D.music.map(m=>[m.u,m.t]),...repo.map(p=>[p,p.slice(6)]),...Object.keys(__tvFiles).map(p=>[p,p.slice(6)+' (nowy)']),...(o[key]&&o[key]!=='off'?[[o[key],isYT(o[key])?'YouTube: '+o[key].slice(3):o[key].slice(6)]]:[])])];
         wrap.replaceChildren(select(label,o[key]||'',tracks,v=>{o[key]=v;stop()}),
         el('label',{className:'button',textContent:'📂 mp3'},el('input',{type:'file',accept:'audio/mpeg,.mp3',hidden:true,onchange:async e=>{
           const f=e.target.files[0];if(!f)return;if(f.size>20e6)return toast('Plik większy niż 20 MB');
           let base=TVData.slug(f.name.replace(/\.mp3$/i,'')),p='music/'+base+'.mp3',i=2;
           while(repo.includes(p)||__tvFiles[p])p='music/'+base+'_'+i++ +'.mp3';
           __tvFiles[p]=URL.createObjectURL(f);GH.assets[p]=new Uint8Array(await f.arrayBuffer());o[key]=p;draw()}})),
+        o===c.music?button('▶ Link z YouTube',()=>{
+          const t=prompt('Wklej link do utworu na YouTube');if(t===null)return;const id=ytIdOf(t);if(!id)return toast('To nie wygląda na link do YouTube');
+          o[key]='yt:'+id;stop();draw()}):'',
         button('▶',()=>play(c,o===c.music?'music':o===c.jingle?'jingle':'ident')),button('■',stop))};
       draw();wrap.refresh=draw;return wrap;
     };
@@ -105,7 +109,7 @@ const KANAL=(()=>{
         });
         dlg.close();startEngine();grid();
       };
-      if(music&&music!=='off'&&!D.music.some(m=>m.u===music)){const a=new Audio(url(music));a.onloadedmetadata=()=>done(Math.round(a.duration));a.onerror=()=>done(180)}else done();
+      if(music&&music!=='off'&&!isYT(music)&&!D.music.some(m=>m.u===music)){const a=new Audio(url(music));a.onloadedmetadata=()=>done(Math.round(a.duration));a.onerror=()=>done(180)}else done();
     }
     const form=el('div',{className:'kd'},
       el('div',{className:'kd-head'},el('h3',{textContent:isNew?'Nowy kanał':'Logo i oprawa'}),put('Nazwa kanału',{get v(){return name},set v(x){name=x}},'v','text',{},()=>{}),
