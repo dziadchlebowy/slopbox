@@ -195,6 +195,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .sc-on #chsc{display:flex}.news-on #chsc{display:none}.sc-on #sub{bottom:13%}
 #tvpbox{position:absolute;inset:0;display:none;background:#000}#tvpbox iframe{width:100%;height:100%;border:0;pointer-events:none}.tvp-on #logo{display:none}
 #yt{position:absolute;inset:0;display:none;background:#000}#yt iframe{width:100%;height:100%;border:0}
+#yt,#yt *,#ytm,#ytm *{pointer-events:none!important} /* mysz trafia do SlopBoxa, nie do YouTube */
 #ytm{position:absolute;right:0;bottom:0;width:200px;height:200px;display:none;z-index:100;background:#000}#ytm iframe{width:100%;height:100%;border:0}
 </style>
 </head>
@@ -940,7 +941,9 @@ addEventListener('mousemove',peek);addEventListener('touchstart',peek,{passive:t
 let ty=0,tx=0;
 scr.addEventListener('touchstart',e=>{ty=e.touches[0].clientY;tx=e.touches[0].clientX},{passive:true});
 scr.addEventListener('touchend',e=>{if(!powered||epgOpen())return;const dy=e.changedTouches[0].clientY-ty,dx=e.changedTouches[0].clientX-tx;if(Math.abs(dy)>70&&Math.abs(dy)>Math.abs(dx)*1.5)zap(dy<0?1:-1)});
-scr.addEventListener('wheel',e=>{if(PV||!powered||epgOpen())return;zap(e.deltaY>0?-1:1)},{passive:true});
+scr.addEventListener('wheel',e=>{if(PV||!powered||epgOpen()||VOD&&VOD.item)return;zap(e.deltaY>0?-1:1)},{passive:true});
+/* gdy przeglądarka wstrzyma autoodtwarzanie, klik w ekran rusza film z YouTube */
+scr.addEventListener('click',()=>{if(ytOk&&ytWant&&!ytWant.paused&&ytp.getPlayerState()!==1)ytp.playVideo();if(musOk&&musWant&&mus.getPlayerState()!==1)mus.playVideo()});
 scr.addEventListener('dblclick',e=>{if(powered&&!e.target.closest('#ctl,#epg'))fs()});
 
 /* ───────── pętla czasu + sporadyczne zakłócenia ───────── */
