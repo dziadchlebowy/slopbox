@@ -1,0 +1,12 @@
+{
+ "id": "Kaczyński",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#e8e8e8",
+  "shirt": "#2a2a30",
+  "pants": "#1d2233",
+  "tie": "#111",
+  "gl": 1
+ }
+}

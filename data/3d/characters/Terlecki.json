@@ -1,0 +1,12 @@
+{
+ "id": "Terlecki",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#d8d8d8",
+  "shirt": "#4a4438",
+  "pants": "#1d2233",
+  "gl": 1,
+  "beard": 1
+ }
+}

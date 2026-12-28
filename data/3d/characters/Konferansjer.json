@@ -1,0 +1,12 @@
+{
+ "id": "Konferansjer",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#222",
+  "shirt": "#111111",
+  "pants": "#1d2233",
+  "hat": "top",
+  "tie": "#f5f5f5"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "Nawrocki",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#3a2a1c",
+  "shirt": "#20242e",
+  "pants": "#1d2233",
+  "tie": "#c0182b"
+ }
+}

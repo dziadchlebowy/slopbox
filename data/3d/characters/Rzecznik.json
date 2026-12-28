@@ -1,0 +1,10 @@
+{
+ "id": "Rzecznik",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#b5833a",
+  "shirt": "#555f73",
+  "pants": "#1d2233"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "Kierwiński",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#3b2b20",
+  "shirt": "#263b33",
+  "pants": "#1d2233",
+  "tie": "#ddd"
+ }
+}

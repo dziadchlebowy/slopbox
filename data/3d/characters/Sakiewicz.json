@@ -1,0 +1,11 @@
+{
+ "id": "Sakiewicz",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#666",
+  "shirt": "#40202a",
+  "pants": "#1d2233",
+  "gl": 1
+ }
+}

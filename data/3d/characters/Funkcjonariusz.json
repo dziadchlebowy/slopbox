@@ -1,0 +1,11 @@
+{
+ "id": "Funkcjonariusz",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#222",
+  "shirt": "#1c2b4a",
+  "pants": "#1d2233",
+  "hat": "cop"
+ }
+}

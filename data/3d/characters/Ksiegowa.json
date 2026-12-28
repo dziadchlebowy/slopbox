@@ -1,0 +1,12 @@
+{
+ "id": "Księgowa",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#a0522d",
+  "shirt": "#3d8a8a",
+  "pants": "#1d2233",
+  "lh": 1,
+  "gl": 1
+ }
+}

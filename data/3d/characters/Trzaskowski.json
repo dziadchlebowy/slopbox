@@ -1,0 +1,11 @@
+{
+ "id": "Trzaskowski",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#6b5a48",
+  "shirt": "#31506e",
+  "pants": "#1d2233",
+  "tie": "#2a7bd0"
+ }
+}

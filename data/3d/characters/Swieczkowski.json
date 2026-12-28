@@ -1,0 +1,11 @@
+{
+ "id": "Święczkowski",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#777777",
+  "shirt": "#171717",
+  "pants": "#1d2233",
+  "tie": "#7a1020"
+ }
+}

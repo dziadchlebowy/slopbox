@@ -1,0 +1,11 @@
+{
+ "id": "Przydacz",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#4a3222",
+  "shirt": "#233a5e",
+  "pants": "#1d2233",
+  "tie": "#c0182b"
+ }
+}

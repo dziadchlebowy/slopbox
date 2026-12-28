@@ -1,0 +1,10 @@
+{
+ "id": "Pacjent",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#553",
+  "shirt": "#6aa35a",
+  "pants": "#1d2233"
+ }
+}

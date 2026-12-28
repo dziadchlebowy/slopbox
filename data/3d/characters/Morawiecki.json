@@ -1,0 +1,12 @@
+{
+ "id": "Morawiecki",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#4a3626",
+  "shirt": "#2c4a7a",
+  "pants": "#1d2233",
+  "tie": "#1b7a5a",
+  "gl": 1
+ }
+}

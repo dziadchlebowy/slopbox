@@ -1,0 +1,10 @@
+{
+ "id": "Dziennikarz",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#2a2a2a",
+  "shirt": "#a0622a",
+  "pants": "#1d2233"
+ }
+}

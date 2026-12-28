@@ -1,0 +1,10 @@
+{
+ "id": "Woch",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#55402c",
+  "shirt": "#5b4a2a",
+  "pants": "#1d2233"
+ }
+}

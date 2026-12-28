@@ -1,0 +1,11 @@
+{
+ "id": "Tusk",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#a98d6b",
+  "shirt": "#1f2f55",
+  "pants": "#1d2233",
+  "tie": "#c0182b"
+ }
+}

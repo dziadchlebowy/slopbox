@@ -1,0 +1,11 @@
+{
+ "id": "Rachoń",
+ "k": "block",
+ "look": {
+  "skin": "#efc4a0",
+  "hair": "#2b1d12",
+  "shirt": "#3b1f5e",
+  "pants": "#1d2233",
+  "tie": "#c0182b"
+ }
+}
