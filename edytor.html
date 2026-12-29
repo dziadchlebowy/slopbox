@@ -194,6 +194,8 @@ dialog.studio{width:min(1280px,96vw);max-width:96vw;height:92vh;max-height:92vh;
 .slot.auto{min-height:0;padding:0 .5em;font-size:.75em;border-color:transparent}
 .reps{display:flex;gap:.6em;align-items:center;padding:.4em .6em;border:1px dashed #c3c6d1;border-radius:6px;background:#e6e7ec;color:#62667a;cursor:pointer}.reps.now{border-color:var(--red)}
 .band{margin-bottom:.8em}
+dialog.trim{width:min(720px,96vw)}dialog.trim .mb{display:flex;flex-direction:column;overflow:auto}.trimbox{flex:none;height:min(36vh,370px);background:#000;border-radius:8px;overflow:hidden}.trimbox iframe{width:100%;height:100%;border:0}
+.trimrow{display:grid;grid-template-columns:1fr 6.5em;gap:.6em;align-items:center}.trimrow input[type=range]{padding:0;border:0}
 </style>
 
 <div id="login"><div class="card"><h2>📺 Edytor ramówki</h2><input id="pw" type="password" placeholder="Hasło deva" aria-label="Hasło deva" autofocus><button id="go" class="primary">Wejdź</button><span id="err" role="alert"></span></div></div>
@@ -279,7 +281,14 @@ function lockReason(P){
 
 /* ---------- zmiany i cofanie ---------- */
 function mark(v){dirty=v;const s=$('#state');s.textContent=v?'● Niezapisane zmiany':'✓ Bez zmian';s.classList.toggle('on',v);$('#undo').disabled=!hist.length}
-function change(f){const before=JSON.stringify(D);f();if(JSON.stringify(D)===before)return;hist.push(before);if(hist.length>40)hist.shift();mark(true);pushPreview()}
+let pendingYT=null;
+const segsWith=v=>Object.values(D.programs).flatMap(p=>(p.segs||[]).filter(g=>g.v===v).map(g=>[p,g]));
+function applyTrim(f){
+  const t=pendingYT;if(!t)return f();
+  const old=new Set(segsWith(t.id).map(x=>x[1]));f();
+  for(const[p,g]of segsWith(t.id))if(!old.has(g)){g.from=t.from;g.dur=t.dur;p.dur=p.segs.reduce((a,x)=>a+x.dur,0);pendingYT=null}
+}
+function change(f){const before=JSON.stringify(D);applyTrim(f);if(JSON.stringify(D)===before)return;hist.push(before);if(hist.length>40)hist.shift();mark(true);pushPreview()}
 function undo(){if(!hist.length)return;D=JSON.parse(hist.pop());SEL=null;mark(true);render();pushPreview();toast('Cofnięto')}
 
 /* ---------- wczytanie i nawigacja ---------- */
@@ -697,6 +706,55 @@ const repoFiles=async dir=>{
   return list.filter(p=>/\.(mp4|webm|mov|m4v)$/i.test(p)).map(p=>({id:p,n:p.split('/').pop(),abs:p.split('/').map(encodeURIComponent).join('/')}));
 };
 const duration=src=>new Promise((ok,no)=>{const v=document.createElement('video');v.preload='metadata';v.onloadedmetadata=()=>ok(round(v.duration));v.onerror=no;if(isYT(src))return ok(30);v.src=local(src)});
+/* okno przycinania filmu z YouTube: widoczny odtwarzacz, długość odczytywana z filmu */
+const ytReady=()=>new Promise((ok,no)=>{
+  if(window.YT?.Player)return ok();
+  if(!window.ytLoading){window.ytLoading=[];window.onYouTubeIframeAPIReady=()=>window.ytLoading.splice(0).forEach(f=>f());
+    document.head.append(el('script',{src:'https://www.youtube.com/iframe_api',onerror:()=>{window.ytLoading=null;no()}}))}
+  window.ytLoading.push(ok);
+});
+function ytTrim(id,from=0,dur=0){return new Promise(done=>{
+  const d=el('dialog',{className:'trim'}),box=el('div',{className:'trimbox'},el('div')),info=el('b',{textContent:'Odczytuję długość filmu…'});
+  let player,timer,total=0,a=from,b=0,stopAt=0,result=null;
+  const fmt=t=>Math.floor(t/60)+':'+(t%60).toFixed(1).padStart(4,'0');
+  const mk=(type,label)=>el('input',{type,min:0,step:.1,disabled:true,ariaLabel:label});
+  const ra=mk('range','Początek'),rb=mk('range','Koniec'),na=mk('number','Początek (s)'),nb=mk('number','Koniec (s)');
+  const ok=button('Użyj fragmentu',()=>{result={from:round(a),dur:round(b-a)};d.close()},{className:'primary',disabled:true});
+  const draw=()=>{ra.value=na.value=round(a);rb.value=nb.value=round(b);info.textContent='Film: '+fmt(total)+' · fragment: '+fmt(a)+' – '+fmt(b)+' ('+secs(b-a)+')'};
+  const set=(which,v,seek=true)=>{
+    if(!total||!Number.isFinite(v))return;
+    if(which==='a'){a=clamp(v,0,total-1);if(b<a+1)b=Math.min(total,a+1)}else{b=clamp(v,1,total);if(a>b-1)a=Math.max(0,b-1)}
+    draw();if(seek){stopAt=0;player.pauseVideo();player.seekTo(which==='a'?a:b,true)}
+  };
+  ra.oninput=()=>set('a',+ra.value);rb.oninput=()=>set('b',+rb.value);na.onchange=()=>set('a',+na.value);nb.onchange=()=>set('b',+nb.value);
+  const tools=[button('▶ Odtwórz fragment',()=>{stopAt=b;player.seekTo(a,true);player.playVideo()}),button('⏸ Pauza',()=>player.pauseVideo()),
+    button('⇤ Początek tutaj',()=>set('a',player.getCurrentTime(),false)),button('Koniec tutaj ⇥',()=>set('b',player.getCurrentTime(),false)),button('Cały film',()=>{a=0;b=total;draw()})];
+  tools.forEach(x=>x.disabled=true);
+  d.append(el('div',{className:'dh'},el('h3',{textContent:'Przytnij film z YouTube'})),
+    el('div',{className:'mb props'},box,info,field('Początek',el('div',{className:'trimrow'},ra,na)),field('Koniec',el('div',{className:'trimrow'},rb,nb)),el('div',{className:'row'},...tools)),
+    el('div',{className:'df'},button('Anuluj',()=>d.close()),ok));
+  d.onclose=()=>{clearInterval(timer);player?.destroy?.();d.remove();done(result)};
+  document.body.append(d);d.showModal();
+  ytReady().then(()=>{
+    if(!d.open)return;
+    player=new YT.Player(box.firstChild,{width:'100%',height:'100%',videoId:id,host:'https://www.youtube-nocookie.com',playerVars:{rel:0,playsinline:1,start:Math.floor(from)},events:{
+      onReady:()=>{
+        /* długość bywa znana dopiero po chwili od załadowania */
+        timer=setInterval(()=>{
+          if(!total){const t=player.getDuration?.();if(!t)return;total=round(t);a=clamp(from,0,Math.max(0,total-1));b=dur?Math.min(total,a+dur):total;
+            for(const x of[ra,rb])x.max=total;for(const x of[ra,rb,na,nb,ok,...tools])x.disabled=false;draw()}
+          else if(stopAt&&player.getCurrentTime()>=stopAt){stopAt=0;player.pauseVideo()}
+        },200);
+      },
+      onError:()=>info.textContent='Tego filmu nie da się osadzić. Wybierz inny.'}});
+  }).catch(()=>info.textContent='Nie udało się połączyć z YouTube.');
+})}
+/* link → przycięcie → pozycja na liście w oknie wyboru */
+async function ytLink(c,info){
+  const t=prompt('Wklej link do filmu z YouTube');if(t===null)return;const id=ytIdOf(t);if(!id)return toast('To nie wygląda na link do YouTube');
+  const trim=await ytTrim(id);if(!trim)return;
+  c.add({id:'yt:'+id,n:'YouTube: '+id,src:'',info:info+' · '+secs(trim.dur),trim},true).click();
+}
 /* przycisk „wgraj z dysku”: plik trafia na repo dopiero przy „Zapisz na GitHubie” */
 function upload(dir,ext,onFile){
   const input=el('input',{type:'file',accept:'.'+ext,hidden:true,onchange:async e=>{
@@ -738,9 +796,7 @@ function pickVideo(title,onOk){
     try{const d=await duration(u),n=decodeURIComponent(u.split('/').pop().split('?')[0])||u;change(()=>(D.clips??={})[u]={abs:u,d,n});link.value='';c.add({id:u,n,src:u},true).click()}
     catch(e){c.msg.textContent='Ten link nie otwiera się jako film. Potrzebny bezpośredni adres pliku wideo.'}
   });
-  const c=chooser(title,onOk,{extra:[el('div',{className:'addlink'},link,addLink,upload('videos','mp4',f=>c.add(f,true).click()),button('▶ Link z YouTube',()=>{
-    const t=prompt('Wklej link do filmu z YouTube');if(t===null)return;const id=ytIdOf(t);if(!id)return toast('To nie wygląda na link do YouTube');
-    c.add({id:'yt:'+id,n:'YouTube: '+id,src:'',info:'Film z YouTube'},true).click()}))]});
+  const c=chooser(title,it=>{pendingYT=it.trim?{id:it.id,...it.trim}:null;onOk(it)},{extra:[el('div',{className:'addlink'},link,addLink,upload('videos','mp4',f=>c.add(f,true).click()),button('▶ Link z YouTube',()=>ytLink(c,'Film z YouTube')))]});
   const used={};Object.values(D.programs).forEach(p=>p.segs?.forEach(g=>{if(!g.anim&&!g.jingle&&!g.promo)(used[g.v]??=new Set()).add(p.title)}));
   const info=id=>used[id]?'Używany: '+[...used[id]].slice(0,3).join(', ')+(used[id].size>3?' i '+(used[id].size-3)+' inne':''):'Jeszcze nieużywany';
   const known=new Set([...Object.keys(ENG?.clips()||{}),...Object.keys(D.clips||{})]);
@@ -828,9 +884,10 @@ function adEditor(){
 function addSpot(g){const s=prog().segs,end=s.findIndex(x=>x.jingle==='out');s.splice(end<0?s.length:end,0,g);total()}
 function pickAd(){
   const c=chooser('Biblioteka reklam',it=>{
+    pendingYT=it.trim?{id:it.id,...it.trim}:null;
     if(it.seg){change(()=>addSpot(structuredClone(it.seg)));render()}
     else withClip(it,d=>addSpot({v:it.id,dur:d,spot:it.n.replace(/\.\w+$/,''),say:[]}));
-  },{extra:[el('div',{className:'addlink'},upload('ads','mp4',f=>c.add(f,true).click()))]});
+  },{extra:[el('div',{className:'addlink'},upload('ads','mp4',f=>c.add(f,true).click()),button('▶ Link z YouTube',()=>ytLink(c,'Reklama z YouTube')))]});
   const seen=new Set();
   Object.values(D.programs).forEach(p=>p.ad&&p.segs.forEach(g=>{if(g.jingle||seen.has(spotName(g)))return;seen.add(spotName(g));c.add({n:spotName(g),seg:g,src:srcOf(g.v)})}));
   repoFiles('ads').then(fs=>fs.forEach(f=>c.add({...f,src:f.abs},true))).catch(()=>c.msg.textContent='Nie udało się pobrać folderu /ads z GitHuba.');
@@ -915,7 +972,7 @@ function clipControls(n,redraw){
     const vol=el('input',{type:'range',min:0,max:100,value:Math.round((g.vol??1)*100),disabled:g.vol===0,onchange:e=>{change(()=>G().vol=e.target.value/100);redraw()}});
     const mute=el('input',{type:'checkbox',checked:g.vol===0,onchange:e=>{change(()=>{if(e.target.checked)G().vol=0;else delete G().vol});redraw()}});
     out.push(field('Głośność klipu: '+Math.round((g.vol??1)*100)+'%',vol),el('label',{},mute,' wycisz'),
-      isYT(g.v)?field('Początek fragmentu (s)',inp(g.from??0,v=>{change(()=>G().from=Math.max(0,+v||0));redraw()},'number',{min:0,step:1})):button('⇥ Cała długość pliku mp4',async()=>{
+      isYT(g.v)?button('✂ Przytnij z podglądem',async()=>{const t=await ytTrim(G().v.slice(3),+G().from||0,G().dur);if(!t)return;change(()=>{G().from=t.from;G().dur=t.dur;total()});redraw()}):button('⇥ Cała długość pliku mp4',async()=>{
         try{const d=await duration(srcOf(G().v));if(!Number.isFinite(d)||!d)throw 0;change(()=>{G().dur=d;total()});redraw();toast('Długość klipu: '+secs(d))}
         catch(e){toast('Nie udało się odczytać długości tego pliku')}}));
   }
