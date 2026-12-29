@@ -229,6 +229,7 @@
   "Zapowiedzi",
   "TVBUS_Reklamy_1",
   "Autobusy_W_Atenach",
+  "TVBUS_Reklamy_1",
   "Autobusy_W_Lublanie",
   "TVBUS_Reklamy_1",
   "Warszawa_MAN_NG330_Lion_S_City_18_EfficientHybrid_9715_Linia_112_Kierunek_CH_Marki",
@@ -237,7 +238,9 @@
   "TVBUS_Reklamy_1",
   "Gdansk_MAN_NG313_9284_MAN_NL222_I_NG313_Pruszcz_Gdanski_OF",
   "TVBUS_Reklamy_1",
-  "Warszawa_Solaris_Urbino_18_8807_MZA_Warszawa_189"
+  "Warszawa_Solaris_Urbino_18_8807_MZA_Warszawa_189",
+  "TVBUS_Reklamy_1",
+  "Szawle_MAN_12C_Lion_S_City_12_G_NL280_EfficientHybrid_1228"
  ],
  "adBlocks": {
   "TVBUS_Reklamy_1": {
