@@ -686,21 +686,21 @@
  "channels": [
   "TV_Jeden",
   "TV_Dwa",
+  "TV_Zembaczyn",
   "Kino_Cztery",
   "Relaks_24",
-  "Dobranocka",
+  "Slopsat",
+  "Toon_Max",
+  "TVBUS",
   "NEWS_TV",
+  "Dobranocka",
   "Telezakupy_Max",
   "Pogoda_24",
   "Telegazeta",
   "Radio_Fala",
   "Retro_TV",
-  "TV_Zembaczyn",
-  "Toon_Max",
-  "Slopsat",
   "UlubioneTV",
-  "MojeqntoTV",
-  "TVBUS"
+  "MojeqntoTV"
  ],
  "programs": [
   "Magazyn_Podrozniczy_Swiat_Z_Okna",

@@ -1,5 +1,5 @@
 {
- "n": 17,
+ "n": 8,
  "bed": true,
  "voice": {
   "rate": 1,
@@ -221,7 +221,7 @@
   ]
  },
  "entry": "wyskok",
- "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:5em;height:1.8em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:-2.7em;top:-0.3em;width:10.5em;height:2.7em;rotate:0deg;box-sizing:border-box;background:#cc0000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:.3em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:-2.7em;top:-0.1em;width:10.5em;height:2.1em;rotate:0deg;box-sizing:border-box;background:#f0c800;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"2\" style=\"position:absolute;left:-2.7em;top:0.2em;width:10.5em;height:1.4em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"3\" style=\"position:absolute;left:0em;top:0em;width:5em;height:1.7em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:Tahoma;font-size:1.7em;line-height:1;color:#cc0000;font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">TVBUS</span></div><div data-i=\"4\" style=\"position:absolute;left:-1.61em;top:2em;width:1em;height:1em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:50%;clip-path:none;box-shadow:none\"></div><div data-i=\"5\" style=\"position:absolute;left:5.3em;top:2em;width:1em;height:1em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:50%;clip-path:none;box-shadow:none\"></div></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:5em;height:1.8em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:-2.7em;top:-0.3em;width:10.5em;height:2.7em;rotate:0deg;box-sizing:border-box;background:#cc0000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:.3em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:-2.7em;top:-0.1em;width:10.5em;height:2.1em;rotate:0deg;box-sizing:border-box;background:#f0c800;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"2\" style=\"position:absolute;left:-2.7em;top:0.2em;width:10.5em;height:1.4em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:0;clip-path:none;box-shadow:none\"></div><div data-i=\"3\" style=\"position:absolute;left:0em;top:0em;width:5em;height:1.7em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;white-space:pre\"><span style=\"font-family:Tahoma;font-size:1.7em;line-height:1;color:#cc0000;font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">TVBUS</span></div><div data-i=\"4\" style=\"position:absolute;left:-1.61em;top:2em;width:1em;height:1em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:50%;clip-path:none;box-shadow:none\"></div><div data-i=\"5\" style=\"position:absolute;left:5.3em;top:2em;width:1em;height:1em;rotate:0deg;box-sizing:border-box;background:#000000;border-style:solid;border-color:#ffffff;border-width:0em 0em 0em 0em;border-radius:50%;clip-path:none;box-shadow:none\"></div></div>",
  "items": [
   "TVBUS_Reklamy_1",
   "Historia_Komunikacji_Miejskiej",
@@ -242,6 +242,78 @@
   "TVBUS_Reklamy_1",
   "Szawle_MAN_12C_Lion_S_City_12_G_NL280_EfficientHybrid_1228"
  ],
+ "promo": {
+  "layers": [
+   {
+    "x": 27.5,
+    "y": 16.7,
+    "w": 8,
+    "h": 3,
+    "rot": 0,
+    "type": "box",
+    "fill": "#f1f50a",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": ".9em",
+    "clip": "none"
+   },
+   {
+    "x": -1.2,
+    "y": -1,
+    "w": 22.2,
+    "h": 4.6,
+    "rot": 0,
+    "type": "box",
+    "fill": "#f50000",
+    "bw": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bc": "#ffffff",
+    "radius": ".9em",
+    "clip": "none"
+   },
+   {
+    "type": "text",
+    "text": "{tytuł}",
+    "x": 0.2,
+    "y": 0.1,
+    "w": 25.3,
+    "h": 1.9,
+    "rot": 0,
+    "size": 1,
+    "color": "#ffffff",
+    "font": "'Verdana',sans-serif",
+    "align": "left",
+    "bold": true,
+    "wrap": true,
+    "shadow": "",
+    "spacing": ""
+   },
+   {
+    "type": "text",
+    "text": "{kiedy}",
+    "x": 14.3,
+    "y": 17,
+    "w": 17.6,
+    "h": 0.9,
+    "rot": 0,
+    "size": 0.75,
+    "color": "#000000",
+    "font": "system-ui,sans-serif",
+    "align": "right",
+    "italic": true,
+    "bold": false
+   }
+  ]
+ },
  "adBlocks": {
   "TVBUS_Reklamy_1": {
    "k": "show",
