@@ -11,7 +11,7 @@
   "rate": 1.05,
   "pitch": 1.1
  },
- "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:9.19em;height:2.34em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:9.19em;height:2.34em;rotate:0deg;box-sizing:border-box;background:rgb(10, 58, 124);border-style:solid;border-color:rgb(136, 204, 255);border-width:0.12em 0.12em 0.12em 0.12em;border-radius:2em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:0.82em;top:1.06em;width:0.22em;height:0.22em;rotate:0deg;box-sizing:border-box\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></circle><g stroke=\"#fc3\" stroke-width=\"2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></path></g></svg></div><div data-i=\"2\" style=\"position:absolute;left:4.27em;top:1.31em;width:4.43em;height:1.21em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">POGODA</span></div><div data-i=\"3\" style=\"position:absolute;left:9.15em;top:1.01em;width:2em;height:1.81em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.5em;line-height:1;color:rgb(255, 204, 51);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">24</span></div></div>",
+ "logo": "<div class=\"lg\" style=\"position:relative;display:block;width:9.19em;height:2.34em;transform:rotate(0deg) skewX(0deg)\"><div data-i=\"0\" style=\"position:absolute;left:0em;top:0em;width:9.19em;height:2.34em;rotate:0deg;box-sizing:border-box;background:rgb(10, 58, 124);border-style:solid;border-color:rgb(136, 204, 255);border-width:0.12em 0.12em 0.12em 0.12em;border-radius:2em;clip-path:none;box-shadow:none\"></div><div data-i=\"1\" style=\"position:absolute;left:0.5em;top:0.4em;width:1.3em;height:1.6em;rotate:0deg;box-sizing:border-box\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></circle><g stroke=\"#fc3\" stroke-width=\"2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></path></g></svg></div><div data-i=\"2\" style=\"position:absolute;left:2.2em;top:0.54em;width:4.43em;height:1.21em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1em;line-height:1;color:rgb(255, 255, 255);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">POGODA</span></div><div data-i=\"3\" style=\"position:absolute;left:6.7em;top:0.2em;width:2em;height:1.81em;rotate:0deg;box-sizing:border-box;display:flex;align-items:center;justify-content:center;white-space:pre\"><span style=\"font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;font-size:1.5em;line-height:1;color:rgb(255, 204, 51);font-weight:900;font-style:normal;letter-spacing:normal;text-shadow:none\">24</span></div></div>",
  "items": [
   "Pogoda_Na_Zywo",
   "Pogoda_Serwis"
@@ -43,16 +43,16 @@
    },
    {
     "type": "svg",
-    "x": 0.82,
-    "y": 1.06,
-    "w": 0.22,
-    "h": 0.22,
+    "x": 0.5,
+    "y": 0.4,
+    "w": 1.3,
+    "h": 1.6,
     "svg": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"#fc3\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></circle><g stroke=\"#fc3\" stroke-width=\"2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"><path d=\"M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2\" style=\"animation: auto ease 0s 1 normal none running none; transform: none;\"></path></g></svg>"
    },
    {
     "type": "text",
-    "x": 4.27,
-    "y": 1.31,
+    "x": 2.2,
+    "y": 0.54,
     "w": 4.43,
     "h": 1.21,
     "rot": 0,
@@ -67,8 +67,8 @@
    },
    {
     "type": "text",
-    "x": 9.15,
-    "y": 1.01,
+    "x": 6.7,
+    "y": 0.2,
     "w": 2,
     "h": 1.81,
     "rot": 0,
