@@ -686,21 +686,21 @@
  "channels": [
   "TV_Jeden",
   "TV_Dwa",
+  "TV_Zembaczyn",
   "Kino_Cztery",
   "Relaks_24",
-  "Dobranocka",
+  "Slopsat",
+  "Toon_Max",
+  "TVBUS",
   "NEWS_TV",
+  "Dobranocka",
   "Telezakupy_Max",
   "Pogoda_24",
   "Telegazeta",
   "Radio_Fala",
   "Retro_TV",
-  "TV_Zembaczyn",
-  "Toon_Max",
-  "Slopsat",
   "UlubioneTV",
-  "MojeqntoTV",
-  "TVBUS"
+  "MojeqntoTV"
  ],
  "programs": [
   "Magazyn_Podrozniczy_Swiat_Z_Okna",
@@ -786,6 +786,7 @@
   "Warszawa_MAN_NG330_Lion_S_City_18_EfficientHybrid_9715_Linia_112_Kierunek_CH_Marki",
   "Tomaszow_Maz_MAN_NL262_14_MZK_Tomaszow_Mazowiecki_8",
   "Gdansk_MAN_NG313_9284_MAN_NL222_I_NG313_Pruszcz_Gdanski_OF",
-  "Warszawa_Solaris_Urbino_18_8807_MZA_Warszawa_189"
+  "Warszawa_Solaris_Urbino_18_8807_MZA_Warszawa_189",
+  "Szawle_MAN_12C_Lion_S_City_12_G_NL280_EfficientHybrid_1228"
  ]
 }
