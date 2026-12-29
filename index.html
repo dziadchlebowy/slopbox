@@ -114,7 +114,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 #jl{font-size:2.8em;animation:jpop .9s cubic-bezier(.2,1.6,.4,1)}#jt{font-weight:800;letter-spacing:.3em;font-size:1.4em;animation:jfade 1s}
 @keyframes jpop{from{transform:scale(.15) rotate(-8deg);opacity:0}}@keyframes jfade{from{opacity:0;transform:translateY(1em)}}
 #promo{display:none;position:absolute;left:2.2em;bottom:2em;max-width:60%;background:linear-gradient(135deg,#102a52f2,#071326f2);border:.15em solid #ffd24a;border-radius:.6em;padding:.7em 1.2em;box-shadow:0 .4em 1.2em #0009;flex-direction:column;gap:.2em}
-.promo-on #promo{display:flex}.promo-on #sub{bottom:24%}
+.promo-on #promo{display:flex}#promoc{display:none;position:absolute;inset:0;pointer-events:none}.promo-on.own-promo #promoc{display:block}.promo-on.own-promo #promo{display:none}.promo-on #sub{bottom:24%}
 #promo small{color:#ffd24a;letter-spacing:.25em;font-weight:800;font-size:.8em}#promo b{font-size:1.7em;line-height:1.15}#promo span{font-size:1.15em;color:#cfe}
 /* TV Zembaczyn */
 .zem #vid{filter:saturate(1.3) contrast(1.08) sepia(.08)}.zem.bn #sub{bottom:24%}
@@ -211,6 +211,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
   <div id="ov" class="lay">
     <div id="jing"><div id="jl"></div><div id="jt"></div></div>
     <div id="promo"><small>ZAPOWIEDŹ</small><b id="prt"></b><span id="prw"></span></div>
+    <div id="promoc"></div>
     <div id="idl"></div>
     <div id="adcard"><div id="ado"></div><div id="adl"></div><div id="adn"></div><div id="adt"></div><div id="adc"></div></div>
     <div id="logo"></div>
@@ -814,11 +815,13 @@ function updOv(s,st,ms){
   $('#spot').style.display='none';
   const card=$('#adcard');
   if(it.ad&&!isJ&&seg&&seg.ad&&seg!==lastAd){lastAd=seg;const a=seg.ad;$('#adn').textContent=a.n;$('#adl').innerHTML=a.logo||'';$('#adt').textContent=a.tag;$('#adc').textContent=a.cta||'';$('#ado').textContent=a.off||'';$('#ado').style.display=a.off?'block':'none';card.style.setProperty('--c1',a.c[0]);card.style.setProperty('--c2',a.c[1]);card.style.animation='none';void card.offsetWidth;card.style.animation=''}
-  if(isJ&&seg!==lastJing){lastJing=seg;const J=JING[cur.n]||JING[1];$('#jing').style.backgroundImage='linear-gradient('+(seg.jk==='og'?'315deg':'135deg')+','+J.g.join(',')+')';$('#jl').innerHTML=cur.logo;$('#jl').style.animation='op-'+(cur.entry||'wyskok')+' 1s';$('#jt').textContent=seg.jk==='og'?'OGŁOSZENIE NADAWCY':(seg.jingle==='in'?'REKLAMA':'PO REKLAMIE')}
+  if(isJ&&seg!==lastJing){lastJing=seg;const J=JING[cur.n]||JING[1];$('#jing').style.backgroundImage='linear-gradient('+(seg.jk==='og'?'315deg':'135deg')+','+J.g.join(',')+')';$('#jl').innerHTML=cur.logo;$('#jl').style.animation='op-'+(cur.entry||'wyskok')+' 1s';OPRAWA.label($('#jt'),J.label);$('#jt').textContent=seg.jk==='og'?'OGŁOSZENIE NADAWCY':(seg.jingle==='in'?'REKLAMA':'PO REKLAMIE')}
   if(seg&&seg.ident){const on=ms/1000-st.start>=seg.dur-3;scr.classList.toggle('idl-on',on);if(on&&lastIdl!==seg){lastIdl=seg;$('#idl').innerHTML=cur.logo;$('#idl').firstChild.style.animation='op-'+(cur.entry||'wyskok')+' 1s'}if(!on)lastIdl=null}else{scr.classList.remove('idl-on');lastIdl=null}
   const pOn=isP&&!!st.promo;scr.classList.toggle('promo-on',pOn);
   if(pOn&&st.promo!==lastPromo){lastPromo=st.promo}
   if(pOn){$('#prt').textContent=st.promo.title;$('#prw').textContent=whenTxt(st.promo.start)}
+  scr.classList.toggle('own-promo',!!cur.promo);
+  if(pOn&&cur.promo){const h=OPRAWA.promo(cur.promo,st.promo.title,whenTxt(st.promo.start)),box=$('#promoc');if(box.dataset.h!==h){box.dataset.h=h;box.innerHTML=h}}
   scr.classList.toggle('news-on',it.overlay==='news');scr.classList.toggle('shop-on',it.overlay==='shop');
   if(it.overlay==='news'&&seg){
     $('#nclk').textContent=new Date(ms).toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
@@ -1027,7 +1030,7 @@ if(PV){
       draw();
       if(kind==='ident')return identSound(c.n);
       scr.classList.add('jing-on');$('#jing').style.backgroundImage='linear-gradient(135deg,'+c.jingle.g.join(',')+')';$('#jl').innerHTML=c.logo;$('#jl').style.animation='op-'+(c.entry||'wyskok')+' 1s';
-      $('#jt').textContent=kind==='in'?'REKLAMA':'PO REKLAMIE';sting(kind,c.n);
+      OPRAWA.label($('#jt'),c.jingle.label);$('#jt').textContent=kind==='in'?'REKLAMA':'PO REKLAMIE';sting(kind,c.n);
     },
     url:id=>isYT(id)||CLIPS[id]?url(id):'',
     clips:()=>CLIPS,
