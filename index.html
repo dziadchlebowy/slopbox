@@ -1009,7 +1009,26 @@ if(PV){
   document.head.appendChild(st);
   const chOf=id=>{const i=DATA.channels.findIndex(c=>(c.dayparts?c.dayparts.flatMap(p=>p.items):c.items).includes(id));return Math.max(0,i)};
   const setCh=n=>{const c=CH[n];cur=c;scr.classList.toggle('retro',c.cls==='retro');scr.classList.toggle('cinema',c.cls==='cinema');scr.classList.toggle('zem',c.cls==='zem');chScroll(c);logoEl.innerHTML=c.logo;chScroll(c);$('#ntks').textContent=(c.ticker||NEWS).map(h=>'■ '+h).join('     ')+'     '};
+  let opRAF=0,opT=0;
   window.podglad={
+    /* podgląd identu lub dżingla z niezapisaną oprawą kanału */
+    oprawa(kind,json){
+      initAudio();applyVol();if(AC&&AC.state==='suspended')AC.resume();
+      const c=JSON.parse(json);cur=c;JING[c.n]=c.jingle;IDENTM[c.n]=c.ident;
+      bezel.classList.add('on');logoEl.innerHTML=c.logo;hideMsg();vid.style.display='none';gen.style.display='block';
+      cancelAnimationFrame(opRAF);clearTimeout(opT);scr.classList.remove('idl-on','jing-on');
+      const t0=performance.now();let logoIn=false;
+      const draw=()=>{
+        const t=(performance.now()-t0)/1000;
+        if(kind==='ident'){drawIdent(c.n,Math.min(t,10),10);if(t>=7&&!logoIn){logoIn=true;scr.classList.add('idl-on');$('#idl').innerHTML=c.logo;$('#idl').firstChild.style.animation='op-'+(c.entry||'wyskok')+' 1s'}}
+        else{OPRAWA.background(G,FW,FH,c.jingle.g);OPRAWA.effects(G,FW,FH,c.scene?.effects||[],t)}
+        if(t<10)opRAF=requestAnimationFrame(draw);
+      };
+      draw();
+      if(kind==='ident')return identSound(c.n);
+      scr.classList.add('jing-on');$('#jing').style.backgroundImage='linear-gradient(135deg,'+c.jingle.g.join(',')+')';$('#jl').innerHTML=c.logo;$('#jl').style.animation='op-'+(c.entry||'wyskok')+' 1s';
+      $('#jt').textContent=kind==='in'?'REKLAMA':'PO REKLAMIE';sting(kind,c.n);
+    },
     url:id=>isYT(id)||CLIPS[id]?url(id):'',
     clips:()=>CLIPS,
     /* otwiera audycję zatrzymaną na pozycji pos */

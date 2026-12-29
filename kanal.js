@@ -2,8 +2,8 @@
 const KANAL=(()=>{
   window.__tvFiles={}; /* świeżo wybrane mp3, jeszcze nie na GitHubie */
   const url=u=>__tvFiles[u]||u;
-  let dlg,ac,audio,raf,repo=[];
-  const stop=()=>{ac?.close();ac=null;audio?.pause()};
+  let dlg,ac,audio,raf,repo=[],tv=null;
+  const stop=()=>{ac?.close();ac=null;audio?.pause();if(tv){if(tv.previousSibling||tv.nextSibling)tv.parentNode?.querySelector('canvas')?.removeAttribute('hidden');tv.remove();tv=null}};
   function play(c,kind){
     stop();const mp3=c[kind][kind==='music'?'u':'mp3'];
     if(mp3&&isYT(mp3))return toast('Utwór z YouTube usłyszysz w telewizorze');
@@ -92,9 +92,23 @@ const KANAL=(()=>{
         grp('Muzyka w tle',sounds[2]));
     }
     const logoView=el('div',{className:'kd-body'},el('div',{className:'kd-main'},tools,stage,el('h4',{textContent:'Warstwy'}),layers),insp);
-    const themeView=el('div',{className:'kd-body'},el('div',{className:'kd-main'},canvas,colors),look);
+    /* ident i dżingiel rysuje sam telewizor w ramce, więc wyglądają i brzmią jak na antenie */
+    const preview=kind=>{
+      stop();canvas.hidden=true;
+      const f=tv=el('iframe',{src:'index.html?podglad',allow:'autoplay',title:'Podgląd oprawy',style:'width:100%;aspect-ratio:16/9;border:0;background:#000'});
+      f.onload=()=>{let tries=0;const go=()=>{
+        if(tv!==f)return;const p=f.contentWindow.podglad;
+        if(!p)return ++tries<100?setTimeout(go,100):toast('Nie udało się uruchomić podglądu');
+        const J=c.jingle,I=c.ident;
+        if(isYT((kind==='ident'?I:J).mp3||''))toast('Dźwięk z YouTube usłyszysz dopiero w telewizorze');
+        p.oprawa(kind,JSON.stringify({...c,name,n:isNew?D.channels.length+1:old.n,music:undefined,logo:OPRAWA.logo(L),jingle:{...J,mp3:J.mp3&&url(J.mp3)},ident:{...I,mp3:I.mp3&&url(I.mp3)}}));
+      };go()};
+      canvas.before(f);
+    };
+    const shows=el('div',{className:'toolbar'},button('▶ Ident',()=>preview('ident')),button('▶ Dżingiel: wejście w reklamy',()=>preview('in')),button('▶ Dżingiel: po reklamach',()=>preview('out')),button('■ Zatrzymaj',()=>{stop();canvas.hidden=false}));
+    const themeView=el('div',{className:'kd-body'},el('div',{className:'kd-main'},shows,canvas,colors),look);
     const tabs=el('div',{className:'seg'},button('Logo',()=>show('logo'),{value:'logo'}),button('Oprawa',()=>show('theme'),{value:'theme'}));
-    const show=t=>{tab=t;logoView.hidden=t!=='logo';themeView.hidden=t==='logo';for(const b of tabs.children)b.setAttribute('aria-pressed',b.value===t)};
+    const show=t=>{tab=t;stop();canvas.hidden=false;logoView.hidden=t!=='logo';themeView.hidden=t==='logo';for(const b of tabs.children)b.setAttribute('aria-pressed',b.value===t)};
     function apply(){
       const n=name.trim(),file=TVData.slug(n);
       if(!n||D.channels.some((x,i)=>(isNew||i!==CH)&&(x.name.toLowerCase()===n.toLowerCase()||TVData.slug(x.name)===file))||(isNew&&(D.channelFiles.includes(file)||file.toLowerCase()==='tv')))return toast('Podaj inną nazwę kanału');

@@ -322,16 +322,18 @@ function thumb(id){
 
 /* ---------- okno wyboru audycji ---------- */
 let onPick,onlyEditable;
-function picker(title,f,editable=false,filter=()=>true){onFilter=filter;onPick=f;onlyEditable=editable;$('#dlgTitle').textContent=title;$('#q').value='';results();$('#dlg').showModal();$('#q').focus()}
+let wider=null,wide=false;
+function picker(title,f,editable=false,filter=()=>true,more=null){wider=more;wide=false;onFilter=filter;onPick=f;onlyEditable=editable;$('#dlgTitle').textContent=title;$('#q').value='';results();$('#dlg').showModal();$('#q').focus()}
 let onFilter=()=>true;
 function results(){
   const q=$('#q').value.toLocaleLowerCase('pl').trim();
-  const ids=sorted().filter(i=>onFilter(i)&&(name(i)+' '+i).toLocaleLowerCase('pl').includes(q));
+  const ids=sorted().filter(i=>(wide?wider.filter:onFilter)(i)&&(name(i)+' '+i).toLocaleLowerCase('pl').includes(q));
   $('#results').replaceChildren(...ids.map(i=>{const lock=onlyEditable&&lockReason(D.programs[i]);return el('button',{type:'button',disabled:!!lock,onclick:()=>{$('#dlg').close();onPick(i)}},el('span',{textContent:(lock?'🔒 ':'')+name(i)}),el('span',{className:'mut',textContent:secs(D.programs[i].dur)}))}));
+  if(wider)$('#results').prepend(el('label',{className:'check'},el('input',{type:'checkbox',checked:wide,onchange:e=>{wide=e.target.checked;results()}}),wider.label));
   if(!ids.length)$('#results').append(el('p',{className:'mut',textContent:'Nic nie znaleziono.'}));
 }
 $('#q').oninput=results;
-$('#q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#results button:not(:disabled)')?.click()}};
+$('#q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#results button:not(:disabled)')?.click()/* pierwsza pozycja */}};
 $('#close').onclick=()=>$('#dlg').close();
 $('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
 $('#find').onclick=()=>picker('Którą audycję edytować?',openProg,true);
@@ -531,10 +533,12 @@ function slot(a,pi){
     el('span',{textContent:(a.rep?'🔒 ':'')+title+(a.rep?' · powtórka':'')+(a.cut?' · ucięte końcem pasma':'')}));
   if(a.rep||a.auto)return row;
   const L=part(pi).items,i=a.i,lock=lockReason(a.P);
+  /* strzałki przeskakują ukryte identy i zapowiedzi */
+  const near=d=>{let j=i+d;while(D.programs[L[j]]&&hidden(D.programs[L[j]]))j+=d;return j},up=near(-1),down=near(1);
   row.append(el('div',{className:'acts'},
     ico(lock?'🔒':'✎',lock?'Bez edycji: '+lock:'Edytuj',()=>openProg(a.id),{disabled:!!lock}),
-    ico('↑','Przesuń wcześniej',()=>moveItem(pi,i,i-1),{disabled:i===0}),
-    ico('↓','Przesuń później',()=>moveItem(pi,i,i+1),{disabled:i===L.length-1}),
+    ico('↑','Przesuń wcześniej',()=>moveItem(pi,i,up),{disabled:up<0}),
+    ico('↓','Przesuń później',()=>moveItem(pi,i,down),{disabled:down>=L.length}),
     ico('✕','Usuń z ramówki',()=>{change(()=>part(pi).items.splice(i,1));grid();toast('Usunięto z ramówki: '+title)},{disabled:L.length<2})));
   row.draggable=true;
   row.ondragstart=e=>{drag={pi,i};e.dataTransfer.setData('text/plain',a.id)};
@@ -544,7 +548,12 @@ function slot(a,pi){
   row.ondrop=e=>{e.preventDefault();if(drag?.pi!==pi)return;const from=drag.i;drag=null;moveItem(pi,from,i)};
   return row;
 }
+let showIds=false;
+const hidden=P=>!showIds&&!!(P.ident||P.promo);
+const ownBlock=c=>{const file=D.channelFiles[CH]||TVData.slug(c.name),mine=new Set(bandsOf(c).flatMap(p=>p.items));return i=>!!D.programs[i].ad&&(mine.has(i)||D.blockHome[i]===file)};
+const shown=a=>a.auto?showIds:!hidden(a.P);
 function dayView(c,view){
+  view.append(el('label',{className:'check'},el('input',{type:'checkbox',checked:showIds,onchange:e=>{showIds=e.target.checked;grid()}}),'Pokaż identy i zapowiedzi'));
   const midnight=new Date().setHours(0,0,0,0)/1000;
   view.append(el('div',{className:'views'},el('b',{textContent:'Dzisiaj, '+new Date().toLocaleDateString('pl-PL')}),
     button('Pokaż, co leci teraz',()=>(view.querySelector('.slot.now')||view.querySelector('.reps.now'))?.scrollIntoView({block:'center'}))));
@@ -562,7 +571,7 @@ function dayView(c,view){
       rows=airings(L,midnight-pos,midnight+86400,midnight);
     }
     /* powtórki z pętli siedzą w jednym zwiniętym bloku; wiersze powstają dopiero po rozwinięciu */
-    const firsts=rows.filter(a=>!a.rep),reps=rows.filter(a=>a.rep),key=c.n+'-'+pi,day=el('div',{className:'day'},...firsts.map(a=>slot(a,pi)));
+    const firsts=rows.filter(a=>!a.rep&&shown(a)),reps=rows.filter(a=>a.rep&&shown(a)),key=c.n+'-'+pi,day=el('div',{className:'day'},...firsts.map(a=>slot(a,pi)));
     if(reps.length){
       const now=Date.now()/1000,live=reps[0].start<=now&&now<reps.at(-1).end,inner=el('div',{className:'day'});
       const fill=on=>inner.replaceChildren(...(on?reps.map(a=>slot(a,pi)):[]));
@@ -571,15 +580,16 @@ function dayView(c,view){
       day.append(el('label',{className:'reps'+(live?' now':'')},box,el('b',{textContent:'🔒 Powtórki'}),el('span',{textContent:hhmm(reps[0].start)+' – '+hhmm(reps.at(-1).end)+' · pozycji: '+reps.length+(live?' · teraz na antenie':'')})),inner);
     }
     sec.append(day,
-      button('+ Dodaj audycję',()=>picker('Dodaj do ramówki',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))},false,i=>!D.programs[i].ad),{className:'newtile add'}),
-      button('+ Wstaw blok reklamowy',()=>picker('Wstaw blok reklamowy',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))},false,i=>D.programs[i].ad),{className:'newtile add'}));
+      button('+ Dodaj audycję',()=>picker('Dodaj do ramówki',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))},false,i=>!D.programs[i].ad&&!hidden(D.programs[i])),{className:'newtile add'}),
+      button('+ Wstaw blok reklamowy',()=>picker('Wstaw blok reklamowy',v=>{change(()=>part(pi).items.push(v));grid();toast('Dodano: '+name(v))},false,ownBlock(c),{label:'Pokaż bloki ze wszystkich kanałów',filter:i=>D.programs[i].ad}),{className:'newtile add'}));
     view.append(sec);
   }
 }
 
 /* ---------- kafelki: każda audycja kanału raz, alfabetycznie ---------- */
 function tileView(c,view){
-  const all=(c.dayparts||[c]).flatMap(p=>p.items),ids=[...new Set(all)].filter(id=>D.programs[id]&&!D.programs[id].ad).sort((a,b)=>name(a).localeCompare(name(b),'pl'));
+  view.append(el('label',{className:'check'},el('input',{type:'checkbox',checked:showIds,onchange:e=>{showIds=e.target.checked;grid()}}),'Pokaż identy i zapowiedzi'));
+  const all=(c.dayparts||[c]).flatMap(p=>p.items),ids=[...new Set(all)].filter(id=>D.programs[id]&&!D.programs[id].ad&&!hidden(D.programs[id])).sort((a,b)=>name(a).localeCompare(name(b),'pl'));
   view.append(el('div',{className:'grid'},...ids.map(id=>{
     const P=D.programs[id],lock=lockReason(P),n=all.filter(x=>x===id).length;
     const shot=thumb(id);shot.append(el('span',{className:'tag d',textContent:secs(P.dur)}));
